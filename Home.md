@@ -13,6 +13,16 @@ Create: Food [Fabric] is an add-on for [Farmer's Delight](https://www.curseforge
 * Remainder items implemented where applicable (i.e. sticks for popsicles).
 * Full recipe support for [satisfy’s [Let’s Do]](https://www.curseforge.com/members/satisfy/projects) mods.
 
+### **Required Dependencies:**
+
+Although this mod is intended for use with both mods, [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) and [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) are not required dependencies. 
+* [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+
+### **Mod Recommendations:**
+
+* [Almost United](https://www.curseforge.com/minecraft/mc-mods/almost-unified)
+* [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)
+
 ### **Item Preview:**
 ![itempreview](https://github.com/AverageAnime/create-food-1.20.1/assets/150550990/3f33721d-9bcc-4028-9fd9-74c1ec3e375d)
 ### **Configuration:**
@@ -22,17 +32,6 @@ You might have noticed multiple items featured in this mod can also be found in 
 Any mod that uses the supported tags can be used. For example, various items found under Farmer’s Delight category in the config can also be crafted with either Croptopia or Candlelight installed. 
 
 When disabling items that are the result of smoking/smelting/campfire recipes, these recipes must be removed manually to avoid errors when loading.  
-
-### **Mod Recommendations:**
-
-* [Almost United](https://www.curseforge.com/minecraft/mc-mods/almost-unified)
-* [Diet](https://www.curseforge.com/minecraft/mc-mods/diet)
-* [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)
-
-### **Required Dependencies:**
-
-Although this mod is intended for use with both mods, [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) and [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) are not required dependencies. 
-* [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 
 ### **Credits:**
 
