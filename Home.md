@@ -17,7 +17,9 @@ Create: Food [Fabric] is an add-on for [Farmer's Delight](https://www.curseforge
 ### **Configuration:**
 
 You might have noticed multiple items featured in this mod can also be found in mods you are already using. I included these items mainly to avoid requiring such mods as dependencies for certain recipes. Therefore, every item/fluid added by this mod can be disabled/enabled through the config, and it is recommended you do so if you are using other mods. The config itself has additional suggestions on which items to disable when using other mods. 
+
 Any mod that uses the supported tags can be used. For example, various items found under Farmer’s Delight category in the config can also be crafted with either Croptopia or Candlelight installed. 
+
 When disabling items that are the result of smoking/smelting/campfire recipes, these recipes must be removed manually to avoid errors when loading.  
 
 ### **Mod Recommendations:**
