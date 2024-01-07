@@ -1,4 +1,4 @@
-* [Fluid] Cacao Butter
+* [[Fluid] Cacao Butter](https://github.com/AverageAnime/create-food-1.20.1/wiki/Item-List#Cacao)
 * [Fluid] Cacao Mass
 * [Fluid] Caramel
 * [Fluid] Chocolate Cream Frosting
