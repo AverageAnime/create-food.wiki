@@ -1,17 +1,3 @@
-### [Fluid] Cacao Butter
-### [Fluid] Cacao Mass
-### [Fluid] Caramel
-### [Fluid] Chocolate Cream Frosting
-### [Fluid] Chocolate Milk
-### [Fluid] Chorus Fruit Cream Frosting
-### [Fluid] Cream Frosting
-### [Fluid] Dark Chocolate
-### [Fluid] Glow Berry Cream Frosting
-### [Fluid] Hot Chocolate
-### [Fluid] Hot Dark Chocolate
-### [Fluid] Hot White Chocolate
-### [Fluid] Sweet Berry Cream Frosting
-### [Fluid] White Chocolate
 
 ### Apple Popsicle
 ### Bar of Dark Chocolate
@@ -224,3 +210,18 @@
 ### White Chocolate Glazed Apple
 ### White Chocolate Glazed Berries
 ### White Chocolate Toast
+
+### [Fluid] Cacao Butter
+### [Fluid] Cacao Mass
+### [Fluid] Caramel
+### [Fluid] Chocolate Cream Frosting
+### [Fluid] Chocolate Milk
+### [Fluid] Chorus Fruit Cream Frosting
+### [Fluid] Cream Frosting
+### [Fluid] Dark Chocolate
+### [Fluid] Glow Berry Cream Frosting
+### [Fluid] Hot Chocolate
+### [Fluid] Hot Dark Chocolate
+### [Fluid] Hot White Chocolate
+### [Fluid] Sweet Berry Cream Frosting
+### [Fluid] White Chocolate
