@@ -30,6 +30,7 @@
 * Added tags.
 ### [Expanded Delight](https://www.curseforge.com/minecraft/mc-mods/expanded-delight)
 * Added ‘c:cheeses’ tags.
+* Added ‘c:salt’ tags.
 * Added ‘c:chocolate_cookie’ tags.
 ### [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) 
 * Additional food items that require lettuce, tomatoes, or onions (enabled by default).
@@ -38,5 +39,6 @@
 * Added ‘bakery:knives’ tags.
 ### [Meadow](https://www.curseforge.com/minecraft/mc-mods/welcome-to-meadow)
 * Added ‘c:cheeses’ tags.
+* Added ‘c:salt’ tags.
 ### Vanilla MC
 * Modified recipes for cake/cookie.
