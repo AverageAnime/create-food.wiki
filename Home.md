@@ -12,8 +12,6 @@ Create: Food [Fabric] is an add-on for [Farmer's Delight](https://www.curseforge
 * Numerous tag additions to enhance mod compatibility.
 * Full recipe support for [satisfy’s [Let’s Do]](https://www.curseforge.com/members/satisfy/projects) mods.
 
-### [Item List](https://github.com/AverageAnime/create-food-1.20.1/wiki/Item-List)
-
 ### **Configuration:**
 
 You might have noticed multiple items featured in this mod can also be found in mods you are already using. I included these items mainly to avoid requiring such mods as dependencies for certain recipes. Therefore, every item/fluid added by this mod can be disabled/enabled through the config, and it is recommended you do so if you are using other mods. The config itself has additional suggestions on which items to disable when using other mods. 
