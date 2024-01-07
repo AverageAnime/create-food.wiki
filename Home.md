@@ -4,12 +4,13 @@
 Create: Food [Fabric] is an add-on for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) based on expanding food content found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric), [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric), and vanilla MC. This mod is designed with compatibility in mind, with various features to help integration with other mods, but can also be used stand-alone.
 
 ### **Current Content:**
-* New recipes for chocolate & chocolate types (incl. new fluids). 
 * 200+ new food-related items. Enable/disable in the config according to preference.
+* 14 new fluids. Enable/disable in the config according to preference.
+* New recipes for chocolate & chocolate types. 
 * All recipes use tags where possible.
+* Numerous tag additions to enhance mod compatibility.
 * Animated textures for hot drinks.
 * Remainder items implemented where applicable (i.e. sticks for popsicles).
-* Numerous tag additions to enhance mod compatibility.
 * Full recipe support for [satisfy’s [Let’s Do]](https://www.curseforge.com/members/satisfy/projects) mods.
 
 ### **Item Preview:**
