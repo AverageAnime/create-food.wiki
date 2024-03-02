@@ -2,23 +2,23 @@
 ### Bar of Dark Chocolate
 ### Bar of White Chocolate
 ### Beef Bun
-### Beef Bun (Bacon, Lettuce, Tomato)
-### Beef Bun (Bacon, Lettuce)
 ### Beef Bun (Bacon)
-### Beef Bun (Lettuce, Tomato)
+### Beef Bun (Bacon, Lettuce)
+### Beef Bun (Bacon, Lettuce, Tomato)
 ### Beef Bun (Lettuce)
-### Beef Bun (Onion, Bacon, Lettuce)
-### Beef Bun (Onion, Bacon)
-### Beef Bun (Onion, Lettuce, Tomato)
-### Beef Bun (Onion, Lettuce)
+### Beef Bun (Lettuce, Tomato)
 ### Beef Bun (Onion)
+### Beef Bun (Onion, Bacon)
+### Beef Bun (Onion, Bacon, Lettuce)
+### Beef Bun (Onion, Lettuce)
+### Beef Bun (Onion, Lettuce, Tomato)
 ### Biscuit
-### Bread (Lettuce, Carrot)
 ### Bread (Lettuce)
+### Bread (Lettuce, Carrot)
 ### Bread Slice
-### Bread Slice (Bacon, Lettuce, Tomato)
-### Bread Slice (Lettuce, Tomato)
 ### Bread Slice (Lettuce)
+### Bread Slice (Lettuce, Tomato)
+### Bread Slice (Bacon, Lettuce, Tomato)
 ### Breakfast Sausages
 ### Bun
 ### Butter
