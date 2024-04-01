@@ -46,5 +46,4 @@ Any mod that uses the supported tags can be used. For example, various items fou
 ### **Item Preview:**
 
 ![foodpreviewfull](https://github.com/AverageAnime/create-food/assets/150550990/013a1a65-2bd3-49db-a3d4-0cb05340228d)
-
 [Full Item List](https://github.com/AverageAnime/create-food/wiki/Item-List)
