@@ -23,9 +23,9 @@ Create: Food [Fabric] is an add-on for Farmer's Delight based on expanding food 
 * [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue-fabric)/[Menulogue](https://www.curseforge.com/minecraft/mc-mods/menulogue) - View configuration options.
 ### **Configuration:**
 >#### **Food Effect Tags:**
-> _Farmer's Delight Effects: Comfort & Nourishment._
+> Farmer's Delight: Comfort & Nourishment.
 >
-> _Vanilla Effects: Fire Resistance, Glowing, Haste, Jump Boost, Luck, Night Vision, Slow Falling, Speed, & Strength._
+> Vanilla: Fire Resistance, Glowing, Haste, Jump Boost, Luck, Night Vision, Slow Falling, Speed, & Strength.
 >
 >  * 'c:brief_xxx' gives 30 seconds.
 >
@@ -40,7 +40,7 @@ Create: Food [Fabric] is an add-on for Farmer's Delight based on expanding food 
 
 >#### **Config Options:**
 >Multiple items featured in this mod can also be found other mods. These items are included to avoid adding more dependencies. The config itself has additional suggestions on which items to disable when using other mods.
-> 
+>
 >Any mod that uses the supported tags can be used. For example, various items found under Farmer’s Delight category in the config can also be crafted with either Croptopia or Candlelight installed.
 >
 > There are additional tabs in the config for content related to other mods such as Expanded Delight. These items are **disabled** by default.
