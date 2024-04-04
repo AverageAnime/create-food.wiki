@@ -19,7 +19,7 @@ Create: Food [Fabric] is an add-on for Farmer's Delight based on expanding food 
 
 * [Almost United](https://www.curseforge.com/minecraft/mc-mods/almost-unified) - Unify recipes to reduce item overlap.
 * [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) - View recipes and items.
-* [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue-fabric)/[Menulogue](https://www.curseforge.com/minecraft/mc-mods/menulogue) - View configuration options.
+* [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue-fabric)/[Menulogue](https://www.curseforge.com/minecraft/mc-mods/menulogue) - Configure mod options.
 ### **Configuration:**
 >#### **Food Effect Tags:**
 > Farmer's Delight: Comfort & Nourishment.
