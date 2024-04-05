@@ -54,4 +54,4 @@ Create: Food [Fabric] is an add-on for Farmer's Delight based on expanding food 
 * Fluid textures are based on assets found in [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric).
 
 ### **Item Preview:**
-![foodpreviewfull](https://github.com/AverageAnime/create-food/assets/150550990/478948b8-9274-4edd-9386-01b5f725417a)
+![foodpreviewfull](https://github.com/AverageAnime/create-food/assets/150550990/ec0cf5cb-9833-47c7-96dd-1fc51859b3b1)
