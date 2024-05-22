@@ -29,21 +29,21 @@ Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/mine
 
 
 
->**Optional items available for:**
-> * [Cultural Delights](https://www.curseforge.com/minecraft/mc-mods/cultural-delights-fabric)
-> * [End's Delight](https://www.curseforge.com/minecraft/mc-mods/ends-delight)
-> * [Expanded Delight](https://www.curseforge.com/minecraft/mc-mods/expanded-delight)
-> * [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-fabric)
-> * [Fright's Delight](https://www.curseforge.com/minecraft/mc-mods/frights-delight)
-> * [Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/nethers-delight-refabricated)
-> * [Ube's Delight](https://www.curseforge.com/minecraft/mc-mods/ubes-delight)
+**Optional items available for:**
+* [Cultural Delights](https://www.curseforge.com/minecraft/mc-mods/cultural-delights-fabric)
+* [End's Delight](https://www.curseforge.com/minecraft/mc-mods/ends-delight)
+* [Expanded Delight](https://www.curseforge.com/minecraft/mc-mods/expanded-delight)
+* [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-fabric)
+* [Fright's Delight](https://www.curseforge.com/minecraft/mc-mods/frights-delight)
+* [Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/nethers-delight-refabricated)
+* [Ube's Delight](https://www.curseforge.com/minecraft/mc-mods/ubes-delight)
 
 ### **Configuration:**
->#### **Food Effect Tags** - [View](https://github.com/AverageAnime/create-food/wiki/Food-Effect-Tags)
+* Config Options - [View](https://github.com/AverageAnime/create-food/wiki/Config-Options)
 
->#### **Resource Packs** - [View](https://github.com/AverageAnime/create-food/wiki/Built%E2%80%90in-Resource-Packs)
+* Food Effect Tags - [View](https://github.com/AverageAnime/create-food/wiki/Food-Effect-Tags)
 
->#### **Config Options** - [View](https://github.com/AverageAnime/create-food/wiki/Config-Options)
+* Resource Packs - [View](https://github.com/AverageAnime/create-food/wiki/Built%E2%80%90in-Resource-Packs)
 
 ### **My Other Mods**
 * [Create: Metalwork](https://www.curseforge.com/minecraft/mc-mods/create-metalwork-fabric)
