@@ -40,9 +40,7 @@ Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/mine
 
 ### **Configuration:**
 * Config Options - [View](https://github.com/AverageAnime/create-food/wiki/Config-Options)
-
 * Food Effect Tags - [View](https://github.com/AverageAnime/create-food/wiki/Food-Effect-Tags)
-
 * Resource Packs - [View](https://github.com/AverageAnime/create-food/wiki/Built%E2%80%90in-Resource-Packs)
 
 ### **My Other Mods**
