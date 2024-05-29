@@ -20,10 +20,32 @@
 `createfood:apple_cream_pastry_bar`
 ### Apple Cream Filled White Chocolate
 `createfood:apple_cream_white_chocolate`
+###	Apple Ice Cream Bowl 
+`createfood:apple_ice_cream_bowl`
+###	Apple Ice Cream Bucket 
+`createfood:apple_ice_cream_bucket`
+###	Apple Jam 
+`createfood:apple_jam_bottle`
+###	Apple Jam Bucket 
+`createfood:apple_jam_bucket`
+###	Apple Jam Sandwich 
+`createfood:apple_jam_sandwich`
+###	Apple Juice  
+`createfood:apple_juice_bottle`
+###	Apple Juice Bucket 
+`createfood:apple_juice_bucket`
+###	Apple Milkshake  
+`createfood:apple_milkshake_bottle`
+###	Apple Milkshake Bucket 
+`createfood:apple_milkshake_bucket`
 ### Apple Popsicle
 `createfood:apple_popsicle`
 ### Apple Slice
 `createfood:apple_slice`
+###	Bacon Sandwich 
+`createfood:bacon_sandwich`
+###	Bacon Sandwich Lettuce 
+`createfood:bacon_sandwich_lettuce`
 ### Bar of Dark Chocolate
 `createfood:bar_of_dark_chocolate`
 ### Bar of White Chocolate
@@ -80,6 +102,24 @@
 `createfood:berry_cream_pastry_bar`
 ### Sweet Berry Cream Filled White Chocolate
 `createfood:berry_cream_white_chocolate`
+###	Sweet Berry Ice Cream Bowl 
+`createfood:berry_ice_cream_bowl`
+###	Sweet Berry Ice Cream Bucket 
+`createfood:berry_ice_cream_bucket`
+###	Sweet Berry Jam  
+`createfood:berry_jam_bottle`
+###	Sweet Berry Jam Bucket 
+`createfood:berry_jam_bucket`
+###	Sweet Berry Jam Sandwich 
+`createfood:berry_jam_sandwich`
+###	Sweet Berry Juice  
+`createfood:berry_juice_bottle`
+###	Sweet Berry Juice Bucket 
+`createfood:berry_juice_bucket`
+###	Sweet Berry Milkshake  
+`createfood:berry_milkshake_bottle`
+###	Sweet Berry Milkshake Bucket 
+`createfood:berry_milkshake_bucket`
 ### Sweet Berry Popsicle
 `createfood:berry_popsicle`
 ### Biscuit
@@ -96,18 +136,48 @@
 `createfood:blue_gelatin_dessert_slice`
 ### Blue Gelatin Mix Bucket
 `createfood:blue_gelatin_mix_bucket`
+###	Bread Fried Egg 
+`createfood:bread_fried_egg`
 ### Bread (Lettuce)
 `createfood:bread_lettuce`
 ### Bread (Lettuce, Carrot)
 `createfood:bread_lettuce_carrot`
 ### Bread Slice
 `createfood:bread_slice`
+###	Bread Slice Apple Jam 
+`createfood:bread_slice_apple_jam`
+###	Bread Slice Bacon 
+`createfood:bread_slice_bacon`
+###	Bread Slice Bacon Lettuce 
+`createfood:bread_slice_bacon_lettuce`
 ### Bread Slice (Bacon, Lettuce, Tomato)
 `createfood:bread_slice_bacon_lettuce_tomato`
+###	Bread Slice Beetroot 
+`createfood:bread_slice_beetroot`
+###	Bread Slice Beetroot Lettuce 
+`createfood:bread_slice_beetroot_lettuce`
+###	Bread Slice Sweet Berry Jam 
+`createfood:bread_slice_berry_jam`
+###	Bread Slice Cheese 
+`createfood:bread_slice_cheese`
+###	Bread Slice Chorus Fruit Jam 
+`createfood:bread_slice_chorus_fruit_jam`
+###	Bread Slice Glow Berry Jam 
+`createfood:bread_slice_glow_berry_jam`
+###	Bread Slice Honey 
+`createfood:bread_slice_honey`
 ### Bread Slice (Lettuce)
 `createfood:bread_slice_lettuce`
 ### Bread Slice (Lettuce, Tomato)
 `createfood:bread_slice_lettuce_tomato`
+###	Bread Slice Melon Jam 
+`createfood:bread_slice_melon_jam`
+###	Bread Slice Mutton Beetroot 
+`createfood:bread_slice_mutton_beetroot`
+###	Bread Slice Mutton 
+`createfood:bread_slice_mutton`
+###	Bread Slice Peanut Butter 
+`createfood:bread_slice_peanut_butter`
 ### Breakfast Sausages
 `createfood:breakfast_sausages`
 ### Brown Gelatin Dessert Slice
@@ -122,10 +192,14 @@
 `createfood:butter`
 ### Butter Dough
 `createfood:butter_dough`
+###	Buttered Toast 
+`createfood:buttered_toast`
 ### Butterscotch
 `createfood:butterscotch`
 ### Butterscotch Bucket
 `createfood:butterscotch_bucket`
+###	Butterscotch Chip Milkshake  
+`createfood:butterscotch_chip_milkshake_bottle`
 ### Butterscotch Chips
 `createfood:butterscotch_chips`
 ### Butterscotch Chips Chocolate Cookie
@@ -154,6 +228,8 @@
 `createfood:caramel_apple_slice`
 ### Caramel Bucket
 `createfood:caramel_bucket`
+###	Caramel Chip Milkshake  
+`createfood:caramel_chip_milkshake_bottle`
 ### Caramel Chips
 `createfood:caramel_chips`
 ### Caramel Chips Chocolate Cookie
@@ -180,6 +256,8 @@
 `createfood:caramel_glazed_sweet_roll`
 ### Caramel Filled Pastry Bar
 `createfood:caramel_pastry_bar`
+###	Caramel Popcorn 
+`createfood:caramel_popcorn`
 ### Caramel Toast
 `createfood:caramel_toast`
 ### Caramel Filled White Chocolate
@@ -214,6 +292,12 @@
 `createfood:cheese_and_chicken_bun_lettuce`
 ### Cheese & Chicken Bun (Lettuce, Tomato)
 `createfood:cheese_and_chicken_bun_lettuce_tomato`
+###	Cheese and Eggplant Bun Lettuce Tomato 
+`createfood:cheese_and_eggplant_bun_lettuce_tomato`
+###	Cheese and Eggplant Bun Lettuce 
+`createfood:cheese_and_eggplant_bun_lettuce`
+###	Cheese and Eggplant Bun 
+`createfood:cheese_and_eggplant_bun`
 ### Cheese & Sausage Biscuit
 `createfood:cheese_and_sausage_biscuit`
 ### Cheese & Sausage Biscuit Sandwich
@@ -224,6 +308,8 @@
 `createfood:cheese_biscuit_sandwich`
 ### Cheese Block
 `createfood:cheese_block`
+###	Cheese Sandwich 
+`createfood:cheese_sandwich`
 ### Cheese Slice
 `createfood:cheese_slice`
 ### Cheeseburger
@@ -278,6 +364,8 @@
 `createfood:chicken_patty`
 ### Chocolate Bottle
 `createfood:chocolate_bottle`
+###	Chocolate Chip Milkshake  
+`createfood:chocolate_chip_milkshake_bottle`
 ### Chocolate Chips
 `createfood:chocolate_chips`
 ### Chocolate Filled Chocolate Pastry
@@ -296,6 +384,8 @@
 `createfood:chocolate_donut_hole`
 ### Chocolate Donut Hole (Sugar)
 `createfood:chocolate_donut_hole_sugar`
+###	Chocolate Donut (Sugar) 
+`createfood:chocolate_donut_sugar`
 ### Chocolate Filled Mini Graham Cracker Pie Crust
 `createfood:chocolate_filled_mini_graham_cracker_pie_crust`
 ### Chocolate Frosted Chocolate Sweet Roll
@@ -312,10 +402,18 @@
 `createfood:chocolate_glazed_chocolate_donut`
 ### Chocolate Glazed Donut
 `createfood:chocolate_glazed_donut`
+###	Chocolate Ice Cream Bowl 
+`createfood:chocolate_ice_cream_bowl`
+###	Chocolate Ice Cream Bucket 
+`createfood:chocolate_ice_cream_bucket`
 ### Chocolate Milk
 `createfood:chocolate_milk_bottle`
 ### Chocolate Milk Bucket
 `createfood:chocolate_milk_bucket`
+###	Chocolate Milkshake  
+`createfood:chocolate_milkshake_bottle`
+###	Chocolate Milkshake Bucket 
+`createfood:chocolate_milkshake_bucket`
 ### Chocolate Filled Pastry
 `createfood:chocolate_pastry`
 ### Chocolate Pastry Bar Base
@@ -356,6 +454,28 @@
 `createfood:chorus_fruit_cream_pastry_bar`
 ### Chorus Fruit Cream Filled White Chocolate
 `createfood:chorus_fruit_cream_white_chocolate`
+###	Chorus Fruit Ice Cream Bowl 
+`createfood:chorus_fruit_ice_cream_bowl`
+###	Chorus Fruit Ice Cream Bucket 
+`createfood:chorus_fruit_ice_cream_bucket`
+###	Chorus Fruit Jam  
+`createfood:chorus_fruit_jam_bottle`
+###	Chorus Fruit Jam Bucket 
+`createfood:chorus_fruit_jam_bucket`
+###	Chorus Fruit Jam Sandwich 
+`createfood:chorus_fruit_jam_sandwich`
+###	Chorus Fruit Juice  
+`createfood:chorus_fruit_juice_bottle`
+###	Chorus Fruit Juice Bucket 
+`createfood:chorus_fruit_juice_bucket`
+###	Chorus Fruit Milkshake  
+`createfood:chorus_fruit_milkshake_bottle`
+###	Chorus Fruit Milkshake Bucket 
+`createfood:chorus_fruit_milkshake_bucket`
+###	Chorus Fruit Popsicle 
+`createfood:chorus_fruit_popsicle`
+###	Chorus Fruit Slice 
+`createfood:chorus_fruit_slice`
 ### Cinnamon Sweet Roll Base
 `createfood:cinnamon_sweet_roll_base`
 ### Cloth Filter
@@ -364,10 +484,20 @@
 `createfood:cloth_filter_cacao_mass`
 ### Cocoa Powder
 `createfood:cocoa_powder`
+###	Coffee Toffee Bucket 
+`createfood:coffee_toffee_bucket`
+###	Coffee Toffee Fudge Bucket 
+`createfood:coffee_toffee_fudge_bucket`
+###	Coffee Toffee Fudge 
+`createfood:coffee_toffee_fudge`
+###	Coffee Toffee 
+`createfood:coffee_toffee`
 ### Condensed Milk
 `createfood:condensed_milk_bottle`
 ### Condensed Milk Bucket
 `createfood:condensed_milk_bucket`
+###	Corn Flour 
+`createfood:corn_flour`
 ### Cream Filled Chocolate
 `createfood:cream_chocolate`
 ### Cream Filled Chocolate Pastry
@@ -424,8 +554,56 @@
 `createfood:donut_hole`
 ### Donut Hole (Sugar)
 `createfood:donut_hole_sugar`
+###	Donut (Sugar) 
+`createfood:donut_sugar`
+###	Dragon Bun Crimson Fungus 
+`createfood:dragon_bun_crimson_fungus`
+###	Dragon Bun Warped Fungus 
+`createfood:dragon_bun_warped_fungus`
+###	Dragon Bun 
+`createfood:dragon_bun`
+###	Dragon Burger Crimson Fungus 
+`createfood:dragon_burger_crimson_fungus`
+###	Dragon Burger Warped Fungus 
+`createfood:dragon_burger_warped_fungus`
+###	Dragon Burger 
+`createfood:dragon_burger`
+###	Dragon Patty 
+`createfood:dragon_patty`
+###	Dried Coffee Beans 
+`createfood:dried_coffee_beans`
+###	Eggplant Bun Lettuce Tomato 
+`createfood:eggplant_bun_lettuce_tomato`
+###	Eggplant Bun Lettuce 
+`createfood:eggplant_bun_lettuce`
+###	Eggplant Bun 
+`createfood:eggplant_bun`
+###	Eggplant Burger Lettuce 
+`createfood:eggplant_burger_lettuce`
+###	Eggplant Burger 
+`createfood:eggplant_burger`
+###	Eggplant Cheeseburger Lettuce Tomato 
+`createfood:eggplant_cheeseburger_lettuce_tomato`
+###	Eggplant Cheeseburger Lettuce 
+`createfood:eggplant_cheeseburger_lettuce`
+###	Eggplant Cheeseburger 
+`createfood:eggplant_cheeseburger`
+###	Endermite Meatball 
+`createfood:endermite_meatball`
+###	Endermite Meatball Sandwich 
+`createfood:endermite_meatball_sandwich`
+###	Endermite Meatball Stick
+`createfood:endermite_meatball_stick_1`
+`createfood:endermite_meatball_stick_2`
+`createfood:endermite_meatball_stick_3`
+###	Espresso Powder 
+`createfood:espresso_powder`
+###	Fried Egg Hash Brown Sandwich 
+`createfood:fried_egg_hash_brown_sandwich`
 ### Frosted Cake
 `createfood:frosted_cake`
+###	Frosted Ube Cake 
+`createfood:frosted_ube_cake`
 ### Gelatin
 `createfood:gelatin`
 ### Gelatin Dessert Slice
@@ -458,6 +636,24 @@
 `createfood:glow_berry_cream_pastry_bar`
 ### Glow Berry Cream Filled White Chocolate
 `createfood:glow_berry_cream_white_chocolate`
+###	Glow Berry Ice Cream Bowl 
+`createfood:glow_berry_ice_cream_bowl`
+###	Glow Berry Ice Cream Bucket 
+`createfood:glow_berry_ice_cream_bucket`
+###	Glow Berry Jam  
+`createfood:glow_berry_jam_bottle`
+###	Glow Berry Jam Bucket 
+`createfood:glow_berry_jam_bucket`
+###	Glow Berry Jam Sandwich 
+`createfood:glow_berry_jam_sandwich`
+###	Glow Berry Juice  
+`createfood:glow_berry_juice_bottle`
+###	Glow Berry Juice Bucket 
+`createfood:glow_berry_juice_bucket`
+###	Glow Berry Milkshake  
+`createfood:glow_berry_milkshake_bottle`
+###	Glow Berry Milkshake Bucket 
+`createfood:glow_berry_milkshake_bucket`
 ### Glow Berry Popsicle
 `createfood:glow_berry_popsicle`
 ### Graham Cracker
@@ -472,8 +668,12 @@
 `createfood:green_gelatin_dessert_slice`
 ### Green Gelatin Mix Bucket
 `createfood:green_gelatin_mix_bucket`
+###	Grilled Cheese Sandwich 
+`createfood:grilled_cheese_sandwich`
 ### Ground Beef
 `createfood:ground_beef`
+###	Ground Endermite 
+`createfood:ground_endermite`
 ### Hamburger
 `createfood:hamburger`
 ### Hamburger (Bacon)
@@ -494,8 +694,16 @@
 `createfood:hamburger_onion_bacon_lettuce`
 ### Hamburger (Onion, Lettuce)
 `createfood:hamburger_onion_lettuce`
+###	Hamburger (Peanut Butter) 
+`createfood:hamburger_peanut_butter`
 ### Hamburger (Peanut Butter, Bacon)
 `createfood:hamburger_peanut_butter_bacon`
+###	Hash Browns 
+`createfood:hash_browns`
+###	Heavy Cream  
+`createfood:heavy_cream_bottle`
+###	Heavy Cream Bucket 
+`createfood:heavy_cream_bucket`
 ### Hollow Chocolate
 `createfood:hollow_chocolate`
 ### Hollow Dark Chocolate
@@ -534,6 +742,10 @@
 `createfood:hot_white_chocolate_bottle`
 ### Hot White Chocolate Bucket
 `createfood:hot_white_chocolate_bucket`
+###	Ice Cream Bowl
+`createfood:ice_cream_bowl`
+###	Ice Cream Bucket 
+`createfood:ice_cream_bucket`
 ### Light Blue Gelatin Dessert Slice
 `createfood:light_blue_gelatin_dessert_slice`
 ### Light Blue Gelatin Mix Bucket
@@ -550,6 +762,10 @@
 `createfood:magenta_gelatin_dessert_slice`
 ### Magenta Gelatin Mix Bucket
 `createfood:magenta_gelatin_mix_bucket`
+###	Magma Cream Marshmallow Stick 
+`createfood:magma_cream_marshmallow_stick`
+###	Magma Cream Marshmallow 
+`createfood:magma_cream_marshmallow`
 ### Marshmallow
 `createfood:marshmallow`
 ### Marshmallow Butterscotch Fudge
@@ -560,6 +776,8 @@
 `createfood:marshmallow_chocolate`
 ### Marshmallow Chocolate Fudge
 `createfood:marshmallow_chocolate_fudge`
+###	Marshmallow Coffee Toffee Fudge 
+`createfood:marshmallow_coffee_toffee_fudge`
 ### Marshmallow Filled Dark Chocolate
 `createfood:marshmallow_dark_chocolate`
 ### Marshmallow Dark Chocolate Fudge
@@ -580,8 +798,50 @@
 `createfood:meatball_stick_1`
 `createfood:meatball_stick_2`
 `createfood:meatball_stick_3`
+###	Melon Cream Chocolate Pastry Bar 
+`createfood:melon_cream_chocolate_pastry_bar`
+###	Melon Cream Chocolate 
+`createfood:melon_cream_chocolate`
+###	Melon Cream Dark Chocolate 
+`createfood:melon_cream_dark_chocolate`
+###	Melon Cream Frosted Chocolate Sweet Roll 
+`createfood:melon_cream_frosted_chocolate_sweet_roll`
+###	Melon Cream Frosted Sweet Roll 
+`createfood:melon_cream_frosted_sweet_roll`
+###	Melon Cream Frosting Jar 
+`createfood:melon_cream_frosting_bottle`
+###	Melon Cream Frosting Bucket 
+`createfood:melon_cream_frosting_bucket`
+###	Melon Cream Glazed Chocolate Donut 
+`createfood:melon_cream_glazed_chocolate_donut`
+###	Melon Cream Glazed Donut 
+`createfood:melon_cream_glazed_donut`
+###	Melon Cream Pastry Bar 
+`createfood:melon_cream_pastry_bar`
+###	Melon Cream White Chocolate 
+`createfood:melon_cream_white_chocolate`
+###	Melon Ice Cream Bowl 
+`createfood:melon_ice_cream_bowl`
+###	Melon Ice Cream Bucket 
+`createfood:melon_ice_cream_bucket`
+###	Melon Jam  
+`createfood:melon_jam_bottle`
+###	Melon Jam Bucket 
+`createfood:melon_jam_bucket`
+###	Melon Jam Sandwich 
+`createfood:melon_jam_sandwich`
+###	Melon Milkshake  
+`createfood:melon_milkshake_bottle`
+###	Melon Milkshake Bucket 
+`createfood:melon_milkshake_bucket`
 ### Milk Powder
 `createfood:milk_powder`
+###	Milkshake  
+`createfood:milkshake_bottle`
+###	Milkshake Bucket 
+`createfood:milkshake_bucket`
+###	Minced Dragon 
+`createfood:minced_dragon`
 ### Mini Graham Cracker Pie Crust
 `createfood:mini_graham_cracker_pie_crust`
 ### Mini S'mores Pie
@@ -590,6 +850,12 @@
 `createfood:molasses_bottle`
 ### Molasses Bucket
 `createfood:molasses_bucket`
+###	Mutton Sandwich 
+`createfood:mutton_sandwich`
+###	Mutton Sandwich Beetroot 
+`createfood:mutton_sandwich_beetroot`
+###	Nacho Bowl 
+`createfood:nacho_bowl`
 ### Orange Gelatin Dessert Slice
 `createfood:orange_gelatin_dessert_slice`
 ### Orange Gelatin Mix Bucket
@@ -602,16 +868,46 @@
 `createfood:pasta_plate`
 ### Pasta with Butter
 `createfood:pasta_plate_butter`
+###	Pasta Plate Eggplant 
+`createfood:pasta_plate_eggplant`
+###	Pasta Plate Endermite Meatballs Tomato Sauce 
+`createfood:pasta_plate_endermite_meatballs_tomato_sauce`
+###	Pasta Plate Endermite Meatballs 
+`createfood:pasta_plate_endermite_meatballs`
+###	Pasta Plate Fish 
+`createfood:pasta_plate_fish`
+###	Pasta Plate Meatballs 
+`createfood:pasta_plate_meatballs`
+###	Pasta Plate Mutton Chop 
+`createfood:pasta_plate_mutton_chop`
+###	Pasta Plate Slime 
+`createfood:pasta_plate_slime`
+###	Pasta Plate Slimeballs 
+`createfood:pasta_plate_slimeballs`
+###	Pasta Plate Squid Ink 
+`createfood:pasta_plate_squid_ink`
+###	Pasta Plate Strider Meatballs Tomato Sauce 
+`createfood:pasta_plate_strider_meatballs_tomato_sauce`
+###	Pasta Plate Strider Meatballs 
+`createfood:pasta_plate_strider_meatballs`
 ### Pasta with Tomato Sauce
 `createfood:pasta_plate_tomato_sauce`
 ### Pastry Bar Base
 `createfood:pastry_bar_base`
 ### Pastry Base
 `createfood:pastry_base`
+###	Peanut Butter Apple Jam Sandwich 
+`createfood:peanut_butter_apple_jam_sandwich`
+###	Peanut Butter Chorus Fruit Jam Sandwich 
+`createfood:peanut_butter_chorus_fruit_jam_sandwich`
+###	Peanut Butter Melon Jam Sandwich 
+`createfood:peanut_butter_melon_jam_sandwich`
 ### Pink Gelatin Dessert Slice
 `createfood:pink_gelatin_dessert_slice`
 ### Pink Gelatin Mix Bucket
 `createfood:pink_gelatin_mix_bucket`
+###	Potato Chip Bowl 
+`createfood:potato_chip_bowl`
 ### Potato Chips
 `createfood:potato_chips`
 ### Powdered Sugar
@@ -624,6 +920,8 @@
 `createfood:pumpernickel_bread_slice`
 ### Pumpernickel Dough
 `createfood:pumpernickel_dough`
+###	Pumpernickel Toast Slice 
+`createfood:pumpernickel_toast_slice`
 ### Purple Gelatin Dessert Slice
 `createfood:purple_gelatin_dessert_slice`
 ### Purple Gelatin Mix Bucket
@@ -646,6 +944,8 @@
 `createfood:raw_chocolate_pastry_base`
 ### Raw Chocolate Sweet Roll Base
 `createfood:raw_chocolate_sweet_roll_base`
+###	Raw Chorus Cookie 
+`createfood:raw_chorus_cookie`
 ### Raw Cinnamon Sweet Roll Base
 `createfood:raw_cinnamon_sweet_roll_base`
 ### Raw Cookie
@@ -654,6 +954,14 @@
 `createfood:raw_dark_chips_chocolate_cookie`
 ### Raw Dark Chips Cookie
 `createfood:raw_dark_chips_cookie`
+###	Raw Endermite Meatball 
+`createfood:raw_endermite_meatball`
+###	Raw Flesh Cookie 
+`createfood:raw_flesh_cookie`
+###	Raw Ginger Cookie 
+`createfood:raw_ginger_cookie`
+###	Raw Green Tea Cookie 
+`createfood:raw_green_tea_cookie`
 ### Raw Honey Cookie
 `createfood:raw_honey_cookie`
 ### Raw Meatball
@@ -666,6 +974,12 @@
 `createfood:raw_sausage_patty`
 ### Raw Snickerdoodle
 `createfood:raw_snickerdoodle`
+###	Raw Soul Sweet Berry Cookie 
+`createfood:raw_soul_berry_cookie`
+###	Raw Spider Eye Cookie 
+`createfood:raw_spider_eye_cookie`
+###	Raw Strider Meatball 
+`createfood:raw_strider_meatball`
 ### Raw Sugar Cookie
 `createfood:raw_sugar_cookie`
 ### Raw Sweet Berry Cookie
@@ -676,6 +990,10 @@
 `createfood:raw_toffee_chips_chocolate_cookie`
 ### Raw Toffee Chips Cookie
 `createfood:raw_toffee_chips_cookie`
+###	Raw Ube Cake Base 
+`createfood:raw_ube_cake_base`
+###	Raw Ube Cookie 
+`createfood:raw_ube_cookie`
 ### Raw White Chips Chocolate Cookie
 `createfood:raw_white_chips_chocolate_cookie`
 ### Raw White Chips Cookie
@@ -698,20 +1016,44 @@
 `createfood:sausage_patty`
 ### Shredded Chicken
 `createfood:shredded_chicken`
+###	Shredded Potato 
+`createfood:shredded_potato`
+###	Sliced Beetroot 
+`createfood:sliced_beetroot`
 ### Sliced Carrot
 `createfood:sliced_carrot`
 ### Sliced Potato
 `createfood:sliced_potato`
 ### Sliced Tomato
 `createfood:sliced_tomato`
+###	Slime Bucket 
+`createfood:slime_bucket`
+###	Small Endermite Meatballs 
+`createfood:small_endermite_meatballs`
 ### Small Meatballs
 `createfood:small_meatballs`
+###	Small Slimeballs 
+`createfood:small_slimeballs`
+###	Small Strider Meatballs 
+`createfood:small_strider_meatballs`
+###	Smoked Corn Stick 
+`createfood:smoked_corn_stick`
 ### S'more
 `createfood:smore`
 ### Spicy Breakfast Sausages
 `createfood:spicy_breakfast_sausages`
 ### Spicy Chicken Nuggets
 `createfood:spicy_chicken_nuggets`
+###	Squid Ink Bucket 
+`createfood:squid_ink_bucket`
+###	Strider Meatball 
+`createfood:strider_meatball`
+###	Strider Meatball Sandwich 
+`createfood:strider_meatball_sandwich`
+###	Strider Meatball Stick 
+`createfood:strider_meatball_stick_1`
+`createfood:strider_meatball_stick_2`
+`createfood:strider_meatball_stick_3`
 ### Sugar Cane Juice Bucket
 `createfood:sugar_cane_juice_bucket`
 ### Sugar Dough
@@ -724,6 +1066,8 @@
 `createfood:toffee`
 ### Toffee Bucket
 `createfood:toffee_bucket`
+###	Toffee Chip Milkshake  
+`createfood:toffee_chip_milkshake_bottle`
 ### Toffee Chips
 `createfood:toffee_chips`
 ### Toffee Chips Chocolate Cookie
@@ -734,10 +1078,24 @@
 `createfood:toffee_fudge`
 ### Toffee Fudge Bucket
 `createfood:toffee_fudge_bucket`
+###	Tortilla Chip Bowl 
+`createfood:tortilla_chip_bowl`
+###	Ube Cake Base 
+`createfood:ube_cake_base`
+###	Ube Cream Frosting Jar 
+`createfood:ube_cream_frosting_bottle`
+###	Ube Cream Frosting Bucket 
+`createfood:ube_cream_frosting_bucket`
+###	Ube Sugar Dough 
+`createfood:ube_sugar_dough`
 ### Unbreaded Chicken Patty
 `createfood:unbreaded_chicken_patty`
 ### Vegetable Oil Bucket
 `createfood:vegetable_oil_bucket`
+###	Vegetable Sandwich Beetroot Lettuce 
+`createfood:vegetable_sandwich_beetroot_lettuce`
+###	Vegetable Sandwich Lettuce Tomato 
+`createfood:vegetable_sandwich_lettuce_tomato`
 ### White Chips Chocolate Cookie
 `createfood:white_chips_chocolate_cookie`
 ### White Chips Cookie
