@@ -1,4 +1,4 @@
-This mod includes several built-in resource packs to connect Create: Food with other mods. Resource packs include changes such as **item renames** and **new/animated textures**.
+This mod includes several built-in resource packs to connect Create: Food with other mods. Resource packs include changes such as **item renames** and **animated textures**.
 
 > Resource packs are available for the following mods:
 > * [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) 
