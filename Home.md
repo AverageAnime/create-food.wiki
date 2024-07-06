@@ -1,4 +1,4 @@
-![logo](https://github.com/AverageAnime/create-food-1.20.1/assets/150550990/473ed31f-67ad-406f-9ea4-e633aa76f49f)
+![cflogofixed](https://github.com/AverageAnime/create-food/assets/150550990/e2b1eb71-d719-4323-b4c7-e1601533ced4)
 
 ### **About:**
 
