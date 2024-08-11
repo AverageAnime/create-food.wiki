@@ -1,3 +1,7 @@
+###	Apple Cheesecake
+`createfood:apple_cheesecake`
+###	Slice of Apple Cheesecake
+`createfood:apple_cheesecake_slice`
 ###	Apple Cream Filled Chocolate
 `createfood:apple_cream_chocolate`
 ###	Apple Cream Filled Chocolate Pastry Bar
@@ -38,6 +42,8 @@
 `createfood:apple_milkshake_bottle`
 ###	Apple Milkshake Bucket 
 `createfood:apple_milkshake_bucket`
+###	Apple Pie Filling Bucket 
+`createfood:apple_pie_filling_bucket`
 ### Apple Popsicle
 `createfood:apple_popsicle`
 ### Apple Slice
@@ -178,6 +184,8 @@
 `createfood:bread_slice_mutton`
 ###	Bread Slice Peanut Butter 
 `createfood:bread_slice_peanut_butter`
+### Breakfast Bar
+`createfood:breakfast_bar`
 ### Breakfast Sausages
 `createfood:breakfast_sausages`
 ### Brown Gelatin Dessert Slice
