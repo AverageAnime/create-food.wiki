@@ -48,6 +48,10 @@
 `createfood:apple_popsicle`
 ### Apple Slice
 `createfood:apple_slice`
+###	Bacon Pizza
+`createfood:bacon_pizza`
+###	Slice of Bacon Pizza
+`createfood:bacon_pizza_slice`
 ###	Bacon Sandwich 
 `createfood:bacon_sandwich`
 ###	Bacon Sandwich Lettuce 
@@ -82,12 +86,26 @@
 `createfood:beef_bun_peanut_butter`
 ### Beef Bun (Peanut Butter, Bacon)
 `createfood:beef_bun_peanut_butter_bacon`
+### Sweet Berry Cream Cake (Chorus Fruit)
+`createfood:berry_cream_cake_chorus_fruit`
+### Sweet Berry Cream Cake (Glow Berry)
+`createfood:berry_cream_cake_glow_berry`
+### Slice of Sweet Berry Cream Cake (Chorus Fruit)
+`createfood:berry_cream_cake_slice_chorus_fruit`
+### Slice of Sweet Berry Cream Cake (Glow Berry)
+`createfood:berry_cream_cake_slice_glow_berry`
+### Slice of Sweet Berry Cream Cake (Sweet Berry)
+`createfood:berry_cream_cake_slice_sweet_berry`
+### Sweet Berry Cream Cake (Sweet Berry)
+`createfood:berry_cream_cake_sweet_berry`
 ### Sweet Berry Cream Filled Chocolate
 `createfood:berry_cream_chocolate`
 ### Sweet Berry Cream Filled Chocolate Pastry Bar
 `createfood:berry_cream_chocolate_pastry_bar`
 ### Sweet Berry Cream Filled Dark Chocolate
 `createfood:berry_cream_dark_chocolate`
+### Sweet Berry Cream Frosted Cake
+`createfood:berry_cream_frosted_cake`
 ### Sweet Berry Cream Frosted Chocolate Sweet Roll
 `createfood:berry_cream_frosted_chocolate_sweet_roll`
 ### Sweet Berry Cream Frosted Chocolate Sweet Roll (Sweet Berry)
@@ -126,6 +144,12 @@
 `createfood:berry_milkshake_bottle`
 ###	Sweet Berry Milkshake Bucket 
 `createfood:berry_milkshake_bucket`
+###	Sweet Berry Pie
+`createfood:berry_pie`
+###	Sweet Berry Pie Filling Bucket 
+`createfood:berry_pie_filling_bucket`
+###	Slice of Sweet Berry Pie
+`createfood:berry_pie_slice`
 ### Sweet Berry Popsicle
 `createfood:berry_popsicle`
 ### Biscuit
@@ -186,6 +210,8 @@
 `createfood:bread_slice_peanut_butter`
 ### Breakfast Bar
 `createfood:breakfast_bar`
+### Breakfast Plate
+`createfood:breakfast_plate`
 ### Breakfast Sausages
 `createfood:breakfast_sausages`
 ### Brown Gelatin Dessert Slice
@@ -228,6 +254,14 @@
 `createfood:cacao_nibs`
 ### Cake Base
 `createfood:cake_base`
+### Cake (Chorus Fruit)
+`createfood:cake_chorus_fruit`
+### Cake (Glow Berry)
+`createfood:cake_glow_berry`
+### Cake Slice (Chorus Fruit)
+`createfood:cake_slice_chorus_fruit`
+### Cake Slice (Glow Berry)
+`createfood:cake_slice_glow_berry`
 ### Cane Syrup Bucket
 `createfood:cane_syrup_bucket`
 ### Caramel
@@ -316,8 +350,12 @@
 `createfood:cheese_biscuit_sandwich`
 ### Cheese Block
 `createfood:cheese_block`
+### Cheese Pizza
+`createfood:cheese_pizza`
 ###	Cheese Sandwich 
 `createfood:cheese_sandwich`
+### Slice of Cheese Pizza
+`createfood:cheese_pizza_slice`
 ### Cheese Slice
 `createfood:cheese_slice`
 ### Cheeseburger
@@ -342,6 +380,12 @@
 `createfood:cheeseburger_onion_lettuce`
 ### Cheeseburger (Onion, Lettuce, Tomato)
 `createfood:cheeseburger_onion_lettuce_tomato`
+### Cheesecake
+`createfood:cheesecake`
+### Cheesecake Filling Bucket
+`createfood:cheesecake_filling_bucket`
+### Slice of Cheesecake
+`createfood:cheesecake_slice`
 ### Chicken Bun
 `createfood:chicken_bun`
 ### Chicken Bun (Bacon, Lettuce)
@@ -394,8 +438,6 @@
 `createfood:chocolate_donut_hole_sugar`
 ###	Chocolate Donut (Sugar) 
 `createfood:chocolate_donut_sugar`
-### Chocolate Filled Mini Graham Cracker Pie Crust
-`createfood:chocolate_filled_mini_graham_cracker_pie_crust`
 ### Chocolate Frosted Chocolate Sweet Roll
 `createfood:chocolate_frosted_chocolate_sweet_roll`
 ### Chocolate Frosted Sweet Roll
@@ -428,6 +470,10 @@
 `createfood:chocolate_pastry_bar_base`
 ### Chocolate Pastry Base
 `createfood:chocolate_pastry_base`
+### Chocolate Pie (Graham Cracker)
+`createfood:chocolate_pie_graham_cracker`
+### Slice of Chocolate Pie (Graham Cracker)
+`createfood:chocolate_pie_graham_cracker_slice`
 ### Chocolate Sugar Dough
 `createfood:chocolate_sugar_dough`
 ### Chocolate Sweet Roll
@@ -436,12 +482,30 @@
 `createfood:chocolate_sweet_roll_base`
 ### Chocolate Toast
 `createfood:chocolate_toast`
+###	Chorus Fruit Cheesecake
+`createfood:chorus_fruit_cheesecake`
+###	Slice of Chorus Fruit Cheesecake
+`createfood:chorus_fruit_cheesecake_slice`
+###	Chorus Fruit Cream Cake (Chorus Fruit)
+`createfood:chorus_fruit_cream_cake_chorus_fruit`
+###	Chorus Fruit Cream Cake (Glow Berry)
+`createfood:chorus_fruit_cream_cake_glow_berry`
+###	Slice of Chorus Fruit Cream Cake (Chorus Fruit)
+`createfood:chorus_fruit_cream_cake_slice_chorus_fruit`
+###	Slice of Chorus Fruit Cream Cake (Glow Berry)
+`createfood:chorus_fruit_cream_cake_slice_glow_berry`
+###	Slice of Chorus Fruit Cream Cake (Sweet Berry)
+`createfood:chorus_fruit_cream_cake_slice_sweet_berry`
+###	Chorus Fruit Cream Cake (Sweet Berry)
+`createfood:chorus_fruit_cream_cake_sweet_berry`
 ### Chorus Fruit Cream Filled Chocolate
 `createfood:chorus_fruit_cream_chocolate`
 ### Chorus Fruit Cream Filled Chocolate Pastry Bar
 `createfood:chorus_fruit_cream_chocolate_pastry_bar`
 ### Chorus Fruit Cream Filled Dark Chocolate
 `createfood:chorus_fruit_cream_dark_chocolate`
+###	Chorus Fruit Cream Frosted Cake
+`createfood:chorus_fruit_cream_frosted_cake`
 ### Chorus Fruit Cream Frosted Chocolate Sweet Roll
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll`
 ### Chorus Fruit Cream Frosted Chocolate Sweet Roll (Chorus Fruit)
@@ -480,6 +544,12 @@
 `createfood:chorus_fruit_milkshake_bottle`
 ###	Chorus Fruit Milkshake Bucket 
 `createfood:chorus_fruit_milkshake_bucket`
+###	Chorus Fruit Pie
+`createfood:chorus_fruit_pie`
+###	Chorus Fruit Pie Filling Bucket 
+`createfood:chorus_fruit_pie_filling_bucket`
+###	Slice of Chorus Fruit Pie
+`createfood:chorus_fruit_pie_slice`
 ###	Chorus Fruit Popsicle 
 `createfood:chorus_fruit_popsicle`
 ###	Chorus Fruit Slice 
@@ -506,6 +576,10 @@
 `createfood:condensed_milk_bucket`
 ###	Corn Flour 
 `createfood:corn_flour`
+###	Cream Cheese 
+`createfood:cream_cheese`
+###	Cream Cheese Bucket
+`createfood:cream_cheese_bucket`
 ### Cream Filled Chocolate
 `createfood:cream_chocolate`
 ### Cream Filled Chocolate Pastry
@@ -580,6 +654,8 @@
 `createfood:dragon_patty`
 ###	Dried Coffee Beans 
 `createfood:dried_coffee_beans`
+###	Egg Powder
+`createfood:egg_powder`
 ###	Eggplant Bun Lettuce Tomato 
 `createfood:eggplant_bun_lettuce_tomato`
 ###	Eggplant Bun Lettuce 
@@ -606,24 +682,60 @@
 `createfood:endermite_meatball_stick_3`
 ###	Espresso Powder 
 `createfood:espresso_powder`
+###	Fish Bacon Pizza
+`createfood:fish_bacon_pizza`
+###	Slice of Fish Bacon Pizza
+`createfood:fish_bacon_pizza_slice`
+###	Fish Onion Pizza
+`createfood:fish_onion_pizza`
+###	Slice of Fish Onion Pizza
+`createfood:fish_onion_pizza_slice`
+###	Fish Pizza
+`createfood:fish_pizza`
+###	Slice of Fish Pizza
+`createfood:fish_pizza_slice`
 ###	Fried Egg Hash Brown Sandwich 
 `createfood:fried_egg_hash_brown_sandwich`
+###	Fried Egg Plate 
+`createfood:fried_egg_plate`
 ### Frosted Cake
 `createfood:frosted_cake`
 ###	Frosted Ube Cake 
 `createfood:frosted_ube_cake`
+### Fruit Smoothie Bottle
+`createfood:fruit_smoothie_bottle`
+### Fruit Smoothie Bucket
+`createfood:fruit_smoothie_bucket`
 ### Gelatin
 `createfood:gelatin`
 ### Gelatin Dessert Slice
 `createfood:gelatin_dessert_slice`
 ### Gelatin Mix Bucket
 `createfood:gelatin_mix_bucket`
+###	Glow Berry Cheesecake
+`createfood:glow_berry_cheesecake`
+###	Slice of Glow Berry Cheesecake
+`createfood:glow_berry_cheesecake_slice`
+### Glow Berry Cream Cake (Chorus Fruit)
+`createfood:glow_berry_cream_cake_chorus_fruit`
+### Glow Berry Cream Cake (Glow Berry)
+`createfood:glow_berry_cream_cake_glow_berry`
+### Slice of Glow Berry Cream Cake (Chorus Fruit)
+`createfood:glow_berry_cream_cake_slice_chorus_fruit`
+### Slice of Glow Berry Cream Cake (Glow Berry)
+`createfood:glow_berry_cream_cake_slice_glow_berry`
+### Slice of Glow Berry Cream Cake (Sweet Berry)
+`createfood:glow_berry_cream_cake_slice_sweet_berry`
+### Glow Berry Cream Cake (Sweet Berry)
+`createfood:glow_berry_cream_cake_sweet_berry`
 ### Glow Berry Cream Filled Chocolate
 `createfood:glow_berry_cream_chocolate`
 ### Glow Berry Cream Filled Chocolate Pastry Bar
 `createfood:glow_berry_cream_chocolate_pastry_bar`
 ### Glow Berry Cream Filled Dark Chocolate
 `createfood:glow_berry_cream_dark_chocolate`
+### Glow Berry Cream Frosted Cake
+`createfood:glow_berry_cream_frosted_cake`
 ### Glow Berry Cream Frosted Chocolate Sweet Roll
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll`
 ### Glow Berry Cream Frosted Chocolate Sweet Roll (Glow Berry)
@@ -662,12 +774,20 @@
 `createfood:glow_berry_milkshake_bottle`
 ###	Glow Berry Milkshake Bucket 
 `createfood:glow_berry_milkshake_bucket`
+###	Glow Berry Pie
+`createfood:glow_berry_pie`
+###	Glow Berry Pie Filling Bucket 
+`createfood:glow_berry_pie_filling_bucket`
+###	Slice of Glow Berry Pie
+`createfood:glow_berry_pie_slice`
 ### Glow Berry Popsicle
 `createfood:glow_berry_popsicle`
 ### Graham Cracker
 `createfood:graham_cracker`
 ### Graham Cracker Crumbs
 `createfood:graham_cracker_crumbs`
+### Graham Cracker Pie Crust
+`createfood:graham_cracker_pie_crust`
 ### Gray Gelatin Dessert Slice
 `createfood:gray_gelatin_dessert_slice`
 ### Gray Gelatin Mix Bucket
@@ -706,6 +826,12 @@
 `createfood:hamburger_peanut_butter`
 ### Hamburger (Peanut Butter, Bacon)
 `createfood:hamburger_peanut_butter_bacon`
+###	Hash Browns Fried Egg Plate
+`createfood:hash_brown_fried_egg_plate`
+###	Hash Browns Plate
+`createfood:hash_brown_plate`
+###	Hash Browns Toast Plate
+`createfood:hash_brown_toast_plate`
 ###	Hash Browns 
 `createfood:hash_browns`
 ###	Heavy Cream  
@@ -850,6 +976,8 @@
 `createfood:milkshake_bucket`
 ###	Minced Dragon 
 `createfood:minced_dragon`
+### Mini Chocolate Pie (Graham Cracker)
+`createfood:mini_chocolate_pie_graham_cracker`
 ### Mini Graham Cracker Pie Crust
 `createfood:mini_graham_cracker_pie_crust`
 ### Mini S'mores Pie
@@ -858,6 +986,22 @@
 `createfood:molasses_bottle`
 ### Molasses Bucket
 `createfood:molasses_bucket`
+### Mushroom Bacon Pizza
+`createfood:mushroom_bacon_pizza`
+### Slice of Mushroom Bacon Pizza
+`createfood:mushroom_bacon_pizza_slice`
+### Mushroom Fish Pizza
+`createfood:mushroom_fish_pizza`
+### Slice of Mushroom Fish Pizza
+`createfood:mushroom_fish_pizza_slice`
+### Mushroom Onion Pizza
+`createfood:mushroom_onion_pizza`
+### Slice of Mushroom Onion Pizza
+`createfood:mushroom_onion_pizza_slice`
+### Mushroom Pizza
+`createfood:mushroom_pizza`
+### Slice of Mushroom Pizza
+`createfood:mushroom_pizza_slice`
 ###	Mutton Sandwich 
 `createfood:mutton_sandwich`
 ###	Mutton Sandwich Beetroot 
