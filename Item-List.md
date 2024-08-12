@@ -1066,7 +1066,8 @@
 `createfood:pink_gelatin_dessert_slice`
 ###	Pizza Dough
 `createfood:pizza_dough`
-
+###	Pizza Dough (Tomato Sauce)
+`createfood:pizza_dough_tomato_sauce`
 ### Pink Gelatin Mix Bucket
 `createfood:pink_gelatin_mix_bucket`
 ###	Potato Chip Bowl 
@@ -1089,6 +1090,16 @@
 `createfood:purple_gelatin_dessert_slice`
 ### Purple Gelatin Mix Bucket
 `createfood:purple_gelatin_mix_bucket`
+###	Raw Apple Cheesecake
+`createfood:raw_apple_cheesecake`
+###	Raw Apple Pie
+`createfood:raw_apple_pie`
+###	Raw Bacon Pizza
+`createfood:raw_bacon_pizza`
+###	Raw Berry Cheesecake
+`createfood:raw_berry_cheesecake`
+###	Raw Berry Pie
+`createfood:raw_berry_pie`
 ### Raw Butterscotch Chips Chocolate Cookie
 `createfood:raw_butterscotch_chips_chocolate_cookie`
 ### Raw Butterscotch Chips Cookie
@@ -1099,16 +1110,26 @@
 `createfood:raw_caramel_chips_chocolate_cookie`
 ### Raw Caramel Chips Cookie
 `createfood:raw_caramel_chips_cookie`
+###	Raw Cheese Pizza
+`createfood:raw_cheese_pizza`
+###	Raw Cheesecake
+`createfood:raw_cheesecake`
 ### Raw Chocolate Cookie
 `createfood:raw_chocolate_cookie`
 ### Raw Chocolate Pastry Bar Base
 `createfood:raw_chocolate_pastry_bar_base`
 ### Raw Chocolate Pastry Base
 `createfood:raw_chocolate_pastry_base`
+### Raw Chocolate Pie
+`createfood:raw_chocolate_pie`
+### Raw Chocolate Pie (Graham Cracker)
+`createfood:raw_chocolate_pie_graham_cracker`
 ### Raw Chocolate Sweet Roll Base
 `createfood:raw_chocolate_sweet_roll_base`
 ###	Raw Chorus Cookie 
 `createfood:raw_chorus_cookie`
+###	Raw Chorus Fruit Cheesecake
+`createfood:raw_chorus_fruit_cheesecake`
 ### Raw Cinnamon Sweet Roll Base
 `createfood:raw_cinnamon_sweet_roll_base`
 ### Raw Cookie
@@ -1119,22 +1140,58 @@
 `createfood:raw_dark_chips_cookie`
 ###	Raw Endermite Meatball 
 `createfood:raw_endermite_meatball`
+###	Raw Fish Bacon Pizza 
+`createfood:raw_fish_bacon_pizza`
+###	Raw Fish Onion Pizza 
+`createfood:raw_fish_onion_pizza`
+###	Raw Fish Pizza 
+`createfood:raw_fish_pizza`
 ###	Raw Flesh Cookie 
 `createfood:raw_flesh_cookie`
 ###	Raw Ginger Cookie 
 `createfood:raw_ginger_cookie`
+###	Raw Glow Berry Cheesecake
+`createfood:raw_glow_berry_cheesecake`
+###	Raw Glow Berry Pie
+`createfood:raw_glow_berry_pie`
+###	Raw Graham Cracker Pie Crust
+`createfood:raw_graham_cracker_pie_crust`
 ###	Raw Green Tea Cookie 
 `createfood:raw_green_tea_cookie`
 ### Raw Honey Cookie
 `createfood:raw_honey_cookie`
 ### Raw Meatball
 `createfood:raw_meatball`
+###	Raw Mushroom Bacon Pizza 
+`createfood:raw_mushroom_bacon_pizza`
+###	Raw Mushroom Fish Pizza 
+`createfood:raw_mushroom_fish_pizza`
+###	Raw Mushroom Onion Pizza 
+`createfood:raw_mushroom_onion_pizza`
+###	Raw Mushroom Pizza 
+`createfood:raw_mushroom_pizza`
+###	Raw Onion Bacon Pizza 
+`createfood:raw_onion_bacon_pizza`
+###	Raw Onion Pizza 
+`createfood:raw_onion_pizza`
 ### Raw Pastry Bar Base
 `createfood:raw_pastry_bar_base`
 ### Raw Pastry Base
 `createfood:raw_pastry_base`
+### Raw Pie Crust
+`createfood:raw_pie_crust`
+###	Raw Sausage Bacon Pizza 
+`createfood:raw_sausage_bacon_pizza`
+###	Raw Sausage Fish Pizza 
+`createfood:raw_sausage_fish_pizza`
+###	Raw Sausage Mushroom Pizza 
+`createfood:raw_sausage_mushroom_pizza`
+###	Raw Sausage Onion Pizza 
+`createfood:raw_sausage_onion_pizza`
 ### Raw Sausage Patty
 `createfood:raw_sausage_patty`
+###	Raw Sausage Pizza 
+`createfood:raw_sausage_pizza`
 ### Raw Snickerdoodle
 `createfood:raw_snickerdoodle`
 ###	Raw Soul Sweet Berry Cookie 
@@ -1169,14 +1226,34 @@
 `createfood:salt`
 ### Salt Dough
 `createfood:salt_dough`
+###	Sausage Bacon Pizza 
+`createfood:sausage_bacon_pizza`
+###	Slice of Sausage Bacon Pizza 
+`createfood:sausage_bacon_pizza_slice`
 ### Sausage Biscuit
 `createfood:sausage_biscuit`
 ### Sausage Biscuit Sandwich
 `createfood:sausage_biscuit_sandwich`
+###	Sausage Fish Pizza 
+`createfood:sausage_fish_pizza`
+###	Slice of Sausage Fish Pizza 
+`createfood:sausage_fish_pizza_slice`
 ### Sausage Meat
 `createfood:sausage_meat`
+###	Sausage Mushroom Pizza 
+`createfood:sausage_mushroom_pizza`
+###	Slice of Sausage Mushroom Pizza 
+`createfood:sausage_mushroom_pizza_slice`
+###	Sausage Onion Pizza 
+`createfood:sausage_onion_pizza`
+###	Slice of Sausage Onion Pizza 
+`createfood:sausage_onion_pizza_slice`
 ### Sausage Patty
 `createfood:sausage_patty`
+###	Sausage Pizza 
+`createfood:sausage_pizza`
+###	Slice of Sausage Pizza 
+`createfood:sausage_pizza_slice`
 ### Shredded Chicken
 `createfood:shredded_chicken`
 ###	Shredded Potato 
@@ -1203,6 +1280,14 @@
 `createfood:smoked_corn_stick`
 ### S'more
 `createfood:smore`
+### S'mores Pie
+`createfood:smores_pie`
+### Slice of S'mores Pie
+`createfood:smores_pie_slice`
+### Sour Cream Bottle
+`createfood:sour_cream_bottle`
+### Sour Cream Bucket
+`createfood:sour_cream_bucket`
 ### Spicy Breakfast Sausages
 `createfood:spicy_breakfast_sausages`
 ### Spicy Chicken Nuggets
@@ -1223,6 +1308,10 @@
 `createfood:sugar_dough`
 ### Sweet Roll Base
 `createfood:sweet_roll_base`
+### Toast & Fried Egg Plate
+`createfood:toast_fried_egg_plate`
+### Toast Plate
+`createfood:toast_plate`
 ### Toast Slice
 `createfood:toast_slice`
 ### Toffee
@@ -1259,6 +1348,10 @@
 `createfood:vegetable_sandwich_beetroot_lettuce`
 ###	Vegetable Sandwich Lettuce Tomato 
 `createfood:vegetable_sandwich_lettuce_tomato`
+### Vinegar Bottle
+`createfood:vinegar_bottle`
+### Vinegar Bucket
+`createfood:vinegar_bucket`
 ### White Chips Chocolate Cookie
 `createfood:white_chips_chocolate_cookie`
 ### White Chips Cookie
@@ -1289,3 +1382,7 @@
 `createfood:yellow_gelatin_dessert_slice`
 ### Yellow Gelatin Mix Bucket
 `createfood:yellow_gelatin_mix_bucket`
+### Yoghurt Bottle
+`createfood:yoghurt_bottle`
+### Yoghurt Bucket
+`createfood:yoghurt_bucket`
