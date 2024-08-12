@@ -1008,6 +1008,14 @@
 `createfood:mutton_sandwich_beetroot`
 ###	Nacho Bowl 
 `createfood:nacho_bowl`
+###	Onion Bacon Pizza 
+`createfood:onion_bacon_pizza`
+###	Slice of Onion Bacon Pizza 
+`createfood:onion_bacon_pizza_slice`
+###	Onion Pizza 
+`createfood:onion_pizza`
+###	Slice of Onion Pizza 
+`createfood:onion_pizza_slice`
 ### Orange Gelatin Dessert Slice
 `createfood:orange_gelatin_dessert_slice`
 ### Orange Gelatin Mix Bucket
@@ -1056,6 +1064,9 @@
 `createfood:peanut_butter_melon_jam_sandwich`
 ### Pink Gelatin Dessert Slice
 `createfood:pink_gelatin_dessert_slice`
+###	Pizza Dough
+`createfood:pizza_dough`
+
 ### Pink Gelatin Mix Bucket
 `createfood:pink_gelatin_mix_bucket`
 ###	Potato Chip Bowl 
