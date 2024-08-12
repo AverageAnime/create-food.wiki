@@ -694,7 +694,7 @@
 `createfood:fish_pizza`
 ###	Slice of Fish Pizza
 `createfood:fish_pizza_slice`
-###	Fried Egg Hash Brown Sandwich 
+###	Fried Egg & Hash Brown Sandwich 
 `createfood:fried_egg_hash_brown_sandwich`
 ###	Fried Egg Plate 
 `createfood:fried_egg_plate`
@@ -826,11 +826,11 @@
 `createfood:hamburger_peanut_butter`
 ### Hamburger (Peanut Butter, Bacon)
 `createfood:hamburger_peanut_butter_bacon`
-###	Hash Browns Fried Egg Plate
+###	Hash Browns & Fried Egg Plate
 `createfood:hash_brown_fried_egg_plate`
-###	Hash Browns Plate
+###	Hash Brown Plate
 `createfood:hash_brown_plate`
-###	Hash Browns Toast Plate
+###	Hash Browns & Toast Plate
 `createfood:hash_brown_toast_plate`
 ###	Hash Browns 
 `createfood:hash_browns`
