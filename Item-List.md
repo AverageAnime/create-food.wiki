@@ -700,8 +700,6 @@
 `createfood:fried_egg_plate`
 ### Frosted Cake
 `createfood:frosted_cake`
-###	Frosted Ube Cake 
-`createfood:frosted_ube_cake`
 ### Fruit Smoothie Bottle
 `createfood:fruit_smoothie_bottle`
 ### Fruit Smoothie Bucket
@@ -1334,6 +1332,8 @@
 `createfood:tortilla_chip_bowl`
 ###	Ube Cake Base 
 `createfood:ube_cake_base`
+###	Ube Cream Frosted Ube Cake 
+`createfood:ube_cream_frosted_ube_cake`
 ###	Ube Cream Frosting Jar 
 `createfood:ube_cream_frosting_bottle`
 ###	Ube Cream Frosting Bucket 
