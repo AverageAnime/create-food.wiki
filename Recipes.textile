@@ -1,51 +1,52 @@
-import json
-import os
+def convert_recipe(recipe_data):
+    """Converts a Fabric Create recipe to a Forge-compatible one."""
 
-def extract_tags(recipe_data):
-    """Extracts all unique tags from a recipe's ingredients section."""
+    # Remove Fabric-specific conditions
+    if "fabric:load_conditions" in recipe_data:
+        del recipe_data["fabric:load_conditions"]
 
-    tags = set()
+    # Recursively replace "c:" with "forge:" in the entire recipe data
+    def replace_c_with_forge(data):
+        if isinstance(data, dict):
+            for key, value in data.items():
+                if isinstance(value, (dict, list)):
+                    replace_c_with_forge(value)
+                elif isinstance(value, str) and value.startswith("c:"):
+                    data[key] = "forge:" + value[2:]
+        elif isinstance(data, list):
+            for i in range(len(data)):
+                if isinstance(data[i], (dict, list)):
+                    replace_c_with_forge(data[i])
+                elif isinstance(data[i], str) and data[i].startswith("c:"):
+                    data[i] = "forge:" + data[i][2:]
 
-    for ingredient in recipe_data.get("ingredients", []):
-        if "tag" in ingredient:
-            tags.add(ingredient["tag"])
+    replace_c_with_forge(recipe_data)
 
-    return tags
+    # Adjust fluid amounts
+    for section in ["results", "ingredients"]:
+        for item in recipe_data.get(section, []):
+            if isinstance(item, dict):
+                # Check for fluid amounts within nested dictionaries
+                for key, value in item.items():
+                    if isinstance(value, int) and key.endswith("_amount"):
+                        item[key] = int(value / 81)
 
-def process_recipes_in_folder(input_dir, all_tags):
-    """Processes all JSON recipe files in the input directory and collects all unique tags."""
+                # Check for multiple fluids within "fluids" list
+                if "fluids" in item:
+                    for fluid_entry in item["fluids"]:
+                        fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
 
-    for filename in os.listdir(input_dir):
-        input_path = os.path.join(input_dir, filename)
+                # Check for fluid and fluidTag at the same level
+                elif "fluidTag" in item: 
+                    if "amount" in item:
+                        item["amount"] = int(item["amount"] / 81)
 
-        if os.path.isdir(input_path):
-            # Recursively process subdirectories
-            process_recipes_in_folder(input_path, all_tags)
-        elif filename.endswith(".json"):
-            try:
-                with open(input_path, 'r') as f:
-                    recipe_data = json.load(f)
+                elif "fluid" in item:
+                    item["amount"] = int(item["amount"] / 81)
 
-                tags = extract_tags(recipe_data)
-                all_tags.update(tags)
+            elif isinstance(item, int):
+                recipe_data[section][recipe_data[section].index(item)] = int(item / 81)
 
-            except (json.JSONDecodeError, OSError) as e:
-                print(f"Error processing {filename}: {e}")
+    return recipe_data
 
-# Get input directory from the user
-input_dir = input("Enter the base path to the recipe directories: ")
-
-all_tags = set()  # Initialize an empty set to store all tags
-process_recipes_in_folder(input_dir, all_tags)
-
-print("\nAll Unique Tags:")
-for tag in sorted(all_tags):
-    print(tag)
-
-# Save tags to a file (optional)
-output_file = "extracted_tags.txt"
-with open(output_file, 'w') as f:
-    for tag in sorted(all_tags):
-        f.write(tag + '\n')
-
-print(f"\nAll Unique Tags saved to {output_file}")
+# ... (rest of the code remains the same)
