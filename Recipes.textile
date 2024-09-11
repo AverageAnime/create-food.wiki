@@ -1,3 +1,6 @@
+import json
+import os
+
 def convert_recipe(recipe_data):
     """Converts a Fabric Create recipe to a Forge-compatible one."""
 
@@ -5,12 +8,22 @@ def convert_recipe(recipe_data):
     if "fabric:load_conditions" in recipe_data:
         del recipe_data["fabric:load_conditions"]
 
-    # Adjust fluid amounts (in "results" and "ingredients")
+    # Adjust fluid amounts
     for section in ["results", "ingredients"]:
         for item in recipe_data.get(section, []):
             if isinstance(item, dict):
-                if "fluid" in item:
+                # Check for fluid amounts within nested dictionaries
+                for key, value in item.items():
+                    if isinstance(value, int) and key.endswith("_amount"): 
+                        item[key] = int(value / 81)
+
+                # Check for multiple fluids within "fluids" list
+                if "fluids" in item:
+                    for fluid_entry in item["fluids"]:
+                        fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
+                elif "fluid" in item:
                     item["amount"] = int(item["amount"] / 81)
+
             elif isinstance(item, int):
                 recipe_data[section][recipe_data[section].index(item)] = int(item / 81)
 
