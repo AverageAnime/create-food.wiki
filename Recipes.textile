@@ -24,7 +24,7 @@ def convert_recipe(recipe_data):
 
                 # Check for fluid and fluidTag at the same level
                 elif "fluid" in item and "fluidTag" in item:
-                    item["amount"] = int(item["amount"] / 81)
+                    item["amount"] = int(item["amount"] / 81)  # Adjust the amount here
                     if item["fluidTag"].startswith("c:"):
                         item["fluidTag"] = "forge:" + item["fluidTag"][2:]
 
