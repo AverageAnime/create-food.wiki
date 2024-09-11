@@ -1,6 +1,3 @@
-import json
-import os
-
 def convert_recipe(recipe_data):
     """Converts a Fabric Create recipe to a Forge-compatible one."""
 
@@ -21,13 +18,20 @@ def convert_recipe(recipe_data):
                 if "fluids" in item:
                     for fluid_entry in item["fluids"]:
                         fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
+                        # Update fluid tag prefix if present
+                        if "fluidTag" in fluid_entry and fluid_entry["fluidTag"].startswith("c:"):
+                            fluid_entry["fluidTag"] = "forge:" + fluid_entry["fluidTag"][2:]
+
                 elif "fluid" in item:
                     item["amount"] = int(item["amount"] / 81)
+                # Update fluid tag prefix if present
+                elif "fluidTag" in item and item["fluidTag"].startswith("c:"):
+                    item["fluidTag"] = "forge:" + item["fluidTag"][2:]
 
             elif isinstance(item, int):
                 recipe_data[section][recipe_data[section].index(item)] = int(item / 81)
 
-    # Update tag prefixes
+    # Update tag prefixes (for non-fluid ingredients)
     for ingredient in recipe_data.get("ingredients", []):
         if "tag" in ingredient and ingredient["tag"].startswith("c:"):
             ingredient["tag"] = "forge:" + ingredient["tag"][2:]
