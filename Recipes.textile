@@ -18,19 +18,20 @@ def convert_recipe(recipe_data):
                 if "fluids" in item:
                     for fluid_entry in item["fluids"]:
                         fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
-                        # Update fluid tag prefix if present
+                        # Update fluid tag prefix if it starts with 'c:'
                         if "fluidTag" in fluid_entry and fluid_entry["fluidTag"].startswith("c:"):
                             fluid_entry["fluidTag"] = "forge:" + fluid_entry["fluidTag"][2:]
 
                 # Check for fluid and fluidTag at the same level
                 elif "fluid" in item and "fluidTag" in item:
-                    item["amount"] = int(item["amount"] / 81)  # Adjust the amount here
+                    item["amount"] = int(item["amount"] / 81)  # Adjust the amount
+                    # Update fluid tag prefix if it starts with 'c:'
                     if item["fluidTag"].startswith("c:"):
                         item["fluidTag"] = "forge:" + item["fluidTag"][2:]
 
                 elif "fluid" in item:
                     item["amount"] = int(item["amount"] / 81)
-                # Update fluid tag prefix if present
+                # Update fluid tag prefix if it starts with 'c:'
                 elif "fluidTag" in item and item["fluidTag"].startswith("c:"):
                     item["fluidTag"] = "forge:" + item["fluidTag"][2:]
 
