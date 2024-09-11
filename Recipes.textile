@@ -11,7 +11,7 @@ def convert_recipe(recipe_data):
             if isinstance(item, dict):
                 # Check for fluid amounts within nested dictionaries
                 for key, value in item.items():
-                    if isinstance(value, int) and key.endswith("_amount"): 
+                    if isinstance(value, int) and key.endswith("_amount"):
                         item[key] = int(value / 81)
 
                 # Check for multiple fluids within "fluids" list
@@ -21,6 +21,12 @@ def convert_recipe(recipe_data):
                         # Update fluid tag prefix if present
                         if "fluidTag" in fluid_entry and fluid_entry["fluidTag"].startswith("c:"):
                             fluid_entry["fluidTag"] = "forge:" + fluid_entry["fluidTag"][2:]
+
+                # Check for fluid and fluidTag at the same level
+                elif "fluid" in item and "fluidTag" in item:
+                    item["amount"] = int(item["amount"] / 81)
+                    if item["fluidTag"].startswith("c:"):
+                        item["fluidTag"] = "forge:" + item["fluidTag"][2:]
 
                 elif "fluid" in item:
                     item["amount"] = int(item["amount"] / 81)
