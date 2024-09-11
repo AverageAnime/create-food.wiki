@@ -1,46 +1,43 @@
-def convert_recipe(recipe_data):
-    """Converts a Fabric Create recipe to a Forge-compatible one."""
+import json
+import os
 
-    # Remove Fabric-specific conditions
-    if "fabric:load_conditions" in recipe_data:
-        del recipe_data["fabric:load_conditions"]
+def extract_tags(recipe_data):
+    """Extracts all unique tags from a recipe's ingredients section."""
 
-    # Adjust fluid amounts
-    for section in ["results", "ingredients"]:
-        for item in recipe_data.get(section, []):
-            if isinstance(item, dict):
-                # Check for fluid amounts within nested dictionaries
-                for key, value in item.items():
-                    if isinstance(value, int) and key.endswith("_amount"):
-                        item[key] = int(value / 81)
+    tags = set()  # Use a set to store unique tags
 
-                # Check for multiple fluids within "fluids" list
-                if "fluids" in item:
-                    for fluid_entry in item["fluids"]:
-                        fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
-                        # Update fluid tag prefix if it starts with 'c:'
-                        if "fluidTag" in fluid_entry and fluid_entry["fluidTag"].startswith("c:"):
-                            fluid_entry["fluidTag"] = "forge:" + fluid_entry["fluidTag"][2:]
-
-                # Check for fluid and fluidTag at the same level
-                elif "fluidTag" in item: 
-                    if "amount" in item:
-                        item["amount"] = int(item["amount"] / 81)  # Adjust the amount
-                    # Update fluid tag prefix if it starts with 'c:'
-                    if item["fluidTag"].startswith("c:"):
-                        item["fluidTag"] = "forge:" + item["fluidTag"][2:]
-
-                elif "fluid" in item:
-                    item["amount"] = int(item["amount"] / 81)
-
-            elif isinstance(item, int):
-                recipe_data[section][recipe_data[section].index(item)] = int(item / 81)
-
-    # Update tag prefixes (for non-fluid ingredients)
     for ingredient in recipe_data.get("ingredients", []):
-        if "tag" in ingredient and ingredient["tag"].startswith("c:"):
-            ingredient["tag"] = "forge:" + ingredient["tag"][2:]
+        if "tag" in ingredient:
+            tags.add(ingredient["tag"])
 
-    return recipe_data
+    return tags
 
-# ... (rest of the code remains the same)
+def process_recipes_for_tags(input_dir):
+    """Processes all JSON recipe files in the input directory and collects all unique tags."""
+
+    all_tags = set()
+
+    for filename in os.listdir(input_dir):
+        if filename.endswith(".json"):
+            input_path = os.path.join(input_dir, filename)
+
+            try:
+                with open(input_path, 'r') as f:
+                    recipe_data = json.load(f)
+
+                tags = extract_tags(recipe_data)
+                all_tags.update(tags)
+
+            except (json.JSONDecodeError, OSError) as e:
+                print(f"Error processing {filename}: {e}")
+
+    return all_tags
+
+# Get input directory from the user
+input_dir = input("Enter the path to the recipe directory: ")
+
+all_tags = process_recipes_for_tags(input_dir)
+
+print("\nAll Unique Tags:")
+for tag in sorted(all_tags):  # Sort for better readability
+    print(tag)
