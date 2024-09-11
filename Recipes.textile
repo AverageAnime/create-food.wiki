@@ -4,7 +4,7 @@ import os
 def extract_tags(recipe_data):
     """Extracts all unique tags from a recipe's ingredients section."""
 
-    tags = set()  # Use a set to store unique tags
+    tags = set()
 
     for ingredient in recipe_data.get("ingredients", []):
         if "tag" in ingredient:
@@ -12,15 +12,16 @@ def extract_tags(recipe_data):
 
     return tags
 
-def process_recipes_for_tags(input_dir):
+def process_recipes_in_folder(input_dir, all_tags):
     """Processes all JSON recipe files in the input directory and collects all unique tags."""
 
-    all_tags = set()
-
     for filename in os.listdir(input_dir):
-        if filename.endswith(".json"):
-            input_path = os.path.join(input_dir, filename)
+        input_path = os.path.join(input_dir, filename)
 
+        if os.path.isdir(input_path):
+            # Recursively process subdirectories
+            process_recipes_in_folder(input_path, all_tags)
+        elif filename.endswith(".json"):
             try:
                 with open(input_path, 'r') as f:
                     recipe_data = json.load(f)
@@ -31,13 +32,20 @@ def process_recipes_for_tags(input_dir):
             except (json.JSONDecodeError, OSError) as e:
                 print(f"Error processing {filename}: {e}")
 
-    return all_tags
-
 # Get input directory from the user
-input_dir = input("Enter the path to the recipe directory: ")
+input_dir = input("Enter the base path to the recipe directories: ")
 
-all_tags = process_recipes_for_tags(input_dir)
+all_tags = set()  # Initialize an empty set to store all tags
+process_recipes_in_folder(input_dir, all_tags)
 
 print("\nAll Unique Tags:")
-for tag in sorted(all_tags):  # Sort for better readability
+for tag in sorted(all_tags):
     print(tag)
+
+# Save tags to a file (optional)
+output_file = "extracted_tags.txt"
+with open(output_file, 'w') as f:
+    for tag in sorted(all_tags):
+        f.write(tag + '\n')
+
+print(f"\nAll Unique Tags saved to {output_file}")
