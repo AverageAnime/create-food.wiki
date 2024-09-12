@@ -1,6 +1,3 @@
-import json
-import os
-
 def collect_food_names(directory_path):
     food_names = []
 
@@ -18,6 +15,7 @@ def collect_food_names(directory_path):
                                 print(f"    Key: {key}")
                                 if key == 'id' and item[key].startswith("createfood:"):
                                     food_name = item[key].split(":")[1]
+                                    effects = []  # List to store effects for this food
 
                                     # Determine the duration based on the filename prefix
                                     duration = 600  # Default for "brief"
@@ -28,20 +26,36 @@ def collect_food_names(directory_path):
                                     elif "long" in filename:
                                         duration = 6000
 
-                                    # Add the appropriate effect string based on keywords in the filename
+                                    # Add the appropriate effect strings based on keywords in the filename
                                     if "comfort" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(ModEffects.COMFORT.get(), {duration}, 0),1.0f)"
-                                    elif "nourishment" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(ModEffects.NOURISHMENT.get(), {duration}, 0),1.0f)"
-                                    elif "speed" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED.get(), {duration}, 0),1.0f)"
-                                    elif "jump_boost" in filename or "jump" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(MobEffects.JUMP.get(), {duration}, 0),1.0f)"
-                                    elif "haste" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(MobEffects.DIG_SPEED.get(), {duration}, 0),1.0f)"
-                                    elif "strength" in filename:
-                                        food_name += f" .effect(new MobEffectInstance(MobEffects.DAMAGE_BOOST.get(), {duration}, 0),1.0f)" 
+                                        effects.append(f"new MobEffectInstance(ModEffects.COMFORT.get(), {duration}, 0),1.0f")
+                                    if "nourishment" in filename:
+                                        effects.append(f"new MobEffectInstance(ModEffects.NOURISHMENT.get(), {duration}, 0),1.0f")
+                                    if "speed" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.MOVEMENT_SPEED.get(), {duration}, 0),1.0f")
+                                    if "jump_boost" in filename or "jump" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.JUMP.get(), {duration}, 0),1.0f")
+                                    if "haste" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.DIG_SPEED.get(), {duration}, 0),1.0f")
+                                    if "strength" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.DAMAGE_BOOST.get(), {duration}, 0),1.0f") 
+                                    if "glowing" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.GLOWING.get(), {duration}, 0),1.0f")
+                                    if "night_vision" in filename or "night" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.NIGHT_VISION.get(), {duration}, 0),1.0f")
+                                    if "slow_falling" in filename or "slow" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.SLOW_FALLING.get(), {duration}, 0),1.0f")
+                                    if "luck" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.LUCK.get(), {duration}, 0),1.0f")
+                                    if "fire_resistance" in filename or "fire" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.FIRE_RESISTANCE.get(), {duration}, 0),1.0f")
+                                    if "absorption" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.ABSORPTION.get(), {duration}, 0),1.0f")
+                                    if "regeneration" in filename or "regen" in filename:
+                                        effects.append(f"new MobEffectInstance(MobEffects.REGENERATION.get(), {duration}, 0),1.0f")
 
+                                    if effects:
+                                        food_name += " .effect(" + ", ".join(effects) + ")" 
                                     food_names.append(food_name)
                                     print(f"      Added food name: {food_name}")
 
@@ -62,7 +76,3 @@ def collect_food_names(directory_path):
             break
         else:
             pass 
-
-if __name__ == "__main__":
-    directory_path = input("Enter the directory path: ") 
-    collect_food_names(directory_path)
