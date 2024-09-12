@@ -1,52 +1,68 @@
-def convert_recipe(recipe_data):
-    """Converts a Fabric Create recipe to a Forge-compatible one."""
+import json
+import os
 
-    # Remove Fabric-specific conditions
-    if "fabric:load_conditions" in recipe_data:
-        del recipe_data["fabric:load_conditions"]
+def collect_food_names(directory_path):
+    food_names = []
 
-    # Recursively replace "c:" with "forge:" in the entire recipe data
-    def replace_c_with_forge(data):
-        if isinstance(data, dict):
-            for key, value in data.items():
-                if isinstance(value, (dict, list)):
-                    replace_c_with_forge(value)
-                elif isinstance(value, str) and value.startswith("c:"):
-                    data[key] = "forge:" + value[2:]
-        elif isinstance(data, list):
-            for i in range(len(data)):
-                if isinstance(data[i], (dict, list)):
-                    replace_c_with_forge(data[i])
-                elif isinstance(data[i], str) and data[i].startswith("c:"):
-                    data[i] = "forge:" + data[i][2:]
+    for filename in os.listdir(directory_path):
+        if filename.startswith(("brief", "short", "medium", "long")): 
+            print(f"Processing file: {filename}")
+            try:
+                with open(os.path.join(directory_path, filename), "r") as file:
+                    data = json.load(file)
+                    print(f"  Data loaded from file: {data}")
 
-    replace_c_with_forge(recipe_data)
+                    if 'values' in data and isinstance(data['values'], list):
+                        for item in data['values']:
+                            for key in item.keys():
+                                print(f"    Key: {key}")
+                                if key == 'id' and item[key].startswith("createfood:"):
+                                    food_name = item[key].split(":")[1]
 
-    # Adjust fluid amounts
-    for section in ["results", "ingredients"]:
-        for item in recipe_data.get(section, []):
-            if isinstance(item, dict):
-                # Check for fluid amounts within nested dictionaries
-                for key, value in item.items():
-                    if isinstance(value, int) and key.endswith("_amount"):
-                        item[key] = int(value / 81)
+                                    # Determine the duration based on the filename prefix
+                                    duration = 600  # Default for "brief"
+                                    if "short" in filename:
+                                        duration = 1200
+                                    elif "medium" in filename:
+                                        duration = 3600
+                                    elif "long" in filename:
+                                        duration = 6000
 
-                # Check for multiple fluids within "fluids" list
-                if "fluids" in item:
-                    for fluid_entry in item["fluids"]:
-                        fluid_entry["amount"] = int(fluid_entry["amount"] / 81)
+                                    # Add the appropriate effect string based on keywords in the filename
+                                    if "comfort" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(ModEffects.COMFORT.get(), {duration}, 0),1.0f)"
+                                    elif "nourishment" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(ModEffects.NOURISHMENT.get(), {duration}, 0),1.0f)"
+                                    elif "speed" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED.get(), {duration}, 0),1.0f)"
+                                    elif "jump_boost" in filename or "jump" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(MobEffects.JUMP.get(), {duration}, 0),1.0f)"
+                                    elif "haste" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(MobEffects.DIG_SPEED.get(), {duration}, 0),1.0f)"
+                                    elif "strength" in filename:
+                                        food_name += f" .effect(new MobEffectInstance(MobEffects.DAMAGE_BOOST.get(), {duration}, 0),1.0f)" 
 
-                # Check for fluid and fluidTag at the same level
-                elif "fluidTag" in item: 
-                    if "amount" in item:
-                        item["amount"] = int(item["amount"] / 81)
+                                    food_names.append(food_name)
+                                    print(f"      Added food name: {food_name}")
 
-                elif "fluid" in item:
-                    item["amount"] = int(item["amount"] / 81)
+            except json.JSONDecodeError as e:
+                print(f"Error parsing JSON in {filename}: {e}")
 
-            elif isinstance(item, int):
-                recipe_data[section][recipe_data[section].index(item)] = int(item / 81)
+    if food_names: 
+        with open("food_names.txt", "w") as output_file:
+            for name in food_names:
+                output_file.write(name + "\n")
+        print("Food names written to food_names.txt")
+    else:
+        print("No food names found in the specified directory.")
 
-    return recipe_data
+    while True:
+        user_input = input("Enter 'exit' to quit, or any other key to continue: ")
+        if user_input.lower() == 'exit':
+            break
+        else:
+            pass 
 
-# ... (rest of the code remains the same)
+if __name__ == "__main__":
+    directory_path = input("Enter the directory path: ") 
+    collect_food_names(directory_path)
