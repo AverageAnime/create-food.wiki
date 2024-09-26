@@ -1,3 +1,5 @@
+# Create Food - 1.1.2
+
 # Dependencies
 | Mod | Fabric | Forge |
 |---------|------------------|-------------------------|
