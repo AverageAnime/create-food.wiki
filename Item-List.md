@@ -1,3 +1,5 @@
+# Create Food - 1.1.2
+
 ###	Apple Cheesecake
 `createfood:apple_cheesecake`
 ###	Slice of Apple Cheesecake
@@ -28,6 +30,8 @@
 `createfood:apple_ice_cream_bowl`
 ###	Apple Ice Cream Bucket 
 `createfood:apple_ice_cream_bucket`
+### Scoop of Apple Ice Cream
+`createfood:apple_ice_cream_stick`
 ###	Apple Jam 
 `createfood:apple_jam_bottle`
 ###	Apple Jam Bucket 
@@ -130,6 +134,8 @@
 `createfood:berry_ice_cream_bowl`
 ###	Sweet Berry Ice Cream Bucket 
 `createfood:berry_ice_cream_bucket`
+### Scoop of Sweet Berry Ice Cream
+`createfood:berry_ice_cream_stick`
 ###	Sweet Berry Jam  
 `createfood:berry_jam_bottle`
 ###	Sweet Berry Jam Bucket 
@@ -426,6 +432,32 @@
 `createfood:chocolate_cookie`
 ### Chocolate Covered Marshmallow Stick
 `createfood:chocolate_covered_marshmallow_stick`
+### Chocolate Cream Cake (Butterscotch)
+`createfood:chocolate_cream_cake_butterscotch`
+### Chocolate Cream Cake (Caramel)
+`createfood:chocolate_cream_cake_caramel`
+### Chocolate Cream Cake (Chocolate)
+`createfood:chocolate_cream_cake_chocolate`
+### Chocolate Cream Cake (Dark Chocolate)
+`createfood:chocolate_cream_cake_dark_chocolate`
+### Chocolate Cream Cake Slice (Butterscotch)
+`createfood:chocolate_cream_cake_slice_butterscotch`
+### Chocolate Cream Cake Slice (Caramel)
+`createfood:chocolate_cream_cake_slice_caramel`
+### Chocolate Cream Cake Slice (Chocolate)
+`createfood:chocolate_cream_cake_slice_chocolate`
+### ### Chocolate Cream Cake Slice (Dark Chocolate)
+`createfood:chocolate_cream_cake_slice_dark_chocolate`
+### ### Chocolate Cream Cake Slice (Toffee)
+`createfood:chocolate_cream_cake_slice_toffee`
+### ### Chocolate Cream Cake Slice (White Chocolate)
+`createfood:chocolate_cream_cake_slice_white_chocolate`
+### ### Chocolate Cream Cake (Toffee)
+`createfood:chocolate_cream_cake_toffee`
+### ### Chocolate Cream Cake (White Chocolate)
+`createfood:chocolate_cream_cake_white_chocolate`
+### ### Chocolate Cream Frosted Cake 
+`createfood:chocolate_cream_frosted_cake`
 ### Chocolate Cream Frosting Jar
 `createfood:chocolate_cream_frosting_bottle`
 ### Chocolate Cream Frosting Bucket
@@ -452,10 +484,26 @@
 `createfood:chocolate_glazed_chocolate_donut`
 ### Chocolate Glazed Donut
 `createfood:chocolate_glazed_donut`
+### Chocolate Graham Cracker
+`createfood:chocolate_graham_cracker`
+### Chocolate Graham Cracker Crumbs
+`createfood:chocolate_graham_cracker_crumbs`
+### Chocolate Graham Cracker (Ice Cream)
+`createfood:chocolate_graham_cracker_ice_cream`
+### Chocolate Graham Cracker (Neapolitan Scoop #1)
+`createfood:chocolate_graham_cracker_neapolitan_scoop_1`
+### Chocolate Graham Cracker (Neapolitan Scoop #2)
+`createfood:chocolate_graham_cracker_neapolitan_scoop_2`
+### Chocolate Graham Cracker (Neapolitan Scoop #3)
+`createfood:chocolate_graham_cracker_neapolitan_scoop_3`
+### Chocolate Graham Cracker Pie Crust
+`createfood:chocolate_graham_cracker_pie_crust`
 ###	Chocolate Ice Cream Bowl 
 `createfood:chocolate_ice_cream_bowl`
 ###	Chocolate Ice Cream Bucket 
 `createfood:chocolate_ice_cream_bucket`
+### Scoop of Chocolate Ice Cream
+`createfood:chocolate_ice_cream_stick`
 ### Chocolate Milk
 `createfood:chocolate_milk_bottle`
 ### Chocolate Milk Bucket
@@ -530,6 +578,8 @@
 `createfood:chorus_fruit_ice_cream_bowl`
 ###	Chorus Fruit Ice Cream Bucket 
 `createfood:chorus_fruit_ice_cream_bucket`
+### Scoop of Chorus Fruit Ice Cream
+`createfood:chorus_fruit_ice_cream_stick`
 ###	Chorus Fruit Jam  
 `createfood:chorus_fruit_jam_bottle`
 ###	Chorus Fruit Jam Bucket 
@@ -574,6 +624,14 @@
 `createfood:condensed_milk_bottle`
 ### Condensed Milk Bucket
 `createfood:condensed_milk_bucket`
+### Cookies & Cream Pie
+`createfood:cookie_cream_pie`
+### Slice of Cookies & Cream Pie
+`createfood:cookie_cream_pie_slice`
+### Cookie Crumbs
+`createfood:cookie_crumbs`
+### Cotton Candy
+`createfood:cotton_candy_stick`
 ###	Corn Flour 
 `createfood:corn_flour`
 ###	Cream Cheese 
@@ -596,6 +654,16 @@
 `createfood:cream_glazed_donut`
 ### Cream Filled Pastry
 `createfood:cream_pastry`
+### Cream Pie (Chocolate Graham Cracker)
+`createfood:cream_pie_chocolate_graham_cracker`
+### Slice of Cream Pie (Chocolate Graham Cracker)
+`createfood:cream_pie_chocolate_graham_cracker_slice`
+### Cream Pie Filling Bucket
+`createfood:cream_pie_filling_bucket`
+### Cream Pie (Graham Cracker)
+`createfood:cream_pie_graham_cracker`
+### Slice of Cream Pie (Graham Cracker)
+`createfood:cream_pie_graham_cracker_slice`
 ### Cream Filled White Chocolate
 `createfood:cream_white_chocolate`
 ### Cyan Gelatin Dessert Slice
@@ -758,6 +826,8 @@
 `createfood:glow_berry_ice_cream_bowl`
 ###	Glow Berry Ice Cream Bucket 
 `createfood:glow_berry_ice_cream_bucket`
+### Scoop of Glow Berry Ice Cream
+`createfood:glow_berry_ice_cream_stick`
 ###	Glow Berry Jam  
 `createfood:glow_berry_jam_bottle`
 ###	Glow Berry Jam Bucket 
@@ -782,8 +852,14 @@
 `createfood:glow_berry_popsicle`
 ### Graham Cracker
 `createfood:graham_cracker`
+### Graham Cracker (Chocolate)
+`createfood:graham_cracker_chocolate`
+### Graham Cracker (Chocolate, Marshmallow)
+`createfood:graham_cracker_chocolate_marshmallow`
 ### Graham Cracker Crumbs
 `createfood:graham_cracker_crumbs`
+### Graham Cracker (Marshmallow)
+`createfood:graham_cracker_marshmallow`
 ### Graham Cracker Pie Crust
 `createfood:graham_cracker_pie_crust`
 ### Gray Gelatin Dessert Slice
@@ -878,6 +954,12 @@
 `createfood:ice_cream_bowl`
 ###	Ice Cream Bucket 
 `createfood:ice_cream_bucket`
+### Ice Cream Sandwich
+`createfood:ice_cream_sandwich`
+### Ice Cream Sandwich (Neapolitan)
+`createfood:ice_cream_sandwich_neapolitan`
+### Scoop of Ice Cream
+`createfood:ice_cream_stick`
 ### Light Blue Gelatin Dessert Slice
 `createfood:light_blue_gelatin_dessert_slice`
 ### Light Blue Gelatin Mix Bucket
@@ -956,6 +1038,8 @@
 `createfood:melon_ice_cream_bowl`
 ###	Melon Ice Cream Bucket 
 `createfood:melon_ice_cream_bucket`
+### Scoop of Melon Ice Cream
+`createfood:melon_ice_cream_stick`
 ###	Melon Jam  
 `createfood:melon_jam_bottle`
 ###	Melon Jam Bucket 
@@ -974,8 +1058,16 @@
 `createfood:milkshake_bucket`
 ###	Minced Dragon 
 `createfood:minced_dragon`
+### Mini Chocolate Graham Cracker Pie Crust
+`createfood:mini_chocolate_graham_cracker_pie_crust`
 ### Mini Chocolate Pie (Graham Cracker)
 `createfood:mini_chocolate_pie_graham_cracker`
+### Mini Cookies & Cream Pie
+`createfood:mini_cookie_cream_pie`
+### Mini Cream Pie (Chocolate Graham Cracker)
+`createfood:mini_cream_pie_chocolate_graham_cracker`
+### Mini Cream Pie (Graham Cracker)
+`createfood:mini_cream_pie_graham_cracker`
 ### Mini Graham Cracker Pie Crust
 `createfood:mini_graham_cracker_pie_crust`
 ### Mini S'mores Pie
@@ -1114,6 +1206,8 @@
 `createfood:raw_cheesecake`
 ### Raw Chocolate Cookie
 `createfood:raw_chocolate_cookie`
+### Raw Chocolate Graham Cracker Pie Crust
+`createfood:raw_chocolate_graham_cracker_pie_crust`
 ### Raw Chocolate Pastry Bar Base
 `createfood:raw_chocolate_pastry_bar_base`
 ### Raw Chocolate Pastry Base
@@ -1132,6 +1226,10 @@
 `createfood:raw_cinnamon_sweet_roll_base`
 ### Raw Cookie
 `createfood:raw_cookie`
+### Raw Cream Pie (Chocolate Graham Cracker)
+`createfood:raw_cream_pie_chocolate_graham_cracker`
+### Raw Cream Pie (Graham Cracker)
+`createfood:raw_cream_pie_graham_cracker`
 ### Raw Dark Chips Chocolate Cookie
 `createfood:raw_dark_chips_chocolate_cookie`
 ### Raw Dark Chips Cookie
@@ -1160,6 +1258,16 @@
 `createfood:raw_honey_cookie`
 ### Raw Meatball
 `createfood:raw_meatball`
+### Raw Mini Chocolate Graham Cracker Pie Crust
+`createfood:raw_mini_chocolate_graham_cracker_pie_crust`
+### Raw Mini Chocolate Pie (Graham Cracker)
+`createfood:raw_mini_chocolate_pie_graham_cracker`
+### Raw Mini Cream Pie (Chocolate Graham Cracker)
+`createfood:raw_mini_cream_pie_chocolate_graham_cracker`
+### Raw Mini Cream Pie (Graham Cracker)
+`createfood:raw_mini_cream_pie_graham_cracker`
+### Raw Mini Graham Cracker Pie Crust
+`createfood:raw_mini_graham_cracker_pie_crust`
 ###	Raw Mushroom Bacon Pizza 
 `createfood:raw_mushroom_bacon_pizza`
 ###	Raw Mushroom Fish Pizza 
