@@ -23,7 +23,7 @@ Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/mine
 
 ### **Mod Recommendations:**
 
-* [Almost United](https://www.curseforge.com/minecraft/mc-mods/almost-unified) - Unify recipes to reduce item overlap.
+* [Almost Unified](https://www.curseforge.com/minecraft/mc-mods/almost-unified) - Unify recipes to reduce item overlap.
 * [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue-fabric) & [Menulogue](https://www.curseforge.com/minecraft/mc-mods/menulogue) - Configure mod options.
 * [Cultural Creators](https://www.curseforge.com/minecraft/mc-mods/cultural-creators-fabric-create-and-cultural) - Create and Cultural Delights compatibility.
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric) - More recipes.
