@@ -1,4 +1,4 @@
-# Create Food - 1.1.4
+# Create Food - 1.1.5
 
 ### **Mod Recommendations:**
 
@@ -51,4 +51,5 @@
 |More Delight|✘|✘|✔|
 |My Nether's Delight|✔|✔|✔|
 |Nether's Delight|✔|✔|✔|
+|Tough As Nails|✘|✘|✔|
 |Ube's Delight|✔|✔|✔|
