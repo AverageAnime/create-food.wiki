@@ -39,6 +39,7 @@
 |Dehydration|✘|✘|✔|
 |Delightful|✘|✘|✘|
 |Delightful Creators|✘|✘|✔|
+|Dumplings Delight|✘|✘|✔|
 |End's Delight|✔|✔|✔|
 |Ender's Delight|✘|✘|✘|
 |Expanded Delight|✔|✔|✔|
@@ -51,5 +52,7 @@
 |More Delight|✘|✘|✔|
 |My Nether's Delight|✔|✔|✔|
 |Nether's Delight|✔|✔|✔|
+|Rustic Delight|✘|✘|✔|
 |Tough As Nails|✘|✘|✔|
 |Ube's Delight|✔|✔|✔|
+|Vegan Delight|✘|✘|✔|
