@@ -722,6 +722,8 @@
 `createfood:dragon_patty`
 ###	Dried Coffee Beans 
 `createfood:dried_coffee_beans`
+###	Dumpling Wrappers 
+`createfood:dumpling_wrappers`
 ###	Egg Powder
 `createfood:egg_powder`
 ###	Eggplant Bun Lettuce Tomato 
