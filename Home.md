@@ -32,6 +32,7 @@ Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/mine
 
 ### **My Other Mods**
 
+* [Create: Engineers](https://www.curseforge.com/minecraft/mc-mods/create-engineers)
 * [Create: Metalwork](https://www.curseforge.com/minecraft/mc-mods/create-metalwork-fabric)
 * [Delightful Chefs](https://www.curseforge.com/minecraft/mc-mods/delightful-chefs)
 * [Rune Essence](https://www.curseforge.com/minecraft/mc-mods/rune-essence)
