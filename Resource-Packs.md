@@ -8,3 +8,4 @@ This mod includes several built-in resource packs to connect Create: Food with o
 > * [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-fabric)
 > * [Ube's Delight](https://www.curseforge.com/minecraft/mc-mods/ubes-delight)
 > * [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated)
+> * [Rustic Delight](https://www.curseforge.com/minecraft/mc-mods/rustic-delight)
