@@ -30,9 +30,11 @@
 |Casualness Delight|✘|✘|✔|
 |Corn Delight|✘|✘|✘|
 |Create: Bitterballen|✘|✔|✔|
-|Create: Confectionery|✘|✘|✘|
+|Create: Confectionery|✘|✘|✔|
 |Create: Crafts & Additions|✘|✘|✔|
-|Create: Dreams & Desires|✘|✘|✘|
+|Create: Dreams & Desires|✘|✘|✔|
+|Create: Factory|✘|✘|✔|
+|Create: Gourmet|✘|✘|✔|
 |Croptopia|✘|✘|✔|
 |Cultural Delights|✔|✔|✔|
 |Cultural Creators|✘|✘|✔|
