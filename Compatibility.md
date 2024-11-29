@@ -58,6 +58,7 @@
 |Nether's Delight|✔|✔|✔|
 |Rustic Delight|✘|✘|✔|
 |Seed Delight|✘|✘|✘|
+|Silent's Delight|✘|✘|✘|
 |Tough As Nails|✘|✘|✔|
 |Ube's Delight|✔|✔|✔|
 |Vegan Delight|✘|✘|✔|
