@@ -32,9 +32,11 @@
 |Create: Bitterballen|✘|✔|✔|
 |Create: Confectionery|✘|✘|✔|
 |Create: Crafts & Additions|✘|✘|✔|
+|Create: Deepfried|✘|✘|✘|
 |Create: Dreams & Desires|✘|✘|✔|
 |Create: Factory|✘|✘|✔|
 |Create: Gourmet|✘|✘|✔|
+|Create: Sweats & Treats|✘|✘|✘|
 |Croptopia|✘|✘|✔|
 |Cultural Delights|✔|✔|✔|
 |Cultural Creators|✘|✘|✔|
@@ -55,6 +57,7 @@
 |My Nether's Delight|✔|✔|✔|
 |Nether's Delight|✔|✔|✔|
 |Rustic Delight|✘|✘|✔|
+|Seed Delight|✘|✘|✘|
 |Tough As Nails|✘|✘|✔|
 |Ube's Delight|✔|✔|✔|
 |Vegan Delight|✘|✘|✔|
