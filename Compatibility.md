@@ -1,4 +1,4 @@
-# Create Food - 1.1.5
+# Create Food - 1.1.6
 
 ### **Mod Recommendations:**
 
@@ -32,11 +32,11 @@
 |Create: Bitterballen|✘|✔|✔|
 |Create: Confectionery|✘|✘|✔|
 |Create: Crafts & Additions|✘|✘|✔|
-|Create: Deepfried|✘|✘|✘|
+|Create: Deepfried|✘|✘|✔|
 |Create: Dreams & Desires|✘|✘|✔|
 |Create: Factory|✘|✘|✔|
 |Create: Gourmet|✘|✘|✔|
-|Create: Sweats & Treats|✘|✘|✘|
+|Create: Sweats & Treats|✘|✘|✔|
 |Croptopia|✘|✘|✔|
 |Cultural Delights|✔|✔|✔|
 |Cultural Creators|✘|✘|✔|
@@ -45,7 +45,7 @@
 |Delightful Creators|✘|✘|✔|
 |Dumplings Delight|✘|✘|✔|
 |End's Delight|✔|✔|✔|
-|Ender's Delight|✘|✘|✘|
+|Ender's Delight|✘|✘|✔|
 |Expanded Delight|✔|✔|✔|
 |Farm & Charm|✘|✔|✔|
 |Farmer's Respite|✔|✔|✔|
