@@ -12,6 +12,8 @@
 `createfood:apple_cream_dark_chocolate`
 ### Apple Cream Frosted Chocolate  Roll
 `createfood:apple_cream_frosted_chocolate_sweet_roll`
+### Apple Cream Frosted Cupcake
+`createfood:apple_cream_frosted_cupcake`
 ### Apple Cream Frosted  Roll
 `createfood:apple_cream_frosted_sweet_roll`
 ### Apple Cream Frosting Jar
@@ -52,6 +54,8 @@
 `createfood:apple_popsicle`
 ### Apple Slice
 `createfood:apple_slice`
+### Bacon Calzone
+`createfood:bacon_calzone`
 ###	Bacon Pizza
 `createfood:bacon_pizza`
 ###	Slice of Bacon Pizza
@@ -114,6 +118,8 @@
 `createfood:berry_cream_frosted_chocolate_sweet_roll`
 ### Sweet Berry Cream Frosted Chocolate Sweet Roll (Sweet Berry)
 `createfood:berry_cream_frosted_chocolate_sweet_roll_sweet_berry`
+### Sweet Berry Cream Frosted Cupcake
+`createfood:berry_cream_frosted_cupcake`
 ### Sweet Berry Cream Frosted Sweet Roll
 `createfood:berry_cream_frosted_sweet_roll`
 ### Sweet Berry Cream Frosted Sweet Roll (Sweet Berry)
@@ -232,6 +238,8 @@
 `createfood:butter`
 ### Butter Dough
 `createfood:butter_dough`
+### Butter Dough (Small)
+`createfood:butter_dough_small`
 ###	Buttered Toast 
 `createfood:buttered_toast`
 ### Butterscotch
@@ -240,6 +248,8 @@
 `createfood:butterscotch_bucket`
 ###	Butterscotch Chip Milkshake  
 `createfood:butterscotch_chip_milkshake_bottle`
+### Butterscotch Chip Muffin
+`createfood:butterscotch_chip_muffin`
 ### Butterscotch Chips
 `createfood:butterscotch_chips`
 ### Butterscotch Chips Chocolate Cookie
@@ -278,6 +288,8 @@
 `createfood:caramel_bucket`
 ###	Caramel Chip Milkshake  
 `createfood:caramel_chip_milkshake_bottle`
+### Caramel Chip Muffin
+`createfood:caramel_chip_muffin`
 ### Caramel Chips
 `createfood:caramel_chips`
 ### Caramel Chips Chocolate Cookie
@@ -356,6 +368,8 @@
 `createfood:cheese_biscuit_sandwich`
 ### Cheese Block
 `createfood:cheese_block`
+### Cheese Calzone
+`createfood:cheese_calzone`
 ### Cheese Pizza
 `createfood:cheese_pizza`
 ###	Cheese Sandwich 
@@ -424,6 +438,8 @@
 `createfood:chocolate_bottle`
 ###	Chocolate Chip Milkshake  
 `createfood:chocolate_chip_milkshake_bottle`
+### Chocolate Chip Muffin
+`createfood:chocolate_chip_muffin`
 ### Chocolate Chips
 `createfood:chocolate_chips`
 ### Chocolate Filled Chocolate Pastry
@@ -446,18 +462,20 @@
 `createfood:chocolate_cream_cake_slice_caramel`
 ### Chocolate Cream Cake Slice (Chocolate)
 `createfood:chocolate_cream_cake_slice_chocolate`
-### ### Chocolate Cream Cake Slice (Dark Chocolate)
+### Chocolate Cream Cake Slice (Dark Chocolate)
 `createfood:chocolate_cream_cake_slice_dark_chocolate`
 ### ### Chocolate Cream Cake Slice (Toffee)
 `createfood:chocolate_cream_cake_slice_toffee`
-### ### Chocolate Cream Cake Slice (White Chocolate)
+### Chocolate Cream Cake Slice (White Chocolate)
 `createfood:chocolate_cream_cake_slice_white_chocolate`
-### ### Chocolate Cream Cake (Toffee)
+### Chocolate Cream Cake (Toffee)
 `createfood:chocolate_cream_cake_toffee`
-### ### Chocolate Cream Cake (White Chocolate)
+### Chocolate Cream Cake (White Chocolate)
 `createfood:chocolate_cream_cake_white_chocolate`
-### ### Chocolate Cream Frosted Cake 
+### Chocolate Cream Frosted Cake 
 `createfood:chocolate_cream_frosted_cake`
+### Chocolate Cream Frosted Cupcake
+`createfood:chocolate_cream_frosted_cupcake`
 ### Chocolate Cream Frosting Jar
 `createfood:chocolate_cream_frosting_bottle`
 ### Chocolate Cream Frosting Bucket
@@ -558,6 +576,8 @@
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll`
 ### Chorus Fruit Cream Frosted Chocolate Sweet Roll (Chorus Fruit)
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll_chorus_fruit`
+### Chorus Fruit Cream Frosted Cupcake
+`createfood:chorus_fruit_cream_frosted_cupcake`
 ### Chorus Fruit Cream Frosted Sweet Roll
 `createfood:chorus_fruit_cream_frosted_sweet_roll`
 ### Chorus Fruit Cream Frosted Sweet Roll (Chorus Fruit)
@@ -666,6 +686,8 @@
 `createfood:cream_pie_graham_cracker_slice`
 ### Cream Filled White Chocolate
 `createfood:cream_white_chocolate`
+Cupcake Base
+`createfood:cupcake_base`
 ### Cyan Gelatin Dessert Slice
 `createfood:cyan_gelatin_dessert_slice`
 ### Cyan Gelatin Mix Bucket
@@ -678,6 +700,8 @@
 `createfood:dark_chocolate_bottle`
 ### Dark Chocolate Bucket
 `createfood:dark_chocolate_bucket`
+### Dark Chocolate Chip Muffin
+`createfood:dark_chocolate_chip_muffin`
 ### Dark Chocolate Chips
 `createfood:dark_chocolate_chips`
 ### Dark Chocolate Filled Chocolate Pastry
@@ -752,6 +776,8 @@
 `createfood:endermite_meatball_stick_3`
 ###	Espresso Powder 
 `createfood:espresso_powder`
+### Fish Calzone
+`createfood:fish_calzone`
 ###	Fish Bacon Pizza
 `createfood:fish_bacon_pizza`
 ###	Slice of Fish Bacon Pizza
@@ -770,6 +796,8 @@
 `createfood:fried_egg_plate`
 ### Frosted Cake
 `createfood:frosted_cake`
+### Frosted Cupcake
+`createfood:frosted_cupcake`
 ### Fruit Smoothie Bottle
 `createfood:fruit_smoothie_bottle`
 ### Fruit Smoothie Bucket
@@ -808,6 +836,8 @@
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll`
 ### Glow Berry Cream Frosted Chocolate Sweet Roll (Glow Berry)
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll_glow_berry`
+### Glow Berry Cream Frosted Cupcake
+`createfood:glow_berry_cream_frosted_cupcake`
 ### Glow Berry Cream Frosted Sweet Roll
 `createfood:glow_berry_cream_frosted_sweet_roll`
 ### Glow Berry Cream Frosted Sweet Roll (Glow Berry)
@@ -928,8 +958,12 @@
 `createfood:honeyed_chocolate_donut`
 ### Honeyed Chocolate Sweet Roll
 `createfood:honeyed_chocolate_sweet_roll`
+### Honeyed Cupcake
+`createfood:honeyed_cupcake`
 ### Honeyed Donut
 `createfood:honeyed_donut`
+### Honeyed Muffin
+`createfood:honeyed_muffin`
 ### Honeyed Sweet Roll
 `createfood:honeyed_sweet_roll`
 ### Honeyed Toast
@@ -1022,6 +1056,8 @@
 `createfood:melon_cream_dark_chocolate`
 ###	Melon Cream Frosted Chocolate Sweet Roll 
 `createfood:melon_cream_frosted_chocolate_sweet_roll`
+### Melon Cream Frosted Cupcake
+`createfood:melon_cream_frosted_cupcake`
 ###	Melon Cream Frosted Sweet Roll 
 `createfood:melon_cream_frosted_sweet_roll`
 ###	Melon Cream Frosting Jar 
@@ -1078,10 +1114,14 @@
 `createfood:molasses_bottle`
 ### Molasses Bucket
 `createfood:molasses_bucket`
+### Muffin Base
+`createfood:muffin_base`
 ### Mushroom Bacon Pizza
 `createfood:mushroom_bacon_pizza`
 ### Slice of Mushroom Bacon Pizza
 `createfood:mushroom_bacon_pizza_slice`
+### Mushroom Calzone
+`createfood:mushroom_calzone`
 ### Mushroom Fish Pizza
 `createfood:mushroom_fish_pizza`
 ### Slice of Mushroom Fish Pizza
@@ -1104,6 +1144,8 @@
 `createfood:onion_bacon_pizza`
 ###	Slice of Onion Bacon Pizza 
 `createfood:onion_bacon_pizza_slice`
+### Onion Calzone
+`createfood:onion_calzone`
 ###	Onion Pizza 
 `createfood:onion_pizza`
 ###	Slice of Onion Pizza 
@@ -1186,26 +1228,38 @@
 `createfood:raw_apple_cheesecake`
 ###	Raw Apple Pie
 `createfood:raw_apple_pie`
+### Raw Bacon Calzone
+`createfood:raw_bacon_calzone`
 ###	Raw Bacon Pizza
 `createfood:raw_bacon_pizza`
 ###	Raw Berry Cheesecake
 `createfood:raw_berry_cheesecake`
 ###	Raw Berry Pie
 `createfood:raw_berry_pie`
+### Raw Butterscotch Chip Muffin
+`createfood:raw_butterscotch_chip_muffin`
 ### Raw Butterscotch Chips Chocolate Cookie
 `createfood:raw_butterscotch_chips_chocolate_cookie`
 ### Raw Butterscotch Chips Cookie
 `createfood:raw_butterscotch_chips_cookie`
 ### Raw Cake Base
 `createfood:raw_cake_base`
+### Raw Calzone
+`createfood:raw_calzone`
+### Raw Caramel Chip Muffin
+`createfood:raw_caramel_chip_muffin`
 ### Raw Caramel Chips Chocolate Cookie
 `createfood:raw_caramel_chips_chocolate_cookie`
 ### Raw Caramel Chips Cookie
 `createfood:raw_caramel_chips_cookie`
+### Raw Cheese Calzone
+`createfood:raw_cheese_calzone`
 ###	Raw Cheese Pizza
 `createfood:raw_cheese_pizza`
 ###	Raw Cheesecake
 `createfood:raw_cheesecake`
+### Raw Chocolate Chip Muffin
+`createfood:raw_chocolate_chip_muffin`
 ### Raw Chocolate Cookie
 `createfood:raw_chocolate_cookie`
 ### Raw Chocolate Graham Cracker Pie Crust
@@ -1232,6 +1286,10 @@
 `createfood:raw_cream_pie_chocolate_graham_cracker`
 ### Raw Cream Pie (Graham Cracker)
 `createfood:raw_cream_pie_graham_cracker`
+### Raw Cupcake
+`createfood:raw_cupcake`
+### Raw Dark Chocolate Chip Muffin
+`createfood:raw_dark_chocolate_chip_muffin`
 ### Raw Dark Chips Chocolate Cookie
 `createfood:raw_dark_chips_chocolate_cookie`
 ### Raw Dark Chips Cookie
@@ -1240,6 +1298,8 @@
 `createfood:raw_endermite_meatball`
 ###	Raw Fish Bacon Pizza 
 `createfood:raw_fish_bacon_pizza`
+### Raw Fish Calzone
+`createfood:raw_fish_calzone`
 ###	Raw Fish Onion Pizza 
 `createfood:raw_fish_onion_pizza`
 ###	Raw Fish Pizza 
@@ -1258,6 +1318,8 @@
 `createfood:raw_green_tea_cookie`
 ### Raw Honey Cookie
 `createfood:raw_honey_cookie`
+### Raw Honeyed Muffin
+`createfood:raw_honeyed_muffin`
 ### Raw Meatball
 `createfood:raw_meatball`
 ### Raw Mini Chocolate Graham Cracker Pie Crust
@@ -1270,8 +1332,12 @@
 `createfood:raw_mini_cream_pie_graham_cracker`
 ### Raw Mini Graham Cracker Pie Crust
 `createfood:raw_mini_graham_cracker_pie_crust`
+### Raw Muffin
+`createfood:raw_muffin`
 ###	Raw Mushroom Bacon Pizza 
 `createfood:raw_mushroom_bacon_pizza`
+### Raw Mushroom Calzone
+`createfood:raw_mushroom_calzone
 ###	Raw Mushroom Fish Pizza 
 `createfood:raw_mushroom_fish_pizza`
 ###	Raw Mushroom Onion Pizza 
@@ -1280,6 +1346,8 @@
 `createfood:raw_mushroom_pizza`
 ###	Raw Onion Bacon Pizza 
 `createfood:raw_onion_bacon_pizza`
+### Raw Onion Calzone
+`createfood:raw_onion_calzone`
 ###	Raw Onion Pizza 
 `createfood:raw_onion_pizza`
 ### Raw Pastry Bar Base
@@ -1290,6 +1358,8 @@
 `createfood:raw_pie_crust`
 ###	Raw Sausage Bacon Pizza 
 `createfood:raw_sausage_bacon_pizza`
+###  Raw Sausage Calzone
+`createfood:raw_sausage_calzone`
 ###	Raw Sausage Fish Pizza 
 `createfood:raw_sausage_fish_pizza`
 ###	Raw Sausage Mushroom Pizza 
@@ -1314,6 +1384,8 @@
 `createfood:raw_sweet_berry_cookie`
 ### Raw Sweet Roll Base
 `createfood:raw_sweet_roll_base`
+###  Raw Toffee Chip Muffin
+`createfood:raw_toffee_chip_muffin`
 ### Raw Toffee Chips Chocolate Cookie
 `createfood:raw_toffee_chips_chocolate_cookie`
 ### Raw Toffee Chips Cookie
@@ -1322,6 +1394,8 @@
 `createfood:raw_ube_cake_base`
 ###	Raw Ube Cookie 
 `createfood:raw_ube_cookie`
+### Raw White Chocolate Chip Muffin
+`createfood:raw_white_chocolate_chip_muffin`
 ### Raw White Chips Chocolate Cookie
 `createfood:raw_white_chips_chocolate_cookie`
 ### Raw White Chips Cookie
@@ -1334,6 +1408,8 @@
 `createfood:salt`
 ### Salt Dough
 `createfood:salt_dough`
+### Salt Dough (Small)
+`createfood:salt_dough_small`
 ###	Sausage Bacon Pizza 
 `createfood:sausage_bacon_pizza`
 ###	Slice of Sausage Bacon Pizza 
@@ -1342,6 +1418,8 @@
 `createfood:sausage_biscuit`
 ### Sausage Biscuit Sandwich
 `createfood:sausage_biscuit_sandwich`
+### Sausage Calzone
+`createfood:sausage_calzone`
 ###	Sausage Fish Pizza 
 `createfood:sausage_fish_pizza`
 ###	Slice of Sausage Fish Pizza 
@@ -1414,6 +1492,8 @@
 `createfood:sugar_cane_juice_bucket`
 ### Sugar Dough
 `createfood:sugar_dough`
+### Sugar Dough (Small)
+`createfood:sugar_dough_small`
 ### Sweet Roll Base
 `createfood:sweet_roll_base`
 ### Toast & Fried Egg Plate
@@ -1428,6 +1508,8 @@
 `createfood:toffee_bucket`
 ###	Toffee Chip Milkshake  
 `createfood:toffee_chip_milkshake_bottle`
+### Toffee Chip Muffin
+`createfood:toffee_chip_muffin`
 ### Toffee Chips
 `createfood:toffee_chips`
 ### Toffee Chips Chocolate Cookie
@@ -1470,6 +1552,8 @@
 `createfood:white_chocolate_bottle`
 ### White Chocolate Bucket
 `createfood:white_chocolate_bucket`
+###  White Chocolate Chip Muffin
+`createfood:white_chocolate_chip_muffin`
 ### White Chocolate Chips
 `createfood:white_chocolate_chips`
 ### White Chocolate Filled Chocolate Pastry
