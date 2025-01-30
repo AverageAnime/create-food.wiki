@@ -1,4 +1,4 @@
-# Create Food - 1.1.6
+# Create Food - 1.1.8
 
 ### **Mod Recommendations:**
 
@@ -36,13 +36,16 @@
 |Create: Dreams & Desires|✘|✘|✔|
 |Create: Factory|✘|✘|✔|
 |Create: Gourmet|✘|✘|✔|
+|Create: The Kitchen Must Grow|✘|✘|✔|
 |Create: Sweats & Treats|✘|✘|✔|
 |Croptopia|✘|✘|✔|
 |Cultural Delights|✔|✔|✔|
 |Cultural Creators|✘|✘|✔|
 |Dehydration|✘|✘|✔|
-|Delightful|✘|✘|✘|
+|Delightful|✘|✘|✔|
+|Delightful Burgers|✘|✘|✔|
 |Delightful Creators|✘|✘|✔|
+|Delightful Sandwich|✘|✘|✔|
 |Dumplings Delight|✘|✘|✔|
 |End's Delight|✔|✔|✔|
 |Ender's Delight|✘|✘|✔|
