@@ -1,3 +1,15 @@
+### ***1.1.8***
+
+#### New:
+![newprev118](https://github.com/user-attachments/assets/d888474a-6f96-4d3b-aa4f-1cc8dcf90495)
+
+#### Items:
+![fullprev118](https://github.com/user-attachments/assets/913ac8e7-4a68-46cb-8310-55e3384bcf59)
+
+
+#### Fluids:
+![bucketprev118](https://github.com/user-attachments/assets/5756c879-5a39-4168-b7b6-ec33e001d309)
+
 ### ***1.1.6***
 
 #### New:
