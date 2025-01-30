@@ -14,6 +14,8 @@
 `createfood:apple_cream_frosted_chocolate_sweet_roll`
 ### Apple Cream Frosted Cupcake
 `createfood:apple_cream_frosted_cupcake`
+### Apple Cream Frosted Mini Waffle
+`createfood:apple_cream_frosted_mini_waffle`
 ### Apple Cream Frosted  Roll
 `createfood:apple_cream_frosted_sweet_roll`
 ### Apple Cream Frosting Jar
@@ -32,6 +34,8 @@
 `createfood:apple_ice_cream_bowl`
 ###	Apple Ice Cream Bucket 
 `createfood:apple_ice_cream_bucket`
+### Apple Ice Cream Cone       
+`createfood:apple_ice_cream_cone`
 ### Scoop of Apple Ice Cream
 `createfood:apple_ice_cream_stick`
 ###	Apple Jam 
@@ -120,6 +124,10 @@
 `createfood:berry_cream_frosted_chocolate_sweet_roll_sweet_berry`
 ### Sweet Berry Cream Frosted Cupcake
 `createfood:berry_cream_frosted_cupcake`
+### Sweet Berry Cream Frosted Mini Waffle (Sweet Berry)      
+`createfood:berry_cream_frosted_mini_waffle_sweet_berry`
+### Sweet Berry Cream Frosted Mini Waffle     
+`createfood:berry_cream_frosted_mini_waffle`
 ### Sweet Berry Cream Frosted Sweet Roll
 `createfood:berry_cream_frosted_sweet_roll`
 ### Sweet Berry Cream Frosted Sweet Roll (Sweet Berry)
@@ -140,6 +148,8 @@
 `createfood:berry_ice_cream_bowl`
 ###	Sweet Berry Ice Cream Bucket 
 `createfood:berry_ice_cream_bucket`
+### Sweet Berry Ice Cream Cone    
+`createfood:berry_ice_cream_cone`
 ### Scoop of Sweet Berry Ice Cream
 `createfood:berry_ice_cream_stick`
 ###	Sweet Berry Jam  
@@ -246,8 +256,12 @@
 `createfood:butterscotch`
 ### Butterscotch Bucket
 `createfood:butterscotch_bucket`
+### Butterscotch Chip Ice Cream Cone    
+`createfood:butterscotch_chip_ice_cream_cone`
 ###	Butterscotch Chip Milkshake  
 `createfood:butterscotch_chip_milkshake_bottle`
+### Butterscotch Chip Mini Waffle 
+`createfood:butterscotch_chip_mini_waffle`
 ### Butterscotch Chip Muffin
 `createfood:butterscotch_chip_muffin`
 ### Butterscotch Chips
@@ -286,8 +300,12 @@
 `createfood:caramel_apple_slice`
 ### Caramel Bucket
 `createfood:caramel_bucket`
+### Caramel Chip Ice Cream Cone    
+`createfood:caramel_chip_ice_cream_cone`
 ###	Caramel Chip Milkshake  
 `createfood:caramel_chip_milkshake_bottle`
+### Caramel Chip Mini Waffle 
+`createfood:caramel_chip_mini_waffle`
 ### Caramel Chip Muffin
 `createfood:caramel_chip_muffin`
 ### Caramel Chips
@@ -436,8 +454,12 @@
 `createfood:chicken_patty`
 ### Chocolate Bottle
 `createfood:chocolate_bottle`
+### Chocolate Chip Ice Cream Cone    
+`createfood:chocolate_chip_ice_cream_cone`
 ###	Chocolate Chip Milkshake  
 `createfood:chocolate_chip_milkshake_bottle`
+### Chocolate Chip Mini Waffle 
+`createfood:chocolate_chip_mini_waffle`
 ### Chocolate Chip Muffin
 `createfood:chocolate_chip_muffin`
 ### Chocolate Chips
@@ -476,6 +498,8 @@
 `createfood:chocolate_cream_frosted_cake`
 ### Chocolate Cream Frosted Cupcake
 `createfood:chocolate_cream_frosted_cupcake`
+### Chocolate Cream Frosted Mini Waffle     
+`createfood:chocolate_cream_frosted_mini_waffle`
 ### Chocolate Cream Frosting Jar
 `createfood:chocolate_cream_frosting_bottle`
 ### Chocolate Cream Frosting Bucket
@@ -520,6 +544,8 @@
 `createfood:chocolate_ice_cream_bowl`
 ###	Chocolate Ice Cream Bucket 
 `createfood:chocolate_ice_cream_bucket`
+### Chocolate Ice Cream Cone    
+`createfood:chocolate_ice_cream_cone`
 ### Scoop of Chocolate Ice Cream
 `createfood:chocolate_ice_cream_stick`
 ### Chocolate Milk
@@ -578,6 +604,10 @@
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll_chorus_fruit`
 ### Chorus Fruit Cream Frosted Cupcake
 `createfood:chorus_fruit_cream_frosted_cupcake`
+### Chorus Fruit Cream Frosted Mini Waffle (Chorus Fruit)
+`createfood:chorus_fruit_cream_frosted_mini_waffle_chorus_fruit`
+### Chorus Fruit Cream Frosted Mini Waffle    
+`createfood:chorus_fruit_cream_frosted_mini_waffle`
 ### Chorus Fruit Cream Frosted Sweet Roll
 `createfood:chorus_fruit_cream_frosted_sweet_roll`
 ### Chorus Fruit Cream Frosted Sweet Roll (Chorus Fruit)
@@ -598,6 +628,8 @@
 `createfood:chorus_fruit_ice_cream_bowl`
 ###	Chorus Fruit Ice Cream Bucket 
 `createfood:chorus_fruit_ice_cream_bucket`
+### Chorus Fruit Ice Cream Cone    
+`createfood:chorus_fruit_ice_cream_cone`
 ### Scoop of Chorus Fruit Ice Cream
 `createfood:chorus_fruit_ice_cream_stick`
 ###	Chorus Fruit Jam  
@@ -700,6 +732,10 @@ Cupcake Base
 `createfood:dark_chocolate_bottle`
 ### Dark Chocolate Bucket
 `createfood:dark_chocolate_bucket`
+### Dark Chocolate Chip Ice Cream Cone    
+`createfood:dark_chocolate_chip_ice_cream_cone`
+### Dark Chocolate Chip Mini Waffle 
+`createfood:dark_chocolate_chip_mini_waffle`
 ### Dark Chocolate Chip Muffin
 `createfood:dark_chocolate_chip_muffin`
 ### Dark Chocolate Chips
@@ -798,6 +834,8 @@ Cupcake Base
 `createfood:frosted_cake`
 ### Frosted Cupcake
 `createfood:frosted_cupcake`
+### Frosted Mini Waffle 
+`createfood:frosted_mini_waffle`
 ### Fruit Smoothie Bottle
 `createfood:fruit_smoothie_bottle`
 ### Fruit Smoothie Bucket
@@ -838,6 +876,10 @@ Cupcake Base
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll_glow_berry`
 ### Glow Berry Cream Frosted Cupcake
 `createfood:glow_berry_cream_frosted_cupcake`
+### Glow Berry Cream Frosted Mini Waffle (Glow Berry)      
+`createfood:glow_berry_cream_frosted_mini_waffle_glow_berry`
+### Glow Berry Cream Frosted Mini Waffle
+`createfood:glow_berry_cream_frosted_mini_waffle`
 ### Glow Berry Cream Frosted Sweet Roll
 `createfood:glow_berry_cream_frosted_sweet_roll`
 ### Glow Berry Cream Frosted Sweet Roll (Glow Berry)
@@ -858,6 +900,8 @@ Cupcake Base
 `createfood:glow_berry_ice_cream_bowl`
 ###	Glow Berry Ice Cream Bucket 
 `createfood:glow_berry_ice_cream_bucket`
+### Glow Berry Ice Cream Cone    
+`createfood:glow_berry_ice_cream_cone`
 ### Scoop of Glow Berry Ice Cream
 `createfood:glow_berry_ice_cream_stick`
 ###	Glow Berry Jam  
@@ -960,6 +1004,8 @@ Cupcake Base
 `createfood:honeyed_chocolate_sweet_roll`
 ### Honeyed Cupcake
 `createfood:honeyed_cupcake`
+### Honeyed Mini Waffle 
+`createfood:honeyed_mini_waffle`
 ### Honeyed Donut
 `createfood:honeyed_donut`
 ### Honeyed Muffin
@@ -990,6 +1036,8 @@ Cupcake Base
 `createfood:ice_cream_bowl`
 ###	Ice Cream Bucket 
 `createfood:ice_cream_bucket`
+### Ice Cream Cone    
+`createfood:ice_cream_cone`
 ### Ice Cream Sandwich
 `createfood:ice_cream_sandwich`
 ### Ice Cream Sandwich (Neapolitan)
@@ -1058,6 +1106,8 @@ Cupcake Base
 `createfood:melon_cream_frosted_chocolate_sweet_roll`
 ### Melon Cream Frosted Cupcake
 `createfood:melon_cream_frosted_cupcake`
+### Melon Cream Frosted Mini Waffle
+`createfood:melon_cream_frosted_mini_waffle`
 ###	Melon Cream Frosted Sweet Roll 
 `createfood:melon_cream_frosted_sweet_roll`
 ###	Melon Cream Frosting Jar 
@@ -1076,6 +1126,8 @@ Cupcake Base
 `createfood:melon_ice_cream_bowl`
 ###	Melon Ice Cream Bucket 
 `createfood:melon_ice_cream_bucket`
+### Melon Ice Cream Cone    
+`createfood:melon_ice_cream_cone`
 ### Scoop of Melon Ice Cream
 `createfood:melon_ice_cream_stick`
 ###	Melon Jam  
@@ -1114,6 +1166,8 @@ Cupcake Base
 `createfood:molasses_bottle`
 ### Molasses Bucket
 `createfood:molasses_bucket`
+### Mini Waffle 
+`createfood:mini_waffle`
 ### Muffin Base
 `createfood:muffin_base`
 ### Mushroom Bacon Pizza
@@ -1506,8 +1560,12 @@ Cupcake Base
 `createfood:toffee`
 ### Toffee Bucket
 `createfood:toffee_bucket`
+### Toffee Chip Ice Cream Cone    
+`createfood:toffee_chip_ice_cream_cone`
 ###	Toffee Chip Milkshake  
 `createfood:toffee_chip_milkshake_bottle`
+### Toffee Chip Mini Waffle 
+`createfood:toffee_chip_mini_waffle`
 ### Toffee Chip Muffin
 `createfood:toffee_chip_muffin`
 ### Toffee Chips
@@ -1544,6 +1602,10 @@ Cupcake Base
 `createfood:vinegar_bottle`
 ### Vinegar Bucket
 `createfood:vinegar_bucket`
+### Waffle Batter Bucket
+`createfood:waffle_batter_bucket`
+### Waffle Cone
+`createfood:waffle_cone`
 ### White Chips Chocolate Cookie
 `createfood:white_chips_chocolate_cookie`
 ### White Chips Cookie
@@ -1552,6 +1614,10 @@ Cupcake Base
 `createfood:white_chocolate_bottle`
 ### White Chocolate Bucket
 `createfood:white_chocolate_bucket`
+### White Chocolate Chip Ice Cream Cone    
+`createfood:white_chocolate_chip_ice_cream_cone`
+### White Chocolate Chip Mini Waffle 
+`createfood:white_chocolate_chip_mini_waffle`
 ###  White Chocolate Chip Muffin
 `createfood:white_chocolate_chip_muffin`
 ### White Chocolate Chips
