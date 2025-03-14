@@ -1,4 +1,4 @@
-# Create Food - 1.1.3
+# Create Food - 1.1.9+
 
 # Dependencies
 | Mod | Fabric | Forge |
@@ -14,7 +14,6 @@
 |All Items, fluids, and blocks|✔|✔|
 |Built-in resource packs|✔|✔|
 |Disable items, fluids, and blocks in config|✔|✘|
-|Food effects visible in tooltip|✔|✘|
 |Add food effects via tags|✔|✘|
 
 
