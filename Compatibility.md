@@ -1,4 +1,4 @@
-# Create Food - 1.1.8
+# Create Food - 1.1.9
 
 ### **Mod Recommendations:**
 
@@ -65,3 +65,4 @@
 |Tough As Nails|✘|✘|✔|
 |Ube's Delight|✔|✔|✔|
 |Vegan Delight|✘|✘|✔|
+|Vintage Delight|✘|✘|✔|
