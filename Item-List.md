@@ -1,24 +1,26 @@
-# Create Food - 1.1.8
+# Create Food - 1.1.11
 
-###	Apple Cheesecake
+### Apple Cheesecake
 `createfood:apple_cheesecake`
-###	Slice of Apple Cheesecake
+### Slice of Apple Cheesecake
 `createfood:apple_cheesecake_slice`
-###	Apple Cream Filled Chocolate
+### Apple Cream Filled Chocolate
 `createfood:apple_cream_chocolate`
-###	Apple Cream Filled Chocolate Pastry Bar
+### Apple Cream Filled Chocolate Pastry Bar
 `createfood:apple_cream_chocolate_pastry_bar`
-###	Apple Cream Filled Dark Chocolate
+### Apple Cream Filled Dark Chocolate
 `createfood:apple_cream_dark_chocolate`
-### Apple Cream Frosted Chocolate  Roll
+### Apple Cream Frosted Chocolate Cupcake
+`createfood:apple_cream_frosted_chocolate_cupcake`
+### Apple Cream Frosted Chocolate Roll
 `createfood:apple_cream_frosted_chocolate_sweet_roll`
 ### Apple Cream Frosted Cupcake
 `createfood:apple_cream_frosted_cupcake`
 ### Apple Cream Frosted Mini Waffle
 `createfood:apple_cream_frosted_mini_waffle`
-### Apple Cream Frosted  Roll
+### Apple Cream Frosted Roll
 `createfood:apple_cream_frosted_sweet_roll`
-### Apple Cream Frosting Jar
+### Apple Cream Frosting
 `createfood:apple_cream_frosting_bottle`
 ### Apple Cream Frosting Bucket
 `createfood:apple_cream_frosting_bucket`
@@ -30,44 +32,62 @@
 `createfood:apple_cream_pastry_bar`
 ### Apple Cream Filled White Chocolate
 `createfood:apple_cream_white_chocolate`
-###	Apple Ice Cream Bowl 
+### Apple Ice Cream Bowl
 `createfood:apple_ice_cream_bowl`
-###	Apple Ice Cream Bucket 
+### Apple Ice Cream Bucket
 `createfood:apple_ice_cream_bucket`
-### Apple Ice Cream Cone       
+### Apple Ice Cream Cone
 `createfood:apple_ice_cream_cone`
+### Apple Ice Cream Sandwich
+`createfood:apple_ice_cream_sandwich`
 ### Scoop of Apple Ice Cream
 `createfood:apple_ice_cream_stick`
-###	Apple Jam 
+### Apple Jam
 `createfood:apple_jam_bottle`
-###	Apple Jam Bucket 
+### Apple Jam Bucket
 `createfood:apple_jam_bucket`
-###	Apple Jam Sandwich 
+### Apple Jam Sandwich
 `createfood:apple_jam_sandwich`
-###	Apple Juice  
+### Apple Juice
 `createfood:apple_juice_bottle`
-###	Apple Juice Bucket 
+### Apple Juice Bucket
 `createfood:apple_juice_bucket`
-###	Apple Milkshake  
+### Apple Milkshake
 `createfood:apple_milkshake_bottle`
-###	Apple Milkshake Bucket 
+### Apple Milkshake Bucket
 `createfood:apple_milkshake_bucket`
-###	Apple Pie Filling Bucket 
+### Apple Pie
+`createfood:apple_pie`
+### Apple Pie Filling Bucket
 `createfood:apple_pie_filling_bucket`
+### Slice of Apple Pie
+`createfood:apple_pie_slice`
 ### Apple Popsicle
 `createfood:apple_popsicle`
 ### Apple Slice
 `createfood:apple_slice`
+### Bacon Bits
+`createfood:bacon_bits`
 ### Bacon Calzone
 `createfood:bacon_calzone`
-###	Bacon Pizza
+### Bacon Pizza
 `createfood:bacon_pizza`
-###	Slice of Bacon Pizza
+### Slice of Bacon Pizza
 `createfood:bacon_pizza_slice`
-###	Bacon Sandwich 
+### Bacon Sandwich
 `createfood:bacon_sandwich`
-###	Bacon Sandwich Lettuce 
+### Bacon Sandwich (Lettuce)
 `createfood:bacon_sandwich_lettuce`
+### Baked Potato (Butter)
+`createfood:baked_potato_butter`
+### Baked Potato (Butter, Cheese)
+`createfood:baked_potato_butter_cheese`
+### Baked Potato (Butter, Fish)
+`createfood:baked_potato_butter_fish`
+### Baked Potato (Butter, Fried Egg)
+`createfood:baked_potato_butter_fried_egg`
+### Baked Potato (Butter, Mushroom)
+`createfood:baked_potato_butter_mushroom`
 ### Bar of Dark Chocolate
 `createfood:bar_of_dark_chocolate`
 ### Bar of White Chocolate
@@ -80,6 +100,8 @@
 `createfood:beef_bun_bacon_lettuce`
 ### Beef Bun (Bacon, Lettuce, Tomato)
 `createfood:beef_bun_bacon_lettuce_tomato`
+### Beef Bun (Cheese, Tomato)
+`createfood:beef_bun_cheese_tomato`
 ### Beef Bun (Lettuce)
 `createfood:beef_bun_lettuce`
 ### Beef Bun (Lettuce, Tomato)
@@ -98,15 +120,21 @@
 `createfood:beef_bun_peanut_butter`
 ### Beef Bun (Peanut Butter, Bacon)
 `createfood:beef_bun_peanut_butter_bacon`
+### Beef Bun (Tomato)
+`createfood:beef_bun_tomato`
+### Sweet Berry Cheesecake
+`createfood:berry_cheesecake`
+### Slice of Sweet Berry Cheesecake
+`createfood:berry_cheesecake_slice`
 ### Sweet Berry Cream Cake (Chorus Fruit)
 `createfood:berry_cream_cake_chorus_fruit`
 ### Sweet Berry Cream Cake (Glow Berry)
 `createfood:berry_cream_cake_glow_berry`
-### Slice of Sweet Berry Cream Cake (Chorus Fruit)
+### Slice of Berry Cream Cake (Chorus Fruit)
 `createfood:berry_cream_cake_slice_chorus_fruit`
-### Slice of Sweet Berry Cream Cake (Glow Berry)
+### Slice of Berry Cream Cake (Glow Berry)
 `createfood:berry_cream_cake_slice_glow_berry`
-### Slice of Sweet Berry Cream Cake (Sweet Berry)
+### Slice of Berry Cream Cake (Sweet Berry)
 `createfood:berry_cream_cake_slice_sweet_berry`
 ### Sweet Berry Cream Cake (Sweet Berry)
 `createfood:berry_cream_cake_sweet_berry`
@@ -118,21 +146,23 @@
 `createfood:berry_cream_dark_chocolate`
 ### Sweet Berry Cream Frosted Cake
 `createfood:berry_cream_frosted_cake`
+### Sweet Berry Cream Frosted Chocolate Cupcake
+`createfood:berry_cream_frosted_chocolate_cupcake`
 ### Sweet Berry Cream Frosted Chocolate Sweet Roll
 `createfood:berry_cream_frosted_chocolate_sweet_roll`
 ### Sweet Berry Cream Frosted Chocolate Sweet Roll (Sweet Berry)
 `createfood:berry_cream_frosted_chocolate_sweet_roll_sweet_berry`
 ### Sweet Berry Cream Frosted Cupcake
 `createfood:berry_cream_frosted_cupcake`
-### Sweet Berry Cream Frosted Mini Waffle (Sweet Berry)      
-`createfood:berry_cream_frosted_mini_waffle_sweet_berry`
-### Sweet Berry Cream Frosted Mini Waffle     
+### Sweet Berry Cream Frosted Mini Waffle
 `createfood:berry_cream_frosted_mini_waffle`
+### Sweet Berry Cream Frosted Mini Waffle (Sweet Berry)
+`createfood:berry_cream_frosted_mini_waffle_sweet_berry`
 ### Sweet Berry Cream Frosted Sweet Roll
 `createfood:berry_cream_frosted_sweet_roll`
 ### Sweet Berry Cream Frosted Sweet Roll (Sweet Berry)
 `createfood:berry_cream_frosted_sweet_roll_sweet_berry`
-### Sweet Berry Cream Frosting Jar
+### Sweet Berry Cream Frosting
 `createfood:berry_cream_frosting_bottle`
 ### Sweet Berry Cream Frosting Bucket
 `createfood:berry_cream_frosting_bucket`
@@ -144,39 +174,43 @@
 `createfood:berry_cream_pastry_bar`
 ### Sweet Berry Cream Filled White Chocolate
 `createfood:berry_cream_white_chocolate`
-###	Sweet Berry Ice Cream Bowl 
+### Sweet Berry Ice Cream Bowl
 `createfood:berry_ice_cream_bowl`
-###	Sweet Berry Ice Cream Bucket 
+### Sweet Berry Ice Cream Bucket
 `createfood:berry_ice_cream_bucket`
-### Sweet Berry Ice Cream Cone    
+### Sweet Berry Ice Cream Cone
 `createfood:berry_ice_cream_cone`
+### Sweet Berry Ice Cream Sandwich
+`createfood:berry_ice_cream_sandwich`
 ### Scoop of Sweet Berry Ice Cream
 `createfood:berry_ice_cream_stick`
-###	Sweet Berry Jam  
+### Sweet Berry Jam
 `createfood:berry_jam_bottle`
-###	Sweet Berry Jam Bucket 
+### Sweet Berry Jam Bucket
 `createfood:berry_jam_bucket`
-###	Sweet Berry Jam Sandwich 
+### Sweet Berry Jam Sandwich
 `createfood:berry_jam_sandwich`
-###	Sweet Berry Juice  
+### Sweet Berry Juice
 `createfood:berry_juice_bottle`
-###	Sweet Berry Juice Bucket 
+### Sweet Berry Juice Bucket
 `createfood:berry_juice_bucket`
-###	Sweet Berry Milkshake  
+### Sweet Berry Milkshake
 `createfood:berry_milkshake_bottle`
-###	Sweet Berry Milkshake Bucket 
+### Sweet Berry Milkshake Bucket
 `createfood:berry_milkshake_bucket`
-###	Sweet Berry Pie
+### Sweet Berry Pie
 `createfood:berry_pie`
-###	Sweet Berry Pie Filling Bucket 
+### Sweet Berry Pie Filling Bucket
 `createfood:berry_pie_filling_bucket`
-###	Slice of Sweet Berry Pie
+### Slice of Sweet Berry Pie
 `createfood:berry_pie_slice`
 ### Sweet Berry Popsicle
 `createfood:berry_popsicle`
 ### Biscuit
 `createfood:biscuit`
-### Black Gelatin Dessert Slice
+### Black Gelatin Dessert Block
+`createfood:black_gelatin_dessert_block`
+### Slice of Black Gelatin Dessert
 `createfood:black_gelatin_dessert_slice`
 ### Black Gelatin Mix Bucket
 `createfood:black_gelatin_mix_bucket`
@@ -184,11 +218,21 @@
 `createfood:blackstrap_molasses_bottle`
 ### Blackstrap Molasses Bucket
 `createfood:blackstrap_molasses_bucket`
-### Blue Gelatin Dessert Slice
+### Blue Gelatin Dessert Block
+`createfood:blue_gelatin_dessert_block`
+### Slice of Blue Gelatin Dessert
 `createfood:blue_gelatin_dessert_slice`
 ### Blue Gelatin Mix Bucket
 `createfood:blue_gelatin_mix_bucket`
-###	Bread Fried Egg 
+### Boiled Egg
+`createfood:boiled_egg`
+### Boiled Egg (Peeled)
+`createfood:boiled_egg_peeled`
+### Bread (Carrot)
+`createfood:bread_carrot`
+### Bread Crumbs
+`createfood:bread_crumbs`
+### Bread (Fried Egg)
 `createfood:bread_fried_egg`
 ### Bread (Lettuce)
 `createfood:bread_lettuce`
@@ -196,47 +240,51 @@
 `createfood:bread_lettuce_carrot`
 ### Bread Slice
 `createfood:bread_slice`
-###	Bread Slice Apple Jam 
+### Bread Slice (Apple Jam)
 `createfood:bread_slice_apple_jam`
-###	Bread Slice Bacon 
+### Bread Slice (Bacon)
 `createfood:bread_slice_bacon`
-###	Bread Slice Bacon Lettuce 
+### Bread Slice (Bacon, Lettuce)
 `createfood:bread_slice_bacon_lettuce`
 ### Bread Slice (Bacon, Lettuce, Tomato)
 `createfood:bread_slice_bacon_lettuce_tomato`
-###	Bread Slice Beetroot 
+### Bread Slice (Beetroot)
 `createfood:bread_slice_beetroot`
-###	Bread Slice Beetroot Lettuce 
+### Bread Slice (Beetroot, Lettuce)
 `createfood:bread_slice_beetroot_lettuce`
-###	Bread Slice Sweet Berry Jam 
+### Bread Slice (Sweet Berry Jam)
 `createfood:bread_slice_berry_jam`
-###	Bread Slice Cheese 
+### Bread Slice (Cheese)
 `createfood:bread_slice_cheese`
-###	Bread Slice Chorus Fruit Jam 
+### Bread Slice (Chorus Fruit Jam)
 `createfood:bread_slice_chorus_fruit_jam`
-###	Bread Slice Glow Berry Jam 
+### Bread Slice (Glow Berry Jam)
 `createfood:bread_slice_glow_berry_jam`
-###	Bread Slice Honey 
+### Bread Slice (Honey)
 `createfood:bread_slice_honey`
 ### Bread Slice (Lettuce)
 `createfood:bread_slice_lettuce`
 ### Bread Slice (Lettuce, Tomato)
 `createfood:bread_slice_lettuce_tomato`
-###	Bread Slice Melon Jam 
+### Bread Slice (Melon Jam)
 `createfood:bread_slice_melon_jam`
-###	Bread Slice Mutton Beetroot 
-`createfood:bread_slice_mutton_beetroot`
-###	Bread Slice Mutton 
+### Bread Slice (Mutton)
 `createfood:bread_slice_mutton`
-###	Bread Slice Peanut Butter 
+### Bread Slice (Mutton, Beetroot)
+`createfood:bread_slice_mutton_beetroot`
+### Bread Slice (Peanut Butter)
 `createfood:bread_slice_peanut_butter`
+### Bread Slice (Tomato)
+`createfood:bread_slice_tomato`
 ### Breakfast Bar
 `createfood:breakfast_bar`
 ### Breakfast Plate
 `createfood:breakfast_plate`
 ### Breakfast Sausages
 `createfood:breakfast_sausages`
-### Brown Gelatin Dessert Slice
+### Brown Gelatin Dessert Block
+`createfood:brown_gelatin_dessert_block`
+### Slice of Brown Gelatin Dessert
 `createfood:brown_gelatin_dessert_slice`
 ### Brown Gelatin Mix Bucket
 `createfood:brown_gelatin_mix_bucket`
@@ -250,20 +298,24 @@
 `createfood:butter_dough`
 ### Butter Dough (Small)
 `createfood:butter_dough_small`
-###	Buttered Toast 
+### Buttered Toast
 `createfood:buttered_toast`
 ### Butterscotch
 `createfood:butterscotch`
 ### Butterscotch Bucket
 `createfood:butterscotch_bucket`
-### Butterscotch Chip Ice Cream Cone    
+### Butterscotch Chip Chocolate Milkshake
+`createfood:butterscotch_chip_chocolate_milkshake_bottle`
+### Butterscotch Chip Ice Cream Cone
 `createfood:butterscotch_chip_ice_cream_cone`
-###	Butterscotch Chip Milkshake  
+### Butterscotch Chip Milkshake
 `createfood:butterscotch_chip_milkshake_bottle`
-### Butterscotch Chip Mini Waffle 
+### Butterscotch Chip Mini Waffle
 `createfood:butterscotch_chip_mini_waffle`
 ### Butterscotch Chip Muffin
 `createfood:butterscotch_chip_muffin`
+### Butterscotch Chip Waffle
+`createfood:butterscotch_chip_waffle`
 ### Butterscotch Chips
 `createfood:butterscotch_chips`
 ### Butterscotch Chips Chocolate Cookie
@@ -288,9 +340,9 @@
 `createfood:cake_chorus_fruit`
 ### Cake (Glow Berry)
 `createfood:cake_glow_berry`
-### Cake Slice (Chorus Fruit)
+### Slice of Cake (Chorus Fruit)
 `createfood:cake_slice_chorus_fruit`
-### Cake Slice (Glow Berry)
+### Slice of Cake (Glow Berry)
 `createfood:cake_slice_glow_berry`
 ### Cane Syrup Bucket
 `createfood:cane_syrup_bucket`
@@ -300,14 +352,18 @@
 `createfood:caramel_apple_slice`
 ### Caramel Bucket
 `createfood:caramel_bucket`
-### Caramel Chip Ice Cream Cone    
+### Caramel Chip Chocolate Milkshake
+`createfood:caramel_chip_chocolate_milkshake_bottle`
+### Caramel Chip Ice Cream Cone
 `createfood:caramel_chip_ice_cream_cone`
-###	Caramel Chip Milkshake  
+### Caramel Chip Milkshake
 `createfood:caramel_chip_milkshake_bottle`
-### Caramel Chip Mini Waffle 
+### Caramel Chip Mini Waffle
 `createfood:caramel_chip_mini_waffle`
 ### Caramel Chip Muffin
 `createfood:caramel_chip_muffin`
+### Caramel Chip Waffle
+`createfood:caramel_chip_waffle`
 ### Caramel Chips
 `createfood:caramel_chips`
 ### Caramel Chips Chocolate Cookie
@@ -334,51 +390,51 @@
 `createfood:caramel_glazed_sweet_roll`
 ### Caramel Filled Pastry Bar
 `createfood:caramel_pastry_bar`
-###	Caramel Popcorn 
+### Caramel Popcorn
 `createfood:caramel_popcorn`
 ### Caramel Toast
 `createfood:caramel_toast`
 ### Caramel Filled White Chocolate
 `createfood:caramel_white_chocolate`
-### Cheese & Beef Bun
+### Beef Bun (Cheese)
 `createfood:cheese_and_beef_bun`
-### Cheese & Beef Bun (Bacon)
+### Beef Bun (Cheese, Bacon)
 `createfood:cheese_and_beef_bun_bacon`
-### Cheese & Beef Bun (Bacon, Lettuce)
+### Beef Bun (Cheese, Bacon, Lettuce)
 `createfood:cheese_and_beef_bun_bacon_lettuce`
-### Cheese & Beef Bun (Bacon, Lettuce, Tomato)
+### Beef Bun (Cheese, Bacon, Lettuce, Tomato)
 `createfood:cheese_and_beef_bun_bacon_lettuce_tomato`
-### Cheese & Beef Bun (Lettuce)
+### Beef Bun (Cheese, Lettuce)
 `createfood:cheese_and_beef_bun_lettuce`
-### Cheese & Beef Bun (Lettuce, Tomato)
+### Beef Bun (Cheese, Lettuce, Tomato)
 `createfood:cheese_and_beef_bun_lettuce_tomato`
-### Cheese & Beef Bun (Onion)
+### Beef Bun (Cheese, Onion)
 `createfood:cheese_and_beef_bun_onion`
-### Cheese & Beef Bun (Onion, Bacon)
+### Beef Bun (Cheese, Onion, Bacon)
 `createfood:cheese_and_beef_bun_onion_bacon`
-### Cheese & Beef Bun (Onion, Bacon, Lettuce)
+### Beef Bun (Cheese, Onion, Bacon, Lettuce)
 `createfood:cheese_and_beef_bun_onion_bacon_lettuce`
-### Cheese & Beef Bun (Onion, Lettuce)
+### Beef Bun (Cheese, Onion, Lettuce)
 `createfood:cheese_and_beef_bun_onion_lettuce`
-### Cheese & Beef Bun (Onion, Lettuce, Tomato)
+### Beef Bun (Cheese, Onion, Lettuce, Tomato)
 `createfood:cheese_and_beef_bun_onion_lettuce_tomato`
-### Cheese & Chicken Bun
+### Chicken Bun (Cheese)
 `createfood:cheese_and_chicken_bun`
-### Cheese & Chicken Bun (Bacon, Lettuce)
+### Chicken Bun (Cheese, Bacon, Lettuce)
 `createfood:cheese_and_chicken_bun_bacon_lettuce`
-### Cheese & Chicken Bun (Lettuce)
+### Chicken Bun (Cheese, Lettuce)
 `createfood:cheese_and_chicken_bun_lettuce`
-### Cheese & Chicken Bun (Lettuce, Tomato)
+### Chicken Bun (Cheese, Lettuce, Tomato)
 `createfood:cheese_and_chicken_bun_lettuce_tomato`
-###	Cheese and Eggplant Bun Lettuce Tomato 
-`createfood:cheese_and_eggplant_bun_lettuce_tomato`
-###	Cheese and Eggplant Bun Lettuce 
-`createfood:cheese_and_eggplant_bun_lettuce`
-###	Cheese and Eggplant Bun 
+### Eggplant Bun (Cheese)
 `createfood:cheese_and_eggplant_bun`
-### Cheese & Sausage Biscuit
+### Eggplant Bun (Cheese, Lettuce)
+`createfood:cheese_and_eggplant_bun_lettuce`
+### Eggplant Bun (Cheese, Lettuce, Tomato)
+`createfood:cheese_and_eggplant_bun_lettuce_tomato`
+### Sausage Biscuit (Cheese)
 `createfood:cheese_and_sausage_biscuit`
-### Cheese & Sausage Biscuit Sandwich
+### Sausage Biscuit Sandwich (Cheese)
 `createfood:cheese_and_sausage_biscuit_sandwich`
 ### Cheese Biscuit
 `createfood:cheese_biscuit`
@@ -390,11 +446,11 @@
 `createfood:cheese_calzone`
 ### Cheese Pizza
 `createfood:cheese_pizza`
-###	Cheese Sandwich 
-`createfood:cheese_sandwich`
 ### Slice of Cheese Pizza
 `createfood:cheese_pizza_slice`
-### Cheese Slice
+### Cheese Sandwich
+`createfood:cheese_sandwich`
+### Slice of Cheese
 `createfood:cheese_slice`
 ### Cheeseburger
 `createfood:cheeseburger`
@@ -418,6 +474,8 @@
 `createfood:cheeseburger_onion_lettuce`
 ### Cheeseburger (Onion, Lettuce, Tomato)
 `createfood:cheeseburger_onion_lettuce_tomato`
+### Cheeseburger (Tomato)
+`createfood:cheeseburger_tomato`
 ### Cheesecake
 `createfood:cheesecake`
 ### Cheesecake Filling Bucket
@@ -426,42 +484,62 @@
 `createfood:cheesecake_slice`
 ### Chicken Bun
 `createfood:chicken_bun`
+### Chicken Bun (Bacon)
+`createfood:chicken_bun_bacon`
 ### Chicken Bun (Bacon, Lettuce)
 `createfood:chicken_bun_bacon_lettuce`
+### Chicken Bun (Cheese, Bacon)
+`createfood:chicken_bun_cheese_bacon`
+### Chicken Bun (Cheese, Tomato)
+`createfood:chicken_bun_cheese_tomato`
 ### Chicken Bun (Lettuce)
 `createfood:chicken_bun_lettuce`
 ### Chicken Bun (Lettuce, Tomato)
 `createfood:chicken_bun_lettuce_tomato`
+### Chicken Bun (Tomato)
+`createfood:chicken_bun_tomato`
 ### Chicken Burger
 `createfood:chicken_burger`
+### Chicken Burger (Bacon)
+`createfood:chicken_burger_bacon`
 ### Chicken Burger (Bacon, Lettuce)
 `createfood:chicken_burger_bacon_lettuce`
 ### Chicken Burger (Lettuce)
 `createfood:chicken_burger_lettuce`
 ### Chicken Burger (Lettuce, Tomato)
 `createfood:chicken_burger_lettuce_tomato`
+### Chicken Burger (Tomato)
+`createfood:chicken_burger_tomato`
 ### Chicken Cheeseburger
 `createfood:chicken_cheeseburger`
+### Chicken Cheeseburger (Bacon)
+`createfood:chicken_cheeseburger_bacon`
 ### Chicken Cheeseburger (Bacon, Lettuce)
 `createfood:chicken_cheeseburger_bacon_lettuce`
 ### Chicken Cheeseburger (Lettuce)
 `createfood:chicken_cheeseburger_lettuce`
 ### Chicken Cheeseburger (Lettuce, Tomato)
 `createfood:chicken_cheeseburger_lettuce_tomato`
+### Chicken Cheeseburger (Tomato)
+`createfood:chicken_cheeseburger_tomato`
 ### Chicken Nuggets
 `createfood:chicken_nuggets`
 ### Chicken Patty
 `createfood:chicken_patty`
 ### Chocolate Bottle
 `createfood:chocolate_bottle`
-### Chocolate Chip Ice Cream Cone    
+### Chocolate Chip Chocolate Milkshake
+`createfood:chocolate_chip_chocolate_milkshake_bottle`
+### Chocolate Chip Ice Cream Cone
 `createfood:chocolate_chip_ice_cream_cone`
-###	Chocolate Chip Milkshake  
+### Chocolate Chip Milkshake
 `createfood:chocolate_chip_milkshake_bottle`
-### Chocolate Chip Mini Waffle 
+### Chocolate Chip Mini Waffle
 `createfood:chocolate_chip_mini_waffle`
 ### Chocolate Chip Muffin
 `createfood:chocolate_chip_muffin`
+### Chocolate Chip Waffle
+`createfood:chocolate_chip_waffle`
 ### Chocolate Chips
 `createfood:chocolate_chips`
 ### Chocolate Filled Chocolate Pastry
@@ -470,51 +548,53 @@
 `createfood:chocolate_cookie`
 ### Chocolate Covered Marshmallow Stick
 `createfood:chocolate_covered_marshmallow_stick`
-### Chocolate Cream Cake (Butterscotch)
+### Chocolate Cream Cake (Butterscotch Chips)
 `createfood:chocolate_cream_cake_butterscotch`
-### Chocolate Cream Cake (Caramel)
+### Chocolate Cream Cake (Caramel Chips)
 `createfood:chocolate_cream_cake_caramel`
-### Chocolate Cream Cake (Chocolate)
+### Chocolate Cream Cake (Chocolate Chips)
 `createfood:chocolate_cream_cake_chocolate`
-### Chocolate Cream Cake (Dark Chocolate)
+### Chocolate Cream Cake (Dark Chocolate Chips)
 `createfood:chocolate_cream_cake_dark_chocolate`
-### Chocolate Cream Cake Slice (Butterscotch)
+### Slice of Chocolate Cream Cake (Butterscotch Chips)
 `createfood:chocolate_cream_cake_slice_butterscotch`
-### Chocolate Cream Cake Slice (Caramel)
+### Slice of Chocolate Cream Cake (Caramel Chips)
 `createfood:chocolate_cream_cake_slice_caramel`
-### Chocolate Cream Cake Slice (Chocolate)
+### Slice of Chocolate Cream Cake (Chocolate Chips)
 `createfood:chocolate_cream_cake_slice_chocolate`
-### Chocolate Cream Cake Slice (Dark Chocolate)
+### Slice of Chocolate Cream Cake (Dark Chocolate Chips)
 `createfood:chocolate_cream_cake_slice_dark_chocolate`
-### ### Chocolate Cream Cake Slice (Toffee)
+### Slice of Chocolate Cream Cake (Toffee Chips)
 `createfood:chocolate_cream_cake_slice_toffee`
-### Chocolate Cream Cake Slice (White Chocolate)
+### Slice of Chocolate Cream Cake (White Chocolate Chips)
 `createfood:chocolate_cream_cake_slice_white_chocolate`
-### Chocolate Cream Cake (Toffee)
+### Chocolate Cream Cake (Toffee Chips)
 `createfood:chocolate_cream_cake_toffee`
-### Chocolate Cream Cake (White Chocolate)
+### Chocolate Cream Cake (White Chocolate Chips)
 `createfood:chocolate_cream_cake_white_chocolate`
-### Chocolate Cream Frosted Cake 
+### Chocolate Cream Frosted Cake
 `createfood:chocolate_cream_frosted_cake`
-### Chocolate Cream Frosted Cupcake
-`createfood:chocolate_cream_frosted_cupcake`
-### Chocolate Cream Frosted Mini Waffle     
+### Chocolate Cream Frosted Chocolate Cupcake
+`createfood:chocolate_cream_frosted_chocolate_cupcake`
+### Chocolate Cream Frosted Mini Waffle
 `createfood:chocolate_cream_frosted_mini_waffle`
-### Chocolate Cream Frosting Jar
+### Chocolate Cream Frosting
 `createfood:chocolate_cream_frosting_bottle`
 ### Chocolate Cream Frosting Bucket
 `createfood:chocolate_cream_frosting_bucket`
+### Chocolate Cupcake Base
+`createfood:chocolate_cupcake_base`
 ### Chocolate Donut Base
 `createfood:chocolate_donut_base`
 ### Chocolate Donut Hole
 `createfood:chocolate_donut_hole`
-### Chocolate Donut Hole (Sugar)
+### Powdered Chocolate Donut Hole
 `createfood:chocolate_donut_hole_sugar`
-###	Chocolate Donut (Sugar) 
+### Powdered Chocolate Donut
 `createfood:chocolate_donut_sugar`
-### Chocolate Frosted Chocolate Sweet Roll
+### Chocolate Cream Frosted Chocolate Sweet Roll
 `createfood:chocolate_frosted_chocolate_sweet_roll`
-### Chocolate Frosted Sweet Roll
+### Chocolate Cream Frosted Sweet Roll
 `createfood:chocolate_frosted_sweet_roll`
 ### Chocolate Fudge
 `createfood:chocolate_fudge`
@@ -522,39 +602,51 @@
 `createfood:chocolate_fudge_bucket`
 ### Chocolate Glazed Apple
 `createfood:chocolate_glazed_apple`
-### Chocolate Glazed Chocolate Donut
+### Chocolate Cream Glazed Chocolate Donut
 `createfood:chocolate_glazed_chocolate_donut`
-### Chocolate Glazed Donut
+### Chocolate Cream Glazed Donut
 `createfood:chocolate_glazed_donut`
 ### Chocolate Graham Cracker
 `createfood:chocolate_graham_cracker`
+### Chocolate Graham Cracker (Apple Ice Cream)
+`createfood:chocolate_graham_cracker_apple_ice_cream`
+### Chocolate Graham Cracker (Berry Ice Cream)
+`createfood:chocolate_graham_cracker_berry_ice_cream`
+### Chocolate Graham Cracker (Chocolate Ice Cream)
+`createfood:chocolate_graham_cracker_chocolate_ice_cream`
+### Chocolate Graham Cracker (Chorus Fruit Ice Cream)
+`createfood:chocolate_graham_cracker_chorus_fruit_ice_cream`
 ### Chocolate Graham Cracker Crumbs
 `createfood:chocolate_graham_cracker_crumbs`
+### Chocolate Graham Cracker (Glow Berry Ice Cream)
+`createfood:chocolate_graham_cracker_glow_berry_ice_cream`
 ### Chocolate Graham Cracker (Ice Cream)
 `createfood:chocolate_graham_cracker_ice_cream`
-### Chocolate Graham Cracker (Neapolitan Scoop #1)
+### Chocolate Graham Cracker (Neapolitan, Scoop #1)
 `createfood:chocolate_graham_cracker_neapolitan_scoop_1`
-### Chocolate Graham Cracker (Neapolitan Scoop #2)
+### Chocolate Graham Cracker (Neapolitan, Scoop #2)
 `createfood:chocolate_graham_cracker_neapolitan_scoop_2`
-### Chocolate Graham Cracker (Neapolitan Scoop #3)
+### Chocolate Graham Cracker (Neapolitan, Scoop #3)
 `createfood:chocolate_graham_cracker_neapolitan_scoop_3`
 ### Chocolate Graham Cracker Pie Crust
 `createfood:chocolate_graham_cracker_pie_crust`
-###	Chocolate Ice Cream Bowl 
+### Chocolate Ice Cream Bowl
 `createfood:chocolate_ice_cream_bowl`
-###	Chocolate Ice Cream Bucket 
+### Chocolate Ice Cream Bucket
 `createfood:chocolate_ice_cream_bucket`
-### Chocolate Ice Cream Cone    
+### Chocolate Ice Cream Cone
 `createfood:chocolate_ice_cream_cone`
+### Chocolate Ice Cream Sandwich
+`createfood:chocolate_ice_cream_sandwich`
 ### Scoop of Chocolate Ice Cream
 `createfood:chocolate_ice_cream_stick`
 ### Chocolate Milk
 `createfood:chocolate_milk_bottle`
 ### Chocolate Milk Bucket
 `createfood:chocolate_milk_bucket`
-###	Chocolate Milkshake  
+### Chocolate Milkshake
 `createfood:chocolate_milkshake_bottle`
-###	Chocolate Milkshake Bucket 
+### Chocolate Milkshake Bucket
 `createfood:chocolate_milkshake_bucket`
 ### Chocolate Filled Pastry
 `createfood:chocolate_pastry`
@@ -566,29 +658,33 @@
 `createfood:chocolate_pie_graham_cracker`
 ### Slice of Chocolate Pie (Graham Cracker)
 `createfood:chocolate_pie_graham_cracker_slice`
+### Slice of Chocolate Pie
+`createfood:chocolate_pie_slice`
 ### Chocolate Sugar Dough
 `createfood:chocolate_sugar_dough`
-### Chocolate Sweet Roll
+### Chocolate Sugar Dough (Small)
+`createfood:chocolate_sugar_dough_small`
+### Frosted Chocolate Sweet Roll
 `createfood:chocolate_sweet_roll`
 ### Chocolate Sweet Roll Base
 `createfood:chocolate_sweet_roll_base`
 ### Chocolate Toast
 `createfood:chocolate_toast`
-###	Chorus Fruit Cheesecake
+### Chorus Fruit Cheesecake
 `createfood:chorus_fruit_cheesecake`
-###	Slice of Chorus Fruit Cheesecake
+### Slice of Chorus Fruit Cheesecake
 `createfood:chorus_fruit_cheesecake_slice`
-###	Chorus Fruit Cream Cake (Chorus Fruit)
+### Chorus Fruit Cream Cake (Chorus Fruit)
 `createfood:chorus_fruit_cream_cake_chorus_fruit`
-###	Chorus Fruit Cream Cake (Glow Berry)
+### Chorus Fruit Cream Cake (Glow Berry)
 `createfood:chorus_fruit_cream_cake_glow_berry`
-###	Slice of Chorus Fruit Cream Cake (Chorus Fruit)
+### Slice of Chorus Fruit Cream Cake (Chorus Fruit)
 `createfood:chorus_fruit_cream_cake_slice_chorus_fruit`
-###	Slice of Chorus Fruit Cream Cake (Glow Berry)
+### Slice of Chorus Fruit Cream Cake (Glow Berry)
 `createfood:chorus_fruit_cream_cake_slice_glow_berry`
-###	Slice of Chorus Fruit Cream Cake (Sweet Berry)
+### Slice of Chorus Fruit Cream Cake (Sweet Berry)
 `createfood:chorus_fruit_cream_cake_slice_sweet_berry`
-###	Chorus Fruit Cream Cake (Sweet Berry)
+### Chorus Fruit Cream Cake (Sweet Berry)
 `createfood:chorus_fruit_cream_cake_sweet_berry`
 ### Chorus Fruit Cream Filled Chocolate
 `createfood:chorus_fruit_cream_chocolate`
@@ -596,23 +692,25 @@
 `createfood:chorus_fruit_cream_chocolate_pastry_bar`
 ### Chorus Fruit Cream Filled Dark Chocolate
 `createfood:chorus_fruit_cream_dark_chocolate`
-###	Chorus Fruit Cream Frosted Cake
+### Chorus Fruit Cream Frosted Cake
 `createfood:chorus_fruit_cream_frosted_cake`
+### Chorus Fruit Cream Frosted Chocolate Cupcake
+`createfood:chorus_fruit_cream_frosted_chocolate_cupcake`
 ### Chorus Fruit Cream Frosted Chocolate Sweet Roll
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll`
 ### Chorus Fruit Cream Frosted Chocolate Sweet Roll (Chorus Fruit)
 `createfood:chorus_fruit_cream_frosted_chocolate_sweet_roll_chorus_fruit`
 ### Chorus Fruit Cream Frosted Cupcake
 `createfood:chorus_fruit_cream_frosted_cupcake`
+### Chorus Fruit Cream Frosted Mini Waffle
+`createfood:chorus_fruit_cream_frosted_mini_waffle`
 ### Chorus Fruit Cream Frosted Mini Waffle (Chorus Fruit)
 `createfood:chorus_fruit_cream_frosted_mini_waffle_chorus_fruit`
-### Chorus Fruit Cream Frosted Mini Waffle    
-`createfood:chorus_fruit_cream_frosted_mini_waffle`
 ### Chorus Fruit Cream Frosted Sweet Roll
 `createfood:chorus_fruit_cream_frosted_sweet_roll`
 ### Chorus Fruit Cream Frosted Sweet Roll (Chorus Fruit)
 `createfood:chorus_fruit_cream_frosted_sweet_roll_chorus_fruit`
-### Chorus Fruit Cream Frosting Jar
+### Chorus Fruit Cream Frosting
 `createfood:chorus_fruit_cream_frosting_bottle`
 ### Chorus Fruit Cream Frosting Bucket
 `createfood:chorus_fruit_cream_frosting_bucket`
@@ -624,37 +722,39 @@
 `createfood:chorus_fruit_cream_pastry_bar`
 ### Chorus Fruit Cream Filled White Chocolate
 `createfood:chorus_fruit_cream_white_chocolate`
-###	Chorus Fruit Ice Cream Bowl 
+### Chorus Fruit Ice Cream Bowl
 `createfood:chorus_fruit_ice_cream_bowl`
-###	Chorus Fruit Ice Cream Bucket 
+### Chorus Fruit Ice Cream Bucket
 `createfood:chorus_fruit_ice_cream_bucket`
-### Chorus Fruit Ice Cream Cone    
+### Chorus Fruit Ice Cream Cone
 `createfood:chorus_fruit_ice_cream_cone`
+### Chorus Fruit Ice Cream Sandwich
+`createfood:chorus_fruit_ice_cream_sandwich`
 ### Scoop of Chorus Fruit Ice Cream
 `createfood:chorus_fruit_ice_cream_stick`
-###	Chorus Fruit Jam  
+### Chorus Fruit Jam
 `createfood:chorus_fruit_jam_bottle`
-###	Chorus Fruit Jam Bucket 
+### Chorus Fruit Jam Bucket
 `createfood:chorus_fruit_jam_bucket`
-###	Chorus Fruit Jam Sandwich 
+### Chorus Fruit Jam Sandwich
 `createfood:chorus_fruit_jam_sandwich`
-###	Chorus Fruit Juice  
+### Chorus Fruit Juice
 `createfood:chorus_fruit_juice_bottle`
-###	Chorus Fruit Juice Bucket 
+### Chorus Fruit Juice Bucket
 `createfood:chorus_fruit_juice_bucket`
-###	Chorus Fruit Milkshake  
+### Chorus Fruit Milkshake
 `createfood:chorus_fruit_milkshake_bottle`
-###	Chorus Fruit Milkshake Bucket 
+### Chorus Fruit Milkshake Bucket
 `createfood:chorus_fruit_milkshake_bucket`
-###	Chorus Fruit Pie
+### Chorus Fruit Pie
 `createfood:chorus_fruit_pie`
-###	Chorus Fruit Pie Filling Bucket 
+### Chorus Fruit Pie Filling Bucket
 `createfood:chorus_fruit_pie_filling_bucket`
-###	Slice of Chorus Fruit Pie
+### Slice of Chorus Fruit Pie
 `createfood:chorus_fruit_pie_slice`
-###	Chorus Fruit Popsicle 
+### Chorus Fruit Popsicle
 `createfood:chorus_fruit_popsicle`
-###	Chorus Fruit Slice 
+### Chorus Fruit Slice
 `createfood:chorus_fruit_slice`
 ### Cinnamon Sweet Roll Base
 `createfood:cinnamon_sweet_roll_base`
@@ -664,31 +764,33 @@
 `createfood:cloth_filter_cacao_mass`
 ### Cocoa Powder
 `createfood:cocoa_powder`
-###	Coffee Toffee Bucket 
-`createfood:coffee_toffee_bucket`
-###	Coffee Toffee Fudge Bucket 
-`createfood:coffee_toffee_fudge_bucket`
-###	Coffee Toffee Fudge 
-`createfood:coffee_toffee_fudge`
-###	Coffee Toffee 
+### Coffee Toffee
 `createfood:coffee_toffee`
+### Coffee Toffee Bucket
+`createfood:coffee_toffee_bucket`
+### Coffee Toffee Fudge
+`createfood:coffee_toffee_fudge`
+### Coffee Toffee Fudge Bucket
+`createfood:coffee_toffee_fudge_bucket`
 ### Condensed Milk
 `createfood:condensed_milk_bottle`
 ### Condensed Milk Bucket
 `createfood:condensed_milk_bucket`
+### Cooked Rabbit Cuts
+`createfood:cooked_rabbit_cuts`
 ### Cookies & Cream Pie
 `createfood:cookie_cream_pie`
 ### Slice of Cookies & Cream Pie
 `createfood:cookie_cream_pie_slice`
 ### Cookie Crumbs
 `createfood:cookie_crumbs`
+### Corn Flour
+`createfood:corn_flour`
 ### Cotton Candy
 `createfood:cotton_candy_stick`
-###	Corn Flour 
-`createfood:corn_flour`
-###	Cream Cheese 
+### Cream Cheese
 `createfood:cream_cheese`
-###	Cream Cheese Bucket
+### Cream Cheese Bucket
 `createfood:cream_cheese_bucket`
 ### Cream Filled Chocolate
 `createfood:cream_chocolate`
@@ -696,7 +798,7 @@
 `createfood:cream_chocolate_pastry`
 ### Cream Filled Dark Chocolate
 `createfood:cream_dark_chocolate`
-### Cream Frosting Jar
+### Cream Frosting
 `createfood:cream_frosting_bottle`
 ### Cream Frosting Bucket
 `createfood:cream_frosting_bucket`
@@ -718,9 +820,11 @@
 `createfood:cream_pie_graham_cracker_slice`
 ### Cream Filled White Chocolate
 `createfood:cream_white_chocolate`
-Cupcake Base
+### Cupcake Base
 `createfood:cupcake_base`
-### Cyan Gelatin Dessert Slice
+### Cyan Gelatin Dessert Block
+`createfood:cyan_gelatin_dessert_block`
+### Slice of Cyan Gelatin Dessert
 `createfood:cyan_gelatin_dessert_slice`
 ### Cyan Gelatin Mix Bucket
 `createfood:cyan_gelatin_mix_bucket`
@@ -732,12 +836,18 @@ Cupcake Base
 `createfood:dark_chocolate_bottle`
 ### Dark Chocolate Bucket
 `createfood:dark_chocolate_bucket`
-### Dark Chocolate Chip Ice Cream Cone    
+### Dark Chocolate Chip Chocolate Milkshake
+`createfood:dark_chocolate_chip_chocolate_milkshake_bottle`
+### Dark Chocolate Chip Ice Cream Cone
 `createfood:dark_chocolate_chip_ice_cream_cone`
-### Dark Chocolate Chip Mini Waffle 
+### Dark Chocolate Chip Milkshake
+`createfood:dark_chocolate_chip_milkshake_bottle`
+### Dark Chocolate Chip Mini Waffle
 `createfood:dark_chocolate_chip_mini_waffle`
 ### Dark Chocolate Chip Muffin
 `createfood:dark_chocolate_chip_muffin`
+### Dark Chocolate Chip Waffle
+`createfood:dark_chocolate_chip_waffle`
 ### Dark Chocolate Chips
 `createfood:dark_chocolate_chips`
 ### Dark Chocolate Filled Chocolate Pastry
@@ -758,97 +868,135 @@ Cupcake Base
 `createfood:dark_chocolate_toast`
 ### Diced Onion
 `createfood:diced_onion`
+### Diced Tomato
+`createfood:diced_tomato`
 ### Donut Base
 `createfood:donut_base`
 ### Donut Hole
 `createfood:donut_hole`
-### Donut Hole (Sugar)
+### Powdered Donut Hole
 `createfood:donut_hole_sugar`
-###	Donut (Sugar) 
+### Powdered Donut
 `createfood:donut_sugar`
-###	Dragon Bun Crimson Fungus 
-`createfood:dragon_bun_crimson_fungus`
-###	Dragon Bun Warped Fungus 
-`createfood:dragon_bun_warped_fungus`
-###	Dragon Bun 
+### Dragon Bun
 `createfood:dragon_bun`
-###	Dragon Burger Crimson Fungus 
-`createfood:dragon_burger_crimson_fungus`
-###	Dragon Burger Warped Fungus 
-`createfood:dragon_burger_warped_fungus`
-###	Dragon Burger 
+### Dragon Bun (Crimson Fungus)
+`createfood:dragon_bun_crimson_fungus`
+### Dragon Bun (Warped Fungus)
+`createfood:dragon_bun_warped_fungus`
+### Dragon Burger
 `createfood:dragon_burger`
-###	Dragon Patty 
+### Dragon Burger (Crimson Fungus)
+`createfood:dragon_burger_crimson_fungus`
+### Dragon Burger (Warped Fungus)
+`createfood:dragon_burger_warped_fungus`
+### Dragon Patty
 `createfood:dragon_patty`
-###	Dried Coffee Beans 
+### Dried Coffee Beans
 `createfood:dried_coffee_beans`
-###	Dumpling Wrappers 
+### Dumpling Wrappers
 `createfood:dumpling_wrappers`
-###	Egg Powder
+### Egg Powder
 `createfood:egg_powder`
-###	Eggplant Bun Lettuce Tomato 
-`createfood:eggplant_bun_lettuce_tomato`
-###	Eggplant Bun Lettuce 
-`createfood:eggplant_bun_lettuce`
-###	Eggplant Bun 
+### Eggplant Bun
 `createfood:eggplant_bun`
-###	Eggplant Burger Lettuce 
-`createfood:eggplant_burger_lettuce`
-###	Eggplant Burger 
+### Eggplant Bun (Cheese, Tomato)
+`createfood:eggplant_bun_cheese_tomato`
+### Eggplant Bun (Lettuce)
+`createfood:eggplant_bun_lettuce`
+### Eggplant Bun (Lettuce, Tomato)
+`createfood:eggplant_bun_lettuce_tomato`
+### Eggplant Bun (Tomato)
+`createfood:eggplant_bun_tomato`
+### Eggplant Burger
 `createfood:eggplant_burger`
-###	Eggplant Cheeseburger Lettuce Tomato 
-`createfood:eggplant_cheeseburger_lettuce_tomato`
-###	Eggplant Cheeseburger Lettuce 
-`createfood:eggplant_cheeseburger_lettuce`
-###	Eggplant Cheeseburger 
+### Eggplant Burger (Lettuce)
+`createfood:eggplant_burger_lettuce`
+### Eggplant Burger (Tomato)
+`createfood:eggplant_burger_tomato`
+### Eggplant Cheeseburger
 `createfood:eggplant_cheeseburger`
-###	Endermite Meatball 
+### Eggplant Cheeseburger (Lettuce)
+`createfood:eggplant_cheeseburger_lettuce`
+### Eggplant Cheeseburger (Lettuce, Tomato)
+`createfood:eggplant_cheeseburger_lettuce_tomato`
+### Eggplant Cheeseburger (Tomato)
+`createfood:eggplant_cheeseburger_tomato`
+### Eggshell
+`createfood:eggshell`
+### Endermite Meatball
 `createfood:endermite_meatball`
-###	Endermite Meatball Sandwich 
+### Endermite Meatball Sandwich
 `createfood:endermite_meatball_sandwich`
-###	Endermite Meatball Stick
+### Endermite Meatball Stick
 `createfood:endermite_meatball_stick_1`
+### Endermite Meatball Stick
 `createfood:endermite_meatball_stick_2`
+### Endermite Meatball Stick
 `createfood:endermite_meatball_stick_3`
-###	Espresso Powder 
+### Espresso Powder
 `createfood:espresso_powder`
+### Fish & Bacon Pizza
+`createfood:fish_bacon_pizza`
+### Slice of Fish & Bacon Pizza
+`createfood:fish_bacon_pizza_slice`
 ### Fish Calzone
 `createfood:fish_calzone`
-###	Fish Bacon Pizza
-`createfood:fish_bacon_pizza`
-###	Slice of Fish Bacon Pizza
-`createfood:fish_bacon_pizza_slice`
-###	Fish Onion Pizza
+### Fish & Onion Pizza
 `createfood:fish_onion_pizza`
-###	Slice of Fish Onion Pizza
+### Slice of Fish & Onion Pizza
 `createfood:fish_onion_pizza_slice`
-###	Fish Pizza
+### Fish Pizza
 `createfood:fish_pizza`
-###	Slice of Fish Pizza
+### Slice of Fish Pizza
 `createfood:fish_pizza_slice`
-###	Fried Egg & Hash Brown Sandwich 
+### Fishcake
+`createfood:fishcake`
+### Fried Egg & Hash Brown Sandwich
 `createfood:fried_egg_hash_brown_sandwich`
-###	Fried Egg Plate 
+### Fried Egg Plate
 `createfood:fried_egg_plate`
 ### Frosted Cake
 `createfood:frosted_cake`
+### Frosted Chocolate Cupcake
+`createfood:frosted_chocolate_cupcake`
+### Frosted Chocolate Sweet Roll (Chorus Fruit)
+`createfood:frosted_chocolate_sweet_roll_chorus_fruit`
+### Frosted Chocolate Sweet Roll (Glow Berry)
+`createfood:frosted_chocolate_sweet_roll_glow_berry`
+### Frosted Chocolate Sweet Roll (Sweet Berry)
+`createfood:frosted_chocolate_sweet_roll_sweet_berry`
 ### Frosted Cupcake
 `createfood:frosted_cupcake`
-### Frosted Mini Waffle 
+### Frosted Mini Waffle
 `createfood:frosted_mini_waffle`
-### Fruit Smoothie Bottle
+### Frosted Mini Waffle (Chorus Fruit)
+`createfood:frosted_mini_waffle_chorus_fruit`
+### Frosted Mini Waffle (Glow Berry)
+`createfood:frosted_mini_waffle_glow_berry`
+### Frosted Mini Waffle (Sweet Berry)
+`createfood:frosted_mini_waffle_sweet_berry`
+### Frosted Sweet Roll (Chorus Fruit)
+`createfood:frosted_sweet_roll_chorus_fruit`
+### Frosted Sweet Roll (Glow Berry)
+`createfood:frosted_sweet_roll_glow_berry`
+### Frosted Sweet Roll (Sweet Berry)
+`createfood:frosted_sweet_roll_sweet_berry`
+### Fruit Smoothie
 `createfood:fruit_smoothie_bottle`
 ### Fruit Smoothie Bucket
 `createfood:fruit_smoothie_bucket`
 ### Gelatin
 `createfood:gelatin`
-### Gelatin Dessert Slice
+### Gelatin Dessert Block
+`createfood:gelatin_dessert_block`
+### Slice of Gelatin Dessert
 `createfood:gelatin_dessert_slice`
 ### Gelatin Mix Bucket
 `createfood:gelatin_mix_bucket`
-###	Glow Berry Cheesecake
+### Glow Berry Cheesecake
 `createfood:glow_berry_cheesecake`
-###	Slice of Glow Berry Cheesecake
+### Slice of Glow Berry Cheesecake
 `createfood:glow_berry_cheesecake_slice`
 ### Glow Berry Cream Cake (Chorus Fruit)
 `createfood:glow_berry_cream_cake_chorus_fruit`
@@ -870,21 +1018,23 @@ Cupcake Base
 `createfood:glow_berry_cream_dark_chocolate`
 ### Glow Berry Cream Frosted Cake
 `createfood:glow_berry_cream_frosted_cake`
+### Glow Berry Cream Frosted Chocolate Cupcake
+`createfood:glow_berry_cream_frosted_chocolate_cupcake`
 ### Glow Berry Cream Frosted Chocolate Sweet Roll
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll`
 ### Glow Berry Cream Frosted Chocolate Sweet Roll (Glow Berry)
 `createfood:glow_berry_cream_frosted_chocolate_sweet_roll_glow_berry`
 ### Glow Berry Cream Frosted Cupcake
 `createfood:glow_berry_cream_frosted_cupcake`
-### Glow Berry Cream Frosted Mini Waffle (Glow Berry)      
-`createfood:glow_berry_cream_frosted_mini_waffle_glow_berry`
 ### Glow Berry Cream Frosted Mini Waffle
 `createfood:glow_berry_cream_frosted_mini_waffle`
+### Glow Berry Cream Frosted Mini Waffle (Glow Berry)
+`createfood:glow_berry_cream_frosted_mini_waffle_glow_berry`
 ### Glow Berry Cream Frosted Sweet Roll
 `createfood:glow_berry_cream_frosted_sweet_roll`
 ### Glow Berry Cream Frosted Sweet Roll (Glow Berry)
 `createfood:glow_berry_cream_frosted_sweet_roll_glow_berry`
-### Glow Berry Cream Frosting Jar
+### Glow Berry Cream Frosting
 `createfood:glow_berry_cream_frosting_bottle`
 ### Glow Berry Cream Frosting Bucket
 `createfood:glow_berry_cream_frosting_bucket`
@@ -896,33 +1046,35 @@ Cupcake Base
 `createfood:glow_berry_cream_pastry_bar`
 ### Glow Berry Cream Filled White Chocolate
 `createfood:glow_berry_cream_white_chocolate`
-###	Glow Berry Ice Cream Bowl 
+### Glow Berry Ice Cream Bowl
 `createfood:glow_berry_ice_cream_bowl`
-###	Glow Berry Ice Cream Bucket 
+### Glow Berry Ice Cream Bucket
 `createfood:glow_berry_ice_cream_bucket`
-### Glow Berry Ice Cream Cone    
+### Glow Berry Ice Cream Cone
 `createfood:glow_berry_ice_cream_cone`
+### Glow Berry Ice Cream Sandwich
+`createfood:glow_berry_ice_cream_sandwich`
 ### Scoop of Glow Berry Ice Cream
 `createfood:glow_berry_ice_cream_stick`
-###	Glow Berry Jam  
+### Glow Berry Jam
 `createfood:glow_berry_jam_bottle`
-###	Glow Berry Jam Bucket 
+### Glow Berry Jam Bucket
 `createfood:glow_berry_jam_bucket`
-###	Glow Berry Jam Sandwich 
+### Glow Berry Jam Sandwich
 `createfood:glow_berry_jam_sandwich`
-###	Glow Berry Juice  
+### Glow Berry Juice
 `createfood:glow_berry_juice_bottle`
-###	Glow Berry Juice Bucket 
+### Glow Berry Juice Bucket
 `createfood:glow_berry_juice_bucket`
-###	Glow Berry Milkshake  
+### Glow Berry Milkshake
 `createfood:glow_berry_milkshake_bottle`
-###	Glow Berry Milkshake Bucket 
+### Glow Berry Milkshake Bucket
 `createfood:glow_berry_milkshake_bucket`
-###	Glow Berry Pie
+### Glow Berry Pie
 `createfood:glow_berry_pie`
-###	Glow Berry Pie Filling Bucket 
+### Glow Berry Pie Filling Bucket
 `createfood:glow_berry_pie_filling_bucket`
-###	Slice of Glow Berry Pie
+### Slice of Glow Berry Pie
 `createfood:glow_berry_pie_slice`
 ### Glow Berry Popsicle
 `createfood:glow_berry_popsicle`
@@ -938,20 +1090,34 @@ Cupcake Base
 `createfood:graham_cracker_marshmallow`
 ### Graham Cracker Pie Crust
 `createfood:graham_cracker_pie_crust`
-### Gray Gelatin Dessert Slice
+### Gray Gelatin Dessert Block
+`createfood:gray_gelatin_dessert_block`
+### Slice of Gray Gelatin Dessert
 `createfood:gray_gelatin_dessert_slice`
 ### Gray Gelatin Mix Bucket
 `createfood:gray_gelatin_mix_bucket`
-### Green Gelatin Dessert Slice
+### Green Gelatin Dessert Block
+`createfood:green_gelatin_dessert_block`
+### Slice of Green Gelatin Dessert
 `createfood:green_gelatin_dessert_slice`
 ### Green Gelatin Mix Bucket
 `createfood:green_gelatin_mix_bucket`
-###	Grilled Cheese Sandwich 
+### Grilled Cheese Sandwich
 `createfood:grilled_cheese_sandwich`
 ### Ground Beef
 `createfood:ground_beef`
-###	Ground Endermite 
+### Ground Endermite
 `createfood:ground_endermite`
+### Ground Mutton
+`createfood:ground_mutton`
+### Ground Pork
+`createfood:ground_pork`
+### Ground Rabbit
+`createfood:ground_rabbit`
+### Gyro Meat Block
+`createfood:gyro_meat_block`
+### Gyro Meat Slice
+`createfood:gyro_meat_slice`
 ### Hamburger
 `createfood:hamburger`
 ### Hamburger (Bacon)
@@ -972,21 +1138,21 @@ Cupcake Base
 `createfood:hamburger_onion_bacon_lettuce`
 ### Hamburger (Onion, Lettuce)
 `createfood:hamburger_onion_lettuce`
-###	Hamburger (Peanut Butter) 
+### Hamburger (Peanut Butter)
 `createfood:hamburger_peanut_butter`
 ### Hamburger (Peanut Butter, Bacon)
 `createfood:hamburger_peanut_butter_bacon`
-###	Hash Browns & Fried Egg Plate
+### Hamburger (Tomato)
+`createfood:hamburger_tomato`
+### Hash Browns & Fried Egg Plate
 `createfood:hash_brown_fried_egg_plate`
-###	Hash Brown Plate
+### Hash Browns Plate
 `createfood:hash_brown_plate`
-###	Hash Browns & Toast Plate
+### Hash Browns & Toast Plate
 `createfood:hash_brown_toast_plate`
-###	Hash Browns 
+### Hash Browns
 `createfood:hash_browns`
-###	Heavy Cream  
-`createfood:heavy_cream_bottle`
-###	Heavy Cream Bucket 
+### Heavy Cream Bucket
 `createfood:heavy_cream_bucket`
 ### Hollow Chocolate
 `createfood:hollow_chocolate`
@@ -998,23 +1164,25 @@ Cupcake Base
 `createfood:honeyed_berries`
 ### Honeyed Biscuit
 `createfood:honeyed_biscuit`
+### Honeyed Chocolate Cupcake
+`createfood:honeyed_chocolate_cupcake`
 ### Honeyed Chocolate Donut
 `createfood:honeyed_chocolate_donut`
 ### Honeyed Chocolate Sweet Roll
 `createfood:honeyed_chocolate_sweet_roll`
 ### Honeyed Cupcake
 `createfood:honeyed_cupcake`
-### Honeyed Mini Waffle 
-`createfood:honeyed_mini_waffle`
 ### Honeyed Donut
 `createfood:honeyed_donut`
+### Honeyed Mini Waffle
+`createfood:honeyed_mini_waffle`
 ### Honeyed Muffin
 `createfood:honeyed_muffin`
 ### Honeyed Sweet Roll
 `createfood:honeyed_sweet_roll`
 ### Honeyed Toast
 `createfood:honeyed_toast`
-### Hot Cheese & Sausage Biscuit Sandwich
+### Hot Sausage Biscuit Sandwich (Cheese)
 `createfood:hot_cheese_and_sausage_biscuit_sandwich`
 ### Hot Cheese Biscuit Sandwich
 `createfood:hot_cheese_biscuit_sandwich`
@@ -1032,11 +1200,11 @@ Cupcake Base
 `createfood:hot_white_chocolate_bottle`
 ### Hot White Chocolate Bucket
 `createfood:hot_white_chocolate_bucket`
-###	Ice Cream Bowl
+### Ice Cream Bowl
 `createfood:ice_cream_bowl`
-###	Ice Cream Bucket 
+### Ice Cream Bucket
 `createfood:ice_cream_bucket`
-### Ice Cream Cone    
+### Ice Cream Cone
 `createfood:ice_cream_cone`
 ### Ice Cream Sandwich
 `createfood:ice_cream_sandwich`
@@ -1044,26 +1212,48 @@ Cupcake Base
 `createfood:ice_cream_sandwich_neapolitan`
 ### Scoop of Ice Cream
 `createfood:ice_cream_stick`
-### Light Blue Gelatin Dessert Slice
+### Light Blue Gelatin Dessert Block
+`createfood:light_blue_gelatin_dessert_block`
+### Slice of Light Blue Gelatin Dessert
 `createfood:light_blue_gelatin_dessert_slice`
 ### Light Blue Gelatin Mix Bucket
 `createfood:light_blue_gelatin_mix_bucket`
-### Light Gray Gelatin Dessert Slice
+### Light Gray Gelatin Dessert Block
+`createfood:light_gray_gelatin_dessert_block`
+### Slice of Light Gray Gelatin Dessert
 `createfood:light_gray_gelatin_dessert_slice`
 ### Light Gray Gelatin Mix Bucket
 `createfood:light_gray_gelatin_mix_bucket`
-### Lime Gelatin Dessert Slice
+### Lime Gelatin Dessert Block
+`createfood:lime_gelatin_dessert_block`
+### Slice of Lime Gelatin Dessert
 `createfood:lime_gelatin_dessert_slice`
 ### Lime Gelatin Mix Bucket
 `createfood:lime_gelatin_mix_bucket`
-### Magenta Gelatin Dessert Slice
+### Macaroni
+`createfood:macaroni`
+### Macaroni Bowl
+`createfood:macaroni_bowl`
+### Macaroni & Bacon
+`createfood:macaroni_bowl_bacon`
+### Macaroni & Cheese
+`createfood:macaroni_bowl_cheese`
+### Macaroni & Cheese with Bacon
+`createfood:macaroni_bowl_cheese_bacon`
+### Macaroni & Cheese with Sausage
+`createfood:macaroni_bowl_cheese_sausage`
+### Macaroni & Sausage
+`createfood:macaroni_bowl_sausage`
+### Magenta Gelatin Dessert Block
+`createfood:magenta_gelatin_dessert_block`
+### Slice of Magenta Gelatin Dessert
 `createfood:magenta_gelatin_dessert_slice`
 ### Magenta Gelatin Mix Bucket
 `createfood:magenta_gelatin_mix_bucket`
-###	Magma Cream Marshmallow Stick 
-`createfood:magma_cream_marshmallow_stick`
-###	Magma Cream Marshmallow 
+### Magma Cream Marshmallow
 `createfood:magma_cream_marshmallow`
+### Magma Cream Marshmallow Stick
+`createfood:magma_cream_marshmallow_stick`
 ### Marshmallow
 `createfood:marshmallow`
 ### Marshmallow Butterscotch Fudge
@@ -1074,7 +1264,7 @@ Cupcake Base
 `createfood:marshmallow_chocolate`
 ### Marshmallow Chocolate Fudge
 `createfood:marshmallow_chocolate_fudge`
-###	Marshmallow Coffee Toffee Fudge 
+### Marshmallow Coffee Toffee Fudge
 `createfood:marshmallow_coffee_toffee_fudge`
 ### Marshmallow Filled Dark Chocolate
 `createfood:marshmallow_dark_chocolate`
@@ -1088,65 +1278,75 @@ Cupcake Base
 `createfood:marshmallow_white_chocolate`
 ### Marshmallow White Chocolate Fudge
 `createfood:marshmallow_white_chocolate_fudge`
-### Meatball
+### Beef Meatball
 `createfood:meatball`
-### Meatball Sandwich
+### Beef Meatball Sandwich
 `createfood:meatball_sandwich`
-### Meatball Stick
+### Beef Meatball Stick
 `createfood:meatball_stick_1`
+### Beef Meatball Stick
 `createfood:meatball_stick_2`
+### Beef Meatball Stick
 `createfood:meatball_stick_3`
-###	Melon Cream Chocolate Pastry Bar 
-`createfood:melon_cream_chocolate_pastry_bar`
-###	Melon Cream Chocolate 
+### Melon Cream Filled Chocolate
 `createfood:melon_cream_chocolate`
-###	Melon Cream Dark Chocolate 
+### Melon Cream Filled Chocolate Pastry Bar
+`createfood:melon_cream_chocolate_pastry_bar`
+### Melon Cream Filled Dark Chocolate
 `createfood:melon_cream_dark_chocolate`
-###	Melon Cream Frosted Chocolate Sweet Roll 
+### Melon Cream Frosted Chocolate Cupcake
+`createfood:melon_cream_frosted_chocolate_cupcake`
+### Melon Cream Frosted Chocolate Roll
 `createfood:melon_cream_frosted_chocolate_sweet_roll`
 ### Melon Cream Frosted Cupcake
 `createfood:melon_cream_frosted_cupcake`
 ### Melon Cream Frosted Mini Waffle
 `createfood:melon_cream_frosted_mini_waffle`
-###	Melon Cream Frosted Sweet Roll 
+### Melon Cream Frosted Roll
 `createfood:melon_cream_frosted_sweet_roll`
-###	Melon Cream Frosting Jar 
+### Melon Cream Frosting
 `createfood:melon_cream_frosting_bottle`
-###	Melon Cream Frosting Bucket 
+### Melon Cream Frosting Bucket
 `createfood:melon_cream_frosting_bucket`
-###	Melon Cream Glazed Chocolate Donut 
+### Melon Cream Glazed Chocolate Donut
 `createfood:melon_cream_glazed_chocolate_donut`
-###	Melon Cream Glazed Donut 
+### Melon Cream Glazed Donut
 `createfood:melon_cream_glazed_donut`
-###	Melon Cream Pastry Bar 
+### Melon Cream Filled Pastry Bar
 `createfood:melon_cream_pastry_bar`
-###	Melon Cream White Chocolate 
+### Melon Cream Filled White Chocolate
 `createfood:melon_cream_white_chocolate`
-###	Melon Ice Cream Bowl 
+### Melon Ice Cream Bowl
 `createfood:melon_ice_cream_bowl`
-###	Melon Ice Cream Bucket 
+### Melon Ice Cream Bucket
 `createfood:melon_ice_cream_bucket`
-### Melon Ice Cream Cone    
+### Melon Ice Cream Cone
 `createfood:melon_ice_cream_cone`
+### Melon Ice Cream Sandwich
+`createfood:melon_ice_cream_sandwich`
 ### Scoop of Melon Ice Cream
 `createfood:melon_ice_cream_stick`
-###	Melon Jam  
+### Melon Jam
 `createfood:melon_jam_bottle`
-###	Melon Jam Bucket 
+### Melon Jam Bucket
 `createfood:melon_jam_bucket`
-###	Melon Jam Sandwich 
+### Melon Jam Sandwich
 `createfood:melon_jam_sandwich`
-###	Melon Milkshake  
+### Melon Juice
+`createfood:melon_juice_bottle`
+### Melon Juice Bucket
+`createfood:melon_juice_bucket`
+### Melon Milkshake
 `createfood:melon_milkshake_bottle`
-###	Melon Milkshake Bucket 
+### Melon Milkshake Bucket
 `createfood:melon_milkshake_bucket`
 ### Milk Powder
 `createfood:milk_powder`
-###	Milkshake  
+### Milkshake
 `createfood:milkshake_bottle`
-###	Milkshake Bucket 
+### Milkshake Bucket
 `createfood:milkshake_bucket`
-###	Minced Dragon 
+### Minced Dragon
 `createfood:minced_dragon`
 ### Mini Chocolate Graham Cracker Pie Crust
 `createfood:mini_chocolate_graham_cracker_pie_crust`
@@ -1162,49 +1362,59 @@ Cupcake Base
 `createfood:mini_graham_cracker_pie_crust`
 ### Mini S'mores Pie
 `createfood:mini_smores_pie`
+### Mini Waffle
+`createfood:mini_waffle`
+### Mixed Salad (Beetroot, Carrot)
+`createfood:mixed_salad_beetroot_carrot`
 ### Molasses
 `createfood:molasses_bottle`
 ### Molasses Bucket
 `createfood:molasses_bucket`
-### Mini Waffle 
-`createfood:mini_waffle`
 ### Muffin Base
 `createfood:muffin_base`
-### Mushroom Bacon Pizza
+### Mushroom & Bacon Pizza
 `createfood:mushroom_bacon_pizza`
-### Slice of Mushroom Bacon Pizza
+### Slice Mushroom & Bacon Pizza
 `createfood:mushroom_bacon_pizza_slice`
 ### Mushroom Calzone
 `createfood:mushroom_calzone`
-### Mushroom Fish Pizza
+### Mushroom & Fish Pizza
 `createfood:mushroom_fish_pizza`
-### Slice of Mushroom Fish Pizza
+### Slice of Mushroom & Fish Pizza
 `createfood:mushroom_fish_pizza_slice`
-### Mushroom Onion Pizza
+### Mushroom & Onion Pizza
 `createfood:mushroom_onion_pizza`
-### Slice of Mushroom Onion Pizza
+### Slice of Mushroom & Onion Pizza
 `createfood:mushroom_onion_pizza_slice`
 ### Mushroom Pizza
 `createfood:mushroom_pizza`
 ### Slice of Mushroom Pizza
 `createfood:mushroom_pizza_slice`
-###	Mutton Sandwich 
+### Mutton Sandwich
 `createfood:mutton_sandwich`
-###	Mutton Sandwich Beetroot 
+### Mutton Sandwich (Beetroot)
 `createfood:mutton_sandwich_beetroot`
-###	Nacho Bowl 
+### Mutton Wrap (Lettuce, Tomato)
+`createfood:mutton_wrap_lettuce_tomato`
+### Mutton Wrap (Onion, Lettuce, Tomato)
+`createfood:mutton_wrap_onion_lettuce_tomato`
+### Mutton Wrap (Onion, Tomato)
+`createfood:mutton_wrap_onion_tomato`
+### Nacho Bowl
 `createfood:nacho_bowl`
-###	Onion Bacon Pizza 
+### Onion & Bacon Pizza
 `createfood:onion_bacon_pizza`
-###	Slice of Onion Bacon Pizza 
+### Slice of Onion & Bacon Pizza
 `createfood:onion_bacon_pizza_slice`
 ### Onion Calzone
 `createfood:onion_calzone`
-###	Onion Pizza 
+### Onion Pizza
 `createfood:onion_pizza`
-###	Slice of Onion Pizza 
+### Slice of Onion Pizza
 `createfood:onion_pizza_slice`
-### Orange Gelatin Dessert Slice
+### Orange Gelatin Dessert Block
+`createfood:orange_gelatin_dessert_block`
+### Slice of Orange Gelatin Dessert
 `createfood:orange_gelatin_dessert_slice`
 ### Orange Gelatin Mix Bucket
 `createfood:orange_gelatin_mix_bucket`
@@ -1216,49 +1426,83 @@ Cupcake Base
 `createfood:pasta_plate`
 ### Pasta with Butter
 `createfood:pasta_plate_butter`
-###	Pasta Plate Eggplant 
+### Pasta with Cheese
+`createfood:pasta_plate_cheese`
+### Pasta with Cheese & Tomato Sauce
+`createfood:pasta_plate_cheese_tomato_sauce`
+### Pasta with Chicken Cut
+`createfood:pasta_plate_chicken_cut`
+### Pasta with Chicken Cut & Tomato Sauce
+`createfood:pasta_plate_chicken_cut_tomato_sauce`
+### Pasta with Eggplant
 `createfood:pasta_plate_eggplant`
-###	Pasta Plate Endermite Meatballs Tomato Sauce 
-`createfood:pasta_plate_endermite_meatballs_tomato_sauce`
-###	Pasta Plate Endermite Meatballs 
+### Pasta with Endermite Meatballs
 `createfood:pasta_plate_endermite_meatballs`
-###	Pasta Plate Fish 
+### Pasta with Endermite Meatballs & Tomato Sauce
+`createfood:pasta_plate_endermite_meatballs_tomato_sauce`
+### Pasta with Fish
 `createfood:pasta_plate_fish`
-###	Pasta Plate Meatballs 
+### Pasta with Fish & Tomato Sauce
+`createfood:pasta_plate_fish_tomato_sauce`
+### Pasta with Beef Meatballs
 `createfood:pasta_plate_meatballs`
-###	Pasta Plate Mutton Chop 
+### Pasta with Mutton Chop
 `createfood:pasta_plate_mutton_chop`
-###	Pasta Plate Slime 
+### Pasta with Pork Meatballs
+`createfood:pasta_plate_pork_meatballs`
+### Pasta with Pork Meatballs & Tomato Sauce
+`createfood:pasta_plate_pork_meatballs_tomato_sauce`
+### Pasta with Rabbit Meatballs
+`createfood:pasta_plate_rabbit_meatballs`
+### Pasta with Rabbit Meatballs & Tomato Sauce
+`createfood:pasta_plate_rabbit_meatballs_tomato_sauce`
+### Pasta with Slime
 `createfood:pasta_plate_slime`
-###	Pasta Plate Slimeballs 
+### Pasta with Slimeballs
 `createfood:pasta_plate_slimeballs`
-###	Pasta Plate Squid Ink 
+### Pasta with Squid Ink
 `createfood:pasta_plate_squid_ink`
-###	Pasta Plate Strider Meatballs Tomato Sauce 
-`createfood:pasta_plate_strider_meatballs_tomato_sauce`
-###	Pasta Plate Strider Meatballs 
+### Pasta with Strider Meatballs
 `createfood:pasta_plate_strider_meatballs`
+### Pasta with Strider Meatballs & Tomato Sauce
+`createfood:pasta_plate_strider_meatballs_tomato_sauce`
 ### Pasta with Tomato Sauce
 `createfood:pasta_plate_tomato_sauce`
 ### Pastry Bar Base
 `createfood:pastry_bar_base`
 ### Pastry Base
 `createfood:pastry_base`
-###	Peanut Butter Apple Jam Sandwich 
+### Peanut Butter & Apple Jam Sandwich
 `createfood:peanut_butter_apple_jam_sandwich`
-###	Peanut Butter Chorus Fruit Jam Sandwich 
+### Peanut Butter & Chorus Fruit Jam Sandwich
 `createfood:peanut_butter_chorus_fruit_jam_sandwich`
-###	Peanut Butter Melon Jam Sandwich 
+### Peanut Butter & Melon Jam Sandwich
 `createfood:peanut_butter_melon_jam_sandwich`
-### Pink Gelatin Dessert Slice
+### Pink Gelatin Dessert Block
+`createfood:pink_gelatin_dessert_block`
+### Slice of Pink Gelatin Dessert
 `createfood:pink_gelatin_dessert_slice`
-###	Pizza Dough
-`createfood:pizza_dough`
-###	Pizza Dough (Tomato Sauce)
-`createfood:pizza_dough_tomato_sauce`
 ### Pink Gelatin Mix Bucket
 `createfood:pink_gelatin_mix_bucket`
-###	Potato Chip Bowl 
+### Pita Bread
+`createfood:pita_bread`
+### Pita Dough
+`createfood:pita_dough`
+### Pizza Dough
+`createfood:pizza_dough`
+### Pizza Dough (Tomato Sauce)
+`createfood:pizza_dough_tomato_sauce`
+### Pork Meatball
+`createfood:pork_meatball`
+### Pork Meatball Sandwich
+`createfood:pork_meatball_sandwich`
+### Pork Meatball Stick
+`createfood:pork_meatball_stick_1`
+### Pork Meatball Stick
+`createfood:pork_meatball_stick_2`
+### Pork Meatball Stick
+`createfood:pork_meatball_stick_3`
+### Potato Chip Bowl
 `createfood:potato_chip_bowl`
 ### Potato Chips
 `createfood:potato_chips`
@@ -1272,23 +1516,43 @@ Cupcake Base
 `createfood:pumpernickel_bread_slice`
 ### Pumpernickel Dough
 `createfood:pumpernickel_dough`
-###	Pumpernickel Toast Slice 
+### Pumpernickel Toast Slice
 `createfood:pumpernickel_toast_slice`
-### Purple Gelatin Dessert Slice
+### Pumpkin Pie Filling Bucket
+`createfood:pumpkin_pie_filling_bucket`
+### Pumpkin Puree Bucket
+`createfood:pumpkin_puree_bucket`
+### Purple Gelatin Dessert Block
+`createfood:purple_gelatin_dessert_block`
+### Slice of Purple Gelatin Dessert
 `createfood:purple_gelatin_dessert_slice`
 ### Purple Gelatin Mix Bucket
 `createfood:purple_gelatin_mix_bucket`
-###	Raw Apple Cheesecake
+### Rabbit Cuts
+`createfood:rabbit_cuts`
+### Rabbit Jerky
+`createfood:rabbit_jerky`
+### Rabbit Meatball
+`createfood:rabbit_meatball`
+### Rabbit Meatball Sandwich
+`createfood:rabbit_meatball_sandwich`
+### Rabbit Meatball Stick
+`createfood:rabbit_meatball_stick_1`
+### Rabbit Meatball Stick
+`createfood:rabbit_meatball_stick_2`
+### Rabbit Meatball Stick
+`createfood:rabbit_meatball_stick_3`
+### Raw Apple Cheesecake
 `createfood:raw_apple_cheesecake`
-###	Raw Apple Pie
+### Raw Apple Pie
 `createfood:raw_apple_pie`
 ### Raw Bacon Calzone
 `createfood:raw_bacon_calzone`
-###	Raw Bacon Pizza
+### Raw Bacon Pizza
 `createfood:raw_bacon_pizza`
-###	Raw Berry Cheesecake
+### Raw Sweet Berry Cheesecake
 `createfood:raw_berry_cheesecake`
-###	Raw Berry Pie
+### Raw Sweet Berry Pie
 `createfood:raw_berry_pie`
 ### Raw Butterscotch Chip Muffin
 `createfood:raw_butterscotch_chip_muffin`
@@ -1308,14 +1572,16 @@ Cupcake Base
 `createfood:raw_caramel_chips_cookie`
 ### Raw Cheese Calzone
 `createfood:raw_cheese_calzone`
-###	Raw Cheese Pizza
+### Raw Cheese Pizza
 `createfood:raw_cheese_pizza`
-###	Raw Cheesecake
+### Raw Cheesecake
 `createfood:raw_cheesecake`
 ### Raw Chocolate Chip Muffin
 `createfood:raw_chocolate_chip_muffin`
 ### Raw Chocolate Cookie
 `createfood:raw_chocolate_cookie`
+### Raw Chocolate Cupcake Base
+`createfood:raw_chocolate_cupcake_base`
 ### Raw Chocolate Graham Cracker Pie Crust
 `createfood:raw_chocolate_graham_cracker_pie_crust`
 ### Raw Chocolate Pastry Bar Base
@@ -1328,10 +1594,12 @@ Cupcake Base
 `createfood:raw_chocolate_pie_graham_cracker`
 ### Raw Chocolate Sweet Roll Base
 `createfood:raw_chocolate_sweet_roll_base`
-###	Raw Chorus Cookie 
+### Raw Chorus Cookie
 `createfood:raw_chorus_cookie`
-###	Raw Chorus Fruit Cheesecake
+### Raw Chorus Fruit Cheesecake
 `createfood:raw_chorus_fruit_cheesecake`
+### Raw Chorus Fruit Pie
+`createfood:raw_chorus_fruit_pie`
 ### Raw Cinnamon Sweet Roll Base
 `createfood:raw_cinnamon_sweet_roll_base`
 ### Raw Cookie
@@ -1340,41 +1608,47 @@ Cupcake Base
 `createfood:raw_cream_pie_chocolate_graham_cracker`
 ### Raw Cream Pie (Graham Cracker)
 `createfood:raw_cream_pie_graham_cracker`
-### Raw Cupcake
+### Raw Cupcake Base
 `createfood:raw_cupcake`
-### Raw Dark Chocolate Chip Muffin
-`createfood:raw_dark_chocolate_chip_muffin`
 ### Raw Dark Chips Chocolate Cookie
 `createfood:raw_dark_chips_chocolate_cookie`
 ### Raw Dark Chips Cookie
 `createfood:raw_dark_chips_cookie`
-###	Raw Endermite Meatball 
+### Raw Dark Chocolate Chip Muffin
+`createfood:raw_dark_chocolate_chip_muffin`
+### Raw Endermite Meatball
 `createfood:raw_endermite_meatball`
-###	Raw Fish Bacon Pizza 
+### Raw Fish & Bacon Pizza
 `createfood:raw_fish_bacon_pizza`
 ### Raw Fish Calzone
 `createfood:raw_fish_calzone`
-###	Raw Fish Onion Pizza 
+### Raw Fish & Onion Pizza
 `createfood:raw_fish_onion_pizza`
-###	Raw Fish Pizza 
+### Raw Fish Pizza
 `createfood:raw_fish_pizza`
-###	Raw Flesh Cookie 
+### Raw Fishcake
+`createfood:raw_fishcake`
+### Raw Flesh Cookie
 `createfood:raw_flesh_cookie`
-###	Raw Ginger Cookie 
+### Raw Ginger Cookie
 `createfood:raw_ginger_cookie`
-###	Raw Glow Berry Cheesecake
+### Raw Glow Berry Cheesecake
 `createfood:raw_glow_berry_cheesecake`
-###	Raw Glow Berry Pie
+### Raw Glow Berry Pie
 `createfood:raw_glow_berry_pie`
-###	Raw Graham Cracker Pie Crust
+### Raw Graham Cracker Pie Crust
 `createfood:raw_graham_cracker_pie_crust`
-###	Raw Green Tea Cookie 
+### Raw Green Tea Cookie
 `createfood:raw_green_tea_cookie`
+### Raw Gyro Meat Block
+`createfood:raw_gyro_meat_block`
 ### Raw Honey Cookie
 `createfood:raw_honey_cookie`
 ### Raw Honeyed Muffin
 `createfood:raw_honeyed_muffin`
-### Raw Meatball
+### Raw Macaroni
+`createfood:raw_macaroni`
+### Raw Beef Meatball
 `createfood:raw_meatball`
 ### Raw Mini Chocolate Graham Cracker Pie Crust
 `createfood:raw_mini_chocolate_graham_cracker_pie_crust`
@@ -1386,23 +1660,23 @@ Cupcake Base
 `createfood:raw_mini_cream_pie_graham_cracker`
 ### Raw Mini Graham Cracker Pie Crust
 `createfood:raw_mini_graham_cracker_pie_crust`
-### Raw Muffin
+### Raw Muffin Base
 `createfood:raw_muffin`
-###	Raw Mushroom Bacon Pizza 
+### Raw Mushroom & Bacon Pizza
 `createfood:raw_mushroom_bacon_pizza`
 ### Raw Mushroom Calzone
-`createfood:raw_mushroom_calzone
-###	Raw Mushroom Fish Pizza 
+`createfood:raw_mushroom_calzone`
+### Raw Mushroom & Fish Pizza
 `createfood:raw_mushroom_fish_pizza`
-###	Raw Mushroom Onion Pizza 
+### Raw Mushroom & Onion Pizza
 `createfood:raw_mushroom_onion_pizza`
-###	Raw Mushroom Pizza 
+### Raw Mushroom Pizza
 `createfood:raw_mushroom_pizza`
-###	Raw Onion Bacon Pizza 
+### Raw Onion & Bacon Pizza
 `createfood:raw_onion_bacon_pizza`
 ### Raw Onion Calzone
 `createfood:raw_onion_calzone`
-###	Raw Onion Pizza 
+### Raw Onion Pizza
 `createfood:raw_onion_pizza`
 ### Raw Pastry Bar Base
 `createfood:raw_pastry_bar_base`
@@ -1410,27 +1684,33 @@ Cupcake Base
 `createfood:raw_pastry_base`
 ### Raw Pie Crust
 `createfood:raw_pie_crust`
-###	Raw Sausage Bacon Pizza 
+### Raw Pork Meatball
+`createfood:raw_pork_meatball`
+### Raw Pumpkin Pie
+`createfood:raw_pumpkin_pie`
+### Raw Rabbit Meatball
+`createfood:raw_rabbit_meatball`
+### Raw Sausage & Bacon Pizza
 `createfood:raw_sausage_bacon_pizza`
-###  Raw Sausage Calzone
+### Raw Sausage Calzone
 `createfood:raw_sausage_calzone`
-###	Raw Sausage Fish Pizza 
+### Raw Sausage & Fish Pizza
 `createfood:raw_sausage_fish_pizza`
-###	Raw Sausage Mushroom Pizza 
+### Raw Sausage & Mushroom Pizza
 `createfood:raw_sausage_mushroom_pizza`
-###	Raw Sausage Onion Pizza 
+### Raw Sausage & Onion Pizza
 `createfood:raw_sausage_onion_pizza`
 ### Raw Sausage Patty
 `createfood:raw_sausage_patty`
-###	Raw Sausage Pizza 
+### Raw Sausage Pizza
 `createfood:raw_sausage_pizza`
 ### Raw Snickerdoodle
 `createfood:raw_snickerdoodle`
-###	Raw Soul Sweet Berry Cookie 
+### Raw Soul Berry Cookie
 `createfood:raw_soul_berry_cookie`
-###	Raw Spider Eye Cookie 
+### Raw Spider Eye Cookie
 `createfood:raw_spider_eye_cookie`
-###	Raw Strider Meatball 
+### Raw Strider Meatball
 `createfood:raw_strider_meatball`
 ### Raw Sugar Cookie
 `createfood:raw_sugar_cookie`
@@ -1438,23 +1718,25 @@ Cupcake Base
 `createfood:raw_sweet_berry_cookie`
 ### Raw Sweet Roll Base
 `createfood:raw_sweet_roll_base`
-###  Raw Toffee Chip Muffin
+### Raw Toffee Chip Muffin
 `createfood:raw_toffee_chip_muffin`
 ### Raw Toffee Chips Chocolate Cookie
 `createfood:raw_toffee_chips_chocolate_cookie`
 ### Raw Toffee Chips Cookie
 `createfood:raw_toffee_chips_cookie`
-###	Raw Ube Cake Base 
+### Raw Ube Cake Base
 `createfood:raw_ube_cake_base`
-###	Raw Ube Cookie 
+### Raw Ube Cookie
 `createfood:raw_ube_cookie`
-### Raw White Chocolate Chip Muffin
-`createfood:raw_white_chocolate_chip_muffin`
 ### Raw White Chips Chocolate Cookie
 `createfood:raw_white_chips_chocolate_cookie`
 ### Raw White Chips Cookie
 `createfood:raw_white_chips_cookie`
-### Red Gelatin Dessert Slice
+### Raw White Chocolate Chip Muffin
+`createfood:raw_white_chocolate_chip_muffin`
+### Red Gelatin Dessert Block
+`createfood:red_gelatin_dessert_block`
+### Slice of Red Gelatin Dessert
 `createfood:red_gelatin_dessert_slice`
 ### Red Gelatin Mix Bucket
 `createfood:red_gelatin_mix_bucket`
@@ -1464,59 +1746,99 @@ Cupcake Base
 `createfood:salt_dough`
 ### Salt Dough (Small)
 `createfood:salt_dough_small`
-###	Sausage Bacon Pizza 
+### Sausage & Bacon Pizza
 `createfood:sausage_bacon_pizza`
-###	Slice of Sausage Bacon Pizza 
+### Slice of Sausage & Bacon Pizza
 `createfood:sausage_bacon_pizza_slice`
 ### Sausage Biscuit
 `createfood:sausage_biscuit`
+### Sausage Biscuit (Bacon)
+`createfood:sausage_biscuit_bacon`
+### Sausage Biscuit (Cheese, Bacon)
+`createfood:sausage_biscuit_cheese_bacon`
+### Sausage Biscuit (Cheese, Fried Egg)
+`createfood:sausage_biscuit_cheese_fried_egg`
+### Sausage Biscuit (Cheese, Fried Egg, Bacon)
+`createfood:sausage_biscuit_cheese_fried_egg_bacon`
+### Sausage Biscuit (Fried Egg)
+`createfood:sausage_biscuit_fried_egg`
+### Sausage Biscuit (Fried Egg, Bacon)
+`createfood:sausage_biscuit_fried_egg_bacon`
 ### Sausage Biscuit Sandwich
 `createfood:sausage_biscuit_sandwich`
+### Sausage Biscuit Sandwich (Bacon)
+`createfood:sausage_biscuit_sandwich_bacon`
+### Sausage Biscuit Sandwich (Cheese, Bacon)
+`createfood:sausage_biscuit_sandwich_cheese_bacon`
+### Sausage Biscuit Sandwich (Cheese, Fried Egg)
+`createfood:sausage_biscuit_sandwich_cheese_fried_egg`
+### Sausage Biscuit Sandwich (Cheese, Fried Egg, Bacon)
+`createfood:sausage_biscuit_sandwich_cheese_fried_egg_bacon`
+### Sausage Biscuit Sandwich (Fried Egg)
+`createfood:sausage_biscuit_sandwich_fried_egg`
+### Sausage Biscuit Sandwich (Fried Egg, Bacon)
+`createfood:sausage_biscuit_sandwich_fried_egg_bacon`
+### Sausage Bits
+`createfood:sausage_bits`
 ### Sausage Calzone
 `createfood:sausage_calzone`
-###	Sausage Fish Pizza 
+### Sausage & Fish Pizza
 `createfood:sausage_fish_pizza`
-###	Slice of Sausage Fish Pizza 
+### Slice of Sausage & Fish Pizza
 `createfood:sausage_fish_pizza_slice`
-### Sausage Meat
+### Ground Sausage
 `createfood:sausage_meat`
-###	Sausage Mushroom Pizza 
+### Sausage & Mushroom Pizza
 `createfood:sausage_mushroom_pizza`
-###	Slice of Sausage Mushroom Pizza 
+### Slice of Sausage & Mushroom Pizza
 `createfood:sausage_mushroom_pizza_slice`
-###	Sausage Onion Pizza 
+### Sausage & Onion Pizza
 `createfood:sausage_onion_pizza`
-###	Slice of Sausage Onion Pizza 
+### Slice of Sausage & Onion Pizza
 `createfood:sausage_onion_pizza_slice`
 ### Sausage Patty
 `createfood:sausage_patty`
-###	Sausage Pizza 
+### Sausage Pizza
 `createfood:sausage_pizza`
-###	Slice of Sausage Pizza 
+### Slice of Sausage Pizza
 `createfood:sausage_pizza_slice`
-### Shredded Chicken
+### Shredded Beetroot
+`createfood:shredded_beetroot`
+### Shredded Carrot
+`createfood:shredded_carrot`
+### Ground Chicken
 `createfood:shredded_chicken`
-###	Shredded Potato 
+### Shredded Potato
 `createfood:shredded_potato`
-###	Sliced Beetroot 
+### Sliced Beetroot
 `createfood:sliced_beetroot`
+### Sliced Brown Mushroom
+`createfood:sliced_brown_mushroom`
 ### Sliced Carrot
 `createfood:sliced_carrot`
+### Sliced Onion
+`createfood:sliced_onion`
 ### Sliced Potato
 `createfood:sliced_potato`
+### Sliced Red Mushroom
+`createfood:sliced_red_mushroom`
 ### Sliced Tomato
 `createfood:sliced_tomato`
-###	Slime Bucket 
+### Slime Bucket
 `createfood:slime_bucket`
-###	Small Endermite Meatballs 
+### Small Endermite Meatballs
 `createfood:small_endermite_meatballs`
-### Small Meatballs
+### Small Beef Meatballs
 `createfood:small_meatballs`
-###	Small Slimeballs 
+### Small Pork Meatballs
+`createfood:small_pork_meatballs`
+### Small Rabbit Meatballs
+`createfood:small_rabbit_meatballs`
+### Small Slimeballs
 `createfood:small_slimeballs`
-###	Small Strider Meatballs 
+### Small Strider Meatballs
 `createfood:small_strider_meatballs`
-###	Smoked Corn Stick 
+### Smoked Corn Stick
 `createfood:smoked_corn_stick`
 ### S'more
 `createfood:smore`
@@ -1524,7 +1846,7 @@ Cupcake Base
 `createfood:smores_pie`
 ### Slice of S'mores Pie
 `createfood:smores_pie_slice`
-### Sour Cream Bottle
+### Sour Cream
 `createfood:sour_cream_bottle`
 ### Sour Cream Bucket
 `createfood:sour_cream_bucket`
@@ -1532,15 +1854,17 @@ Cupcake Base
 `createfood:spicy_breakfast_sausages`
 ### Spicy Chicken Nuggets
 `createfood:spicy_chicken_nuggets`
-###	Squid Ink Bucket 
+### Squid Ink Bucket
 `createfood:squid_ink_bucket`
-###	Strider Meatball 
+### Strider Meatball
 `createfood:strider_meatball`
-###	Strider Meatball Sandwich 
+### Strider Meatball Sandwich
 `createfood:strider_meatball_sandwich`
-###	Strider Meatball Stick 
+### Strider Meatball Stick
 `createfood:strider_meatball_stick_1`
+### Strider Meatball Stick
 `createfood:strider_meatball_stick_2`
+### Strider Meatball Stick
 `createfood:strider_meatball_stick_3`
 ### Sugar Cane Juice Bucket
 `createfood:sugar_cane_juice_bucket`
@@ -1560,14 +1884,18 @@ Cupcake Base
 `createfood:toffee`
 ### Toffee Bucket
 `createfood:toffee_bucket`
-### Toffee Chip Ice Cream Cone    
+### Toffee Chip Chocolate Milkshake
+`createfood:toffee_chip_chocolate_milkshake_bottle`
+### Toffee Chip Ice Cream Cone
 `createfood:toffee_chip_ice_cream_cone`
-###	Toffee Chip Milkshake  
+### Toffee Chip Milkshake
 `createfood:toffee_chip_milkshake_bottle`
-### Toffee Chip Mini Waffle 
+### Toffee Chip Mini Waffle
 `createfood:toffee_chip_mini_waffle`
 ### Toffee Chip Muffin
 `createfood:toffee_chip_muffin`
+### Toffee Chip Waffle
+`createfood:toffee_chip_waffle`
 ### Toffee Chips
 `createfood:toffee_chips`
 ### Toffee Chips Chocolate Cookie
@@ -1578,34 +1906,38 @@ Cupcake Base
 `createfood:toffee_fudge`
 ### Toffee Fudge Bucket
 `createfood:toffee_fudge_bucket`
-###	Tortilla Chip Bowl 
+### Tortilla Chip Bowl
 `createfood:tortilla_chip_bowl`
-###	Ube Cake Base 
+### Ube Cake Base
 `createfood:ube_cake_base`
-###	Ube Cream Frosted Ube Cake 
+### Ube Cream Frosted Ube Cake
 `createfood:ube_cream_frosted_ube_cake`
-###	Ube Cream Frosting Jar 
+### Ube Cream Frosting
 `createfood:ube_cream_frosting_bottle`
-###	Ube Cream Frosting Bucket 
+### Ube Cream Frosting Bucket
 `createfood:ube_cream_frosting_bucket`
-###	Ube Sugar Dough 
+### Ube Sugar Dough
 `createfood:ube_sugar_dough`
 ### Unbreaded Chicken Patty
 `createfood:unbreaded_chicken_patty`
 ### Vegetable Oil Bucket
 `createfood:vegetable_oil_bucket`
-###	Vegetable Sandwich Beetroot Lettuce 
+### Vegetable Sandwich (Beetroot, Lettuce)
 `createfood:vegetable_sandwich_beetroot_lettuce`
-###	Vegetable Sandwich Lettuce Tomato 
+### Vegetable Sandwich (Lettuce, Tomato)
 `createfood:vegetable_sandwich_lettuce_tomato`
-### Vinegar Bottle
+### Vinegar
 `createfood:vinegar_bottle`
 ### Vinegar Bucket
 `createfood:vinegar_bucket`
+### Waffle
+`createfood:waffle`
 ### Waffle Batter Bucket
 `createfood:waffle_batter_bucket`
 ### Waffle Cone
 `createfood:waffle_cone`
+### Wheat Dough (Small)
+`createfood:wheat_dough_small`
 ### White Chips Chocolate Cookie
 `createfood:white_chips_chocolate_cookie`
 ### White Chips Cookie
@@ -1614,12 +1946,18 @@ Cupcake Base
 `createfood:white_chocolate_bottle`
 ### White Chocolate Bucket
 `createfood:white_chocolate_bucket`
-### White Chocolate Chip Ice Cream Cone    
+### White Chocolate Chip Chocolate Milkshake
+`createfood:white_chocolate_chip_chocolate_milkshake_bottle`
+### White Chocolate Chip Ice Cream Cone
 `createfood:white_chocolate_chip_ice_cream_cone`
-### White Chocolate Chip Mini Waffle 
+### White Chocolate Chip Milkshake
+`createfood:white_chocolate_chip_milkshake_bottle`
+### White Chocolate Chip Mini Waffle
 `createfood:white_chocolate_chip_mini_waffle`
-###  White Chocolate Chip Muffin
+### White Chocolate Chip Muffin
 `createfood:white_chocolate_chip_muffin`
+### White Chocolate Chip Waffle
+`createfood:white_chocolate_chip_waffle`
 ### White Chocolate Chips
 `createfood:white_chocolate_chips`
 ### White Chocolate Filled Chocolate Pastry
@@ -1638,11 +1976,13 @@ Cupcake Base
 `createfood:white_chocolate_pastry`
 ### White Chocolate Toast
 `createfood:white_chocolate_toast`
-### Yellow Gelatin Dessert Slice
+### Yellow Gelatin Dessert Block
+`createfood:yellow_gelatin_dessert_block`
+### Slice of Yellow Gelatin Dessert
 `createfood:yellow_gelatin_dessert_slice`
 ### Yellow Gelatin Mix Bucket
 `createfood:yellow_gelatin_mix_bucket`
-### Yoghurt Bottle
-`createfood:yoghurt_bottle`
-### Yoghurt Bucket
-`createfood:yoghurt_bucket`
+### Yogurt
+`createfood:yogurt_bottle`
+### Yogurt Bucket
+`createfood:yogurt_bucket`
